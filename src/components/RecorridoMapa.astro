@@ -97,7 +97,7 @@ const metrosTexto = metros != null
     // En pantallas táctiles un dedo desplaza la página, no el mapa; con dos dedos se mueve
     // y amplía (touchZoom de Leaflet también desplaza durante el gesto).
     const tactil = window.matchMedia('(pointer: coarse)').matches;
-    const map = L.map(el, { zoomControl: true, scrollWheelZoom: false, dragging: !tactil });
+    const map = L.map(el, { zoomControl: true, scrollWheelZoom: false, dragging: !tactil, zoomSnap: 0.25 });
 
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
