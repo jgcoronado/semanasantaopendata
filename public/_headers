@@ -1,0 +1,4 @@
+# Cabeceras de Cloudflare (Workers Static Assets).
+# Los ficheros de /_astro/ llevan hash en el nombre: si cambian, cambia la URL.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -64,6 +64,20 @@ a { color: var(--morado); }
   align-items: center;
 }
 .nav a:hover { opacity: 1; text-decoration: underline; }
+/* Móvil: la marca arriba y las pestañas en una fila propia que se desliza en horizontal
+   en vez de desbordar la página. */
+@media (max-width: 600px) {
+  .cabecera__inner { padding-block: 0.7rem 0.3rem; }
+  .nav {
+    width: calc(100% + 1.1rem);
+    margin-inline: -0.55rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { flex: 0 0 auto; }
+}
 
 /* ---------- Hero ---------- */
 .hero { padding-block: clamp(2rem, 5vw, 3.2rem) 1.5rem; }

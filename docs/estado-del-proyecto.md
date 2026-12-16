@@ -8,7 +8,7 @@ Web estática **multi-año** de datos abiertos del conteo de la Semana Santa de 
 Construida con **Astro 5** + **Chart.js** (HTML estático, SEO óptimo) y desplegada en
 **Cloudflare** con auto-deploy en cada `git push`.
 
-- **En vivo:** https://semanasantaopendata.jaguerra27.workers.dev/
+- **En vivo:** https://semanasantaopendata.org/ (también en semanasantaopendata.jaguerra27.workers.dev)
 - **Repositorio:** https://github.com/jgcoronado/semanasantaopendata
 - **Crédito:** página creada por [@JaviWarSVQ](https://x.com/JaviWarSVQ) en X.
 
@@ -82,11 +82,9 @@ npm run preview   # sirve dist/ para revisar
 Gráficas, resaltado cruzado y comparativa están construidos y validados en compilación;
 conviene comprobarlos en navegador real.
 
-### Fase 5 — dominio propio (opcional)
-1. **Registrar** en Cloudflare → *Domain Registration → Register Domains*
-   (`semanasantaopendata.org` ≈ 10 $/año a precio de coste; o `.es`).
-2. **Conectarlo**: proyecto → *Settings → Domains & Routes → Add → Custom domain*.
-3. Actualizar `site` en `astro.config.mjs` al nuevo dominio y hacer push.
+### Dominio propio — hecho
+`semanasantaopendata.org` está conectado y es el `site` de `astro.config.mjs`. `robots.txt` se
+genera en build (`src/pages/robots.txt.js`) a partir de `site`.
 
 ---
 

@@ -190,7 +190,7 @@ const description =
         if (a == null || a === '' || b == null || b === '' || +b === 0) { td.textContent = '—'; return; }
         const vv = ((+a - +b) / +b) * 100;
         td.textContent = pf(vv);
-        td.classList.add(vv > 0 ? 'pos' : vv < 0 ? 'neg' : '');
+        if (vv !== 0) td.classList.add(vv > 0 ? 'pos' : 'neg');
       });
       chart.data.datasets.forEach((ds, i) => { ds.data = datos[metrica][datos.anios[i]]; });
       chart.update();

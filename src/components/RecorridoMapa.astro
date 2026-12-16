@@ -1,5 +1,6 @@
 ---
 interface Props {
+  anio: string | number;
   idHdad: number;
   slug: string;
   colorDia: string;
@@ -11,9 +12,10 @@ interface Props {
   metros?: number | null;
 }
 
-const { idHdad, slug, colorDia, nombre, horario, pasoReal, metros } = Astro.props;
+const { anio, slug, colorDia, nombre, horario, pasoReal, metros } = Astro.props;
 
-const geojsonUrl = `/geojson/2025/${String(idHdad).padStart(2, '0')}-${slug}.geojson`;
+// Mismo fichero que la descarga individual (fuente única: scripts/geojson-AAAA/).
+const geojsonUrl = `/${anio}/datos/recorrido/${slug}.geojson`;
 
 type PuntoMapa = {
   patron: string;
@@ -57,18 +59,34 @@ const metrosTexto = metros != null
     data-geojson-url={geojsonUrl}
     data-color={colorDia}
     data-itinerario={JSON.stringify(itinerarioMapa)}
-    aria-label={`Mapa del recorrido de ${nombre} 2025`}
+    aria-label={`Mapa del recorrido de ${nombre} ${anio}`}
     role="img"
   ></div>
-  <p class="mapa-nota">Mapa no interactivo con scroll — usa los botones + / − para hacer zoom.</p>
+  <p class="mapa-nota">
+    <span class="mapa-nota--raton">Arrastra para mover el mapa; usa los botones + / − para hacer zoom.</span>
+    <span class="mapa-nota--tactil">Usa dos dedos para mover y ampliar el mapa.</span>
+  </p>
 </div>
 
 <script>
-  import L from 'leaflet';
-  import 'leaflet/dist/leaflet.css';
-
+  // Leaflet (~150 KB) y el GeoJSON solo se descargan cuando el mapa se acerca a la pantalla.
   const el = document.getElementById('recorrido-mapa') as HTMLElement | null;
   if (el) {
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entradas) => {
+        if (entradas.some((e) => e.isIntersecting)) { io.disconnect(); iniciarMapa(el); }
+      }, { rootMargin: '300px 0px' });
+      io.observe(el);
+    } else {
+      iniciarMapa(el);
+    }
+  }
+
+  async function iniciarMapa(el: HTMLElement) {
+    const [{ default: L }] = await Promise.all([
+      import('leaflet'),
+      import('leaflet/dist/leaflet.css'),
+    ]);
     const geojsonUrl = el.dataset.geojsonUrl!;
     const colorDia = el.dataset.color!;
     const itinerarioMapa: Array<{
@@ -76,9 +94,12 @@ const metrosTexto = metros != null
       horaReal?: string | null; retraso?: number | null;
     }> = JSON.parse(el.dataset.itinerario!);
 
-    const map = L.map(el, { zoomControl: true, scrollWheelZoom: false });
+    // En pantallas táctiles un dedo desplaza la página, no el mapa; con dos dedos se mueve
+    // y amplía (touchZoom de Leaflet también desplaza durante el gesto).
+    const tactil = window.matchMedia('(pointer: coarse)').matches;
+    const map = L.map(el, { zoomControl: true, scrollWheelZoom: false, dragging: !tactil });
 
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
       maxZoom: 19,
     }).addTo(map);
@@ -96,6 +117,7 @@ const metrosTexto = metros != null
           style: { color: colorDia, weight: 4, opacity: 0.85 },
         }).addTo(map);
 
+        map.invalidateSize();
         map.fitBounds(line.getBounds(), { padding: [24, 24] });
 
         // Marcador de inicio: primer punto de la ruta (templo de salida)
@@ -173,6 +195,12 @@ const metrosTexto = metros != null
     color: var(--gris, #666);
     background: var(--fondo-alt, #f5f5f5);
     border-top: 1px solid var(--borde, #e0e0e0);
+  }
+
+  .mapa-nota--tactil { display: none; }
+  @media (pointer: coarse) {
+    .mapa-nota--raton { display: none; }
+    .mapa-nota--tactil { display: inline; }
   }
 
   @media (max-width: 600px) {
