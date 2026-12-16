@@ -742,3 +742,78 @@ export function getCruceExport(anio) {
     incidencia: r.incidencia, // null o 'sin_datos'
   }));
 }
+
+// ---------- Trazados GeoJSON de recorridos ----------
+// Fuente única: `public/geojson/AAAA/NN-slug.geojson` (NN = id_hdad). Los sirven los endpoints
+// `/[anio]/datos/recorrido/[slug].geojson`, `/[anio]/datos/recorridos.{geojson,zip}` y
+// `/[anio]/datos/dia/[dia].zip`, y el mapa de la ficha de hermandad.
+
+const ficherosGeojson = import.meta.glob('../../public/geojson/*/*.geojson', {
+  query: '?raw', import: 'default', eager: true,
+});
+
+/** anio → Map(id_hdad → { archivo, texto, geo, linea }) */
+const geojsonPorAnio = {};
+for (const [ruta, texto] of Object.entries(ficherosGeojson)) {
+  const m = ruta.match(/geojson\/(\d{4})\/((\d+)-([a-z0-9-]+)\.geojson)$/);
+  if (!m) continue;
+  const [, anioTxt, archivo, idTxt, slugArchivo] = m;
+  const anio = Number(anioTxt);
+  const idHdad = Number(idTxt);
+  const hdad = hdadPorId.get(idHdad);
+  if (!hdad) throw new Error(`[datos] geojson ${anio}/${archivo}: id_hdad ${idHdad} no existe en el catálogo.`);
+  if (hdad.slug !== slugArchivo) {
+    throw new Error(`[datos] geojson ${anio}/${archivo}: el slug no coincide con el catálogo ("${hdad.slug}").`);
+  }
+  let geo;
+  try { geo = JSON.parse(texto); } catch (e) {
+    throw new Error(`[datos] geojson ${anio}/${archivo}: JSON inválido (${e.message}).`);
+  }
+  const lineas = (geo.features ?? []).filter((f) => f.geometry?.type === 'LineString');
+  if (lineas.length !== 1) {
+    throw new Error(`[datos] geojson ${anio}/${archivo}: debe tener exactamente 1 LineString (tiene ${lineas.length}).`);
+  }
+  const diaFichero = lineas[0].properties?.dia;
+  if (diaFichero !== hdad.dia) {
+    throw new Error(`[datos] geojson ${anio}/${archivo}: dia "${diaFichero}" ≠ "${hdad.dia}" del catálogo.`);
+  }
+  (geojsonPorAnio[anio] ??= new Map()).set(idHdad, { archivo, texto, geo, linea: lineas[0], hdad });
+}
+
+/** ¿Hay trazados GeoJSON para este año (o para una hermandad concreta de ese año)? */
+export function hayGeojson(anio, idHdad = null) {
+  const mapa = geojsonPorAnio[Number(anio)];
+  if (!mapa) return false;
+  return idHdad == null ? true : mapa.has(idHdad);
+}
+
+/** Años con trazados GeoJSON. */
+export const aniosConGeojson = () => anios.filter((a) => geojsonPorAnio[a.anio]);
+
+/** Entradas GeoJSON de un año (ordenadas por id_hdad). Filtra por día si se indica. */
+export function getGeojsonAnio(anio, diaSlug = null) {
+  const mapa = geojsonPorAnio[Number(anio)];
+  if (!mapa) return [];
+  return [...mapa.values()]
+    .filter((g) => !diaSlug || g.hdad.dia === diaSlug)
+    .sort((a, b) => a.hdad.id_hdad - b.hdad.id_hdad);
+}
+
+/** Entrada GeoJSON de una hermandad en un año, o null. */
+export function getGeojsonHermandad(anio, idHdad) {
+  return geojsonPorAnio[Number(anio)]?.get(idHdad) ?? null;
+}
+
+/** Hermandad del catálogo por slug (incluye las que no tienen conteo ese año). */
+export function getHermandadPorSlug(slug) {
+  return hermandadesRaw.find((h) => h.slug === slug) ?? null;
+}
+
+/**
+ * Serializa un GeoJSON minificado y con coordenadas a 6 decimales (~0,1 m, lo que recomienda
+ * RFC 7946). Reduce el peso de las descargas sin perder precisión útil.
+ */
+export function geojsonCompacto(geo) {
+  const redondear = (c) => (Array.isArray(c) ? c.map(redondear) : typeof c === 'number' ? Math.round(c * 1e6) / 1e6 : c);
+  return JSON.stringify(geo, (k, v) => (k === 'coordinates' ? redondear(v) : v));
+}

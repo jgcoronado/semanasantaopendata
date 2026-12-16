@@ -187,7 +187,7 @@ git push origin main
 ```
 
 Cloudflare redespliega producción automáticamente. URL de producción:
-**https://semanasantaopendata.jaguerra27.workers.dev**
+**https://semanasantaopendata.org**
 
 ---
 

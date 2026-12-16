@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://semanasantaopendata.jaguerra27.workers.dev/sitemap-index.xml

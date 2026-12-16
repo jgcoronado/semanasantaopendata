@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import GraficasHermandad from '../../../components/GraficasHermandad.astro';
 import FuentesResumen from '../../../components/FuentesResumen.astro';
 import RecorridoMapa from '../../../components/RecorridoMapa.astro';
-import { anios, getAnio, fmt, fmtPct, fmtDur, fmtKm, variacion, hayHorarios, getHorariosAnio, aniosConHorarios, hayPasoReal, getPasoReal, getFuentesAnio, getFuentesPorIds, getComparecenciaHermandad, getFuente, hayRecorridos, getVelocidadHermandad } from '../../../lib/datos.js';
+import { anios, getAnio, fmt, fmtPct, fmtDur, fmtKm, variacion, hayHorarios, getHorariosAnio, aniosConHorarios, hayPasoReal, getPasoReal, getFuentesAnio, getFuentesPorIds, getComparecenciaHermandad, getFuente, hayRecorridos, getVelocidadHermandad, hayGeojson } from '../../../lib/datos.js';
 
 const COLORES_DIA = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
 
@@ -249,7 +249,7 @@ const jsonLd = {
     </section>
   )}
 
-  {hayRecorridos(anioNum) && r.metros != null && (
+  {hayGeojson(anioNum, r.id_hdad) && (
     <section class="panel contenedor">
       <div class="panel__cab"><h2>Recorrido {anio}</h2></div>
       <p class="descargas-intro">
@@ -258,7 +258,7 @@ const jsonLd = {
         {horario && <> Haz clic en los marcadores para ver los hitos de la Carrera Oficial con sus horas oficiales.</>}
       </p>
       <RecorridoMapa
-        anio={anioNum}
+        anio={anio}
         idHdad={r.id_hdad}
         slug={slug}
         colorDia={colorDia}

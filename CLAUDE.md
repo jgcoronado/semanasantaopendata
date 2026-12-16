@@ -77,7 +77,8 @@ solas.
 
 ## Git y despliegue
 
-- **`main` = producción** (https://semanasantaopendata.jaguerra27.workers.dev — Cloudflare
+- **`main` = producción** (https://semanasantaopendata.org, dominio canónico de `site`, sitemap y
+  `robots.txt`; también responde en semanasantaopendata.jaguerra27.workers.dev — Cloudflare
   Worker de solo-assets; cada push redespliega). **`pre` = pruebas**, con URL estable
   https://pre-semanasantaopendata.jaguerra27.workers.dev. Cambios grandes en `pre`, merge a
   `main` al validarlos.

@@ -1,32 +1,17 @@
-import { existsSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
-import { anios, getAnio } from '../../../../lib/datos.js';
+import { aniosConGeojson, getAnio } from '../../../../lib/datos.js';
 import { zipRecorridosAnio } from '../../../../lib/zip-recorridos.js';
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const RAIZ = join(__dirname, '..', '..', '..', '..', '..');
-
+// Un ZIP por día con trazados (los días sin ninguno no generan fichero).
 export function getStaticPaths() {
-  const paths = [];
-  for (const a of anios) {
-    if (!existsSync(join(RAIZ, 'scripts', `geojson-${a.anio}`))) continue;
-    for (const d of getAnio(a.anio).diasPresentes) {
-      paths.push({ params: { anio: a.slug, dia: d.slug } });
-    }
-  }
-  return paths;
+  return aniosConGeojson().flatMap((a) =>
+    getAnio(a.anio).diasPresentes
+      .filter((d) => zipRecorridosAnio(a.anio, d.slug))
+      .map((d) => ({ params: { anio: a.slug, dia: d.slug } })),
+  );
 }
 
 export function GET({ params }) {
-  const anio = Number(params.anio);
-  const zip = zipRecorridosAnio(anio, params.dia);
-  if (!zip) return new Response('Sin datos', { status: 404 });
-  const diaLabel = params.dia.replace(/-/g, '_');
-  return new Response(zip, {
-    headers: {
-      'Content-Type': 'application/zip',
-      'Content-Disposition': `attachment; filename="recorridos-${diaLabel}-sevilla-${anio}.zip"`,
-    },
+  return new Response(zipRecorridosAnio(Number(params.anio), params.dia), {
+    headers: { 'Content-Type': 'application/zip' },
   });
 }
