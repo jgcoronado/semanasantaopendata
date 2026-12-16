@@ -7,6 +7,7 @@ import HorariosGraficas from '../../components/HorariosGraficas.astro';
 import GraficasAnalisis from '../../components/GraficasAnalisis.astro';
 import CarreraOficialTabla from '../../components/CarreraOficialTabla.astro';
 import CarreraOficialGraficas from '../../components/CarreraOficialGraficas.astro';
+import IndiceSecciones from '../../components/IndiceSecciones.astro';
 import FuentesResumen from '../../components/FuentesResumen.astro';
 import ComparecenciaSeccion from '../../components/ComparecenciaSeccion.astro';
 import RecorridosGraficas from '../../components/RecorridosGraficas.astro';
@@ -133,6 +134,17 @@ const fuentesPagina = [...new Map(
   ].map((f) => [f.id, f])
 ).values()];
 
+const secciones = [
+  { id: 'tabla', label: 'Nazarenos' },
+  { id: 'graficas', label: 'Por día' },
+  ...(tieneHorarios ? [{ id: 'horarios', label: 'Horarios' }, { id: 'analisis', label: 'Análisis' }] : []),
+  ...(tienePasoReal ? [{ id: 'carrera-oficial', label: 'Carrera Oficial' }] : []),
+  ...(tieneComparecencia ? [{ id: 'comparecencia', label: 'Comparecencia' }] : []),
+  ...(tieneRecorridos ? [{ id: 'recorridos', label: 'Recorridos' }] : []),
+  ...(tieneVelocidades ? [{ id: 'velocidades', label: 'Velocidades' }] : []),
+  { id: 'fuentes', label: 'Fuentes y descargas' },
+];
+
 const title = `Semana Santa de Sevilla ${anio} en datos: nazarenos por hermandad | Open Data`;
 const description =
   `Datos abiertos del conteo oficial de la Semana Santa de Sevilla ${anio}: ${fmt(totalGeneral.noNaz)} nazarenos y ` +
@@ -177,15 +189,18 @@ const jsonLd = {
         <span class="kpi-mini"><strong>{fmt(totalGeneral.noTotal)}</strong> en el cortejo</span>
       </div>
     </div>
-    <div class="anio-cab__links">
+    <nav class="anio-cab__links" aria-label={`Días de ${anio}`}>
       {diasPresentes.map((d) => (
         <a href={`/${anio}/dia/${d.slug}/`}>{d.nombre}</a>
       ))}
-    </div>
+    </nav>
   </section>
+
+  <IndiceSecciones secciones={secciones} />
 
   <!-- Nazarenos -->
   <section class="panel contenedor" id="tabla">
+    <h2 class="visualmente-oculto">Nazarenos y cortejo por hermandad</h2>
     <TablaNazarenos registros={registros} dias={diasPresentes} totalGeneral={totalGeneral} anio={anio} conColumnaDia={false} conRecorridos={tieneRecorridos} />
   </section>
 

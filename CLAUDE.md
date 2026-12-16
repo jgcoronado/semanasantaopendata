@@ -58,6 +58,8 @@ solas.
 - `/[anio]/hermandad/[slug]/` — ficha con datos de **todos** los años.
 - `/[anio]/datos/conteo.{csv,json}` — descargas open data (endpoints `.js`).
 - `/hermandades/` (buscador) y `/comparativa/` (entre años, con selector de año base).
+- `/metodologia/` — procedencia, cálculos y diccionario de campos del CSV/JSON (el build falla si
+  `getDatasetExport()` gana un campo sin documentar ahí).
 
 > Ojo: `/[anio]/horarios/` y `/[anio]/analisis/` ya **no** existen como páginas separadas
 > (los docs antiguos las mencionan); sus gráficas viven ahora en la página del año y del día.

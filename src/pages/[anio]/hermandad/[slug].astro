@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import GraficasHermandad from '../../../components/GraficasHermandad.astro';
+import IndiceSecciones from '../../../components/IndiceSecciones.astro';
 import FuentesResumen from '../../../components/FuentesResumen.astro';
 import RecorridoMapa from '../../../components/RecorridoMapa.astro';
 import { anios, getAnio, fmt, fmtPct, fmtDur, fmtKm, variacion, hayHorarios, getHorariosAnio, aniosConHorarios, hayPasoReal, getPasoReal, getFuentesAnio, getFuentesPorIds, getComparecenciaHermandad, getFuente, hayRecorridos, getVelocidadHermandad, hayGeojson } from '../../../lib/datos.js';
@@ -97,14 +98,14 @@ const celdaVar = (v) => (v == null ? { txt: '—', cls: '' } : { txt: (v > 0 ? '
 const horario = hayHorarios(anioNum) ? getHorariosAnio(anioNum).registros.find((x) => x.id_hdad === r.id_hdad) : null;
 const itinerario = horario
   ? [
-      { punto: 'Salida', hora: horario.horas.salida },
-      { punto: 'La Campana', hora: horario.horas.campana },
-      { punto: 'Sierpes', hora: horario.horas.sierpes },
-      { punto: 'Plaza S. Francisco', hora: horario.horas.plaza },
-      { punto: 'Catedral', hora: horario.horas.catedral },
-      { punto: 'Últ. paso (Catedral)', hora: horario.horas.ultimoPasoFuera },
-      { punto: 'Entrada', hora: horario.horas.entrada, sig: horario.entradaMin >= 1440 },
-    ]
+      ['Salida', 'salida'],
+      ['La Campana', 'campana'],
+      ['Sierpes', 'sierpes'],
+      ['Plaza S. Francisco', 'plaza'],
+      ['Catedral', 'catedral'],
+      ['Últ. paso (Catedral)', 'ultimoPasoFuera'],
+      ['Entrada', 'entrada'],
+    ].map(([punto, k]) => ({ punto, hora: horario.horas[k], sig: horario.min[k] >= 1440 }))
   : [];
 
 // Paso real por La Campana (si existe para el año mostrado).
@@ -141,6 +142,19 @@ const metricasDesglose = [
   { etiqueta: 'Acompañamiento', key: 'acompCortejo' },
   { etiqueta: 'Total cortejo', key: 'noTotal', fuerte: true },
 ];
+
+const secciones = [
+  velocidad && { id: 'velocidad', label: 'Velocidad' },
+  hayGeojson(anioNum, r.id_hdad) && { id: 'recorrido', label: 'Recorrido' },
+  horario && { id: 'horario', label: 'Horario' },
+  pasoReal && { id: 'paso-real', label: 'Paso real' },
+  comparecencia && { id: 'comparecencia', label: 'Comparecencia' },
+  horariosEvolucion.length >= 2 && { id: 'evolucion-horario', label: 'Evolución del horario' },
+  { id: 'desglose', label: 'Desglose' },
+  { id: 'por-anio', label: 'Por año' },
+  { id: 'graficas', label: 'Gráficas' },
+  { id: 'fuentes', label: 'Fuentes' },
+].filter(Boolean);
 
 const title = `${r.nombre} (${r.diaNombre}) ${anio} · nazarenos y cortejo | Semana Santa Open Data`;
 const description =
@@ -215,8 +229,10 @@ const jsonLd = {
     )}
   </section>
 
+  <IndiceSecciones secciones={secciones} />
+
   {velocidad && (
-    <section class="panel contenedor">
+    <section class="panel contenedor" id="velocidad">
       <div class="panel__cab"><h2>Velocidad {anio}</h2></div>
       <p class="descargas-intro">
         Velocidad media de la <strong>cruz de guía</strong> sobre el trazado real, en metros por hora.
@@ -245,7 +261,7 @@ const jsonLd = {
           </tbody>
         </table>
       </div>
-      <nav class="dia-nav dia-nav--enlaces" aria-label="Más">
+      <nav class="dia-nav dia-nav--enlaces" aria-label="Más sobre velocidad">
         <a class="dia-nav__a" href={`/${anio}/datos/recorrido/${slug}.geojson`} download>⬇ GeoJSON recorrido {anio}</a>
         <a class="dia-nav__a dia-nav__der" href={`/${anio}/#velocidades`}>Ver todas las velocidades →</a>
       </nav>
@@ -253,7 +269,7 @@ const jsonLd = {
   )}
 
   {hayGeojson(anioNum, r.id_hdad) && (
-    <section class="panel contenedor">
+    <section class="panel contenedor" id="recorrido">
       <div class="panel__cab"><h2>Recorrido {anio}</h2></div>
       <p class="descargas-intro">
         Trazado real de la estación de penitencia de <strong>{r.nombre}</strong> en {anio}.
@@ -274,7 +290,7 @@ const jsonLd = {
   )}
 
   {horario && (
-    <section class="panel contenedor">
+    <section class="panel contenedor" id="horario">
       <div class="panel__cab"><h2>Horario oficial {anio}</h2></div>
       <p class="descargas-intro">
         Duración <strong>{fmtDur(horario.duracionMin)}</strong> · en Carrera Oficial
@@ -284,30 +300,30 @@ const jsonLd = {
         {itinerario.map((it) => (
           <li>
             <span class="it-punto">{it.punto}</span>
-            <span class="it-hora">{it.hora}{it.sig && <span class="dia-sig"> +1</span>}</span>
+            <span class="it-hora">{it.hora}{it.sig && <span class="dia-sig"> +1<span class="visualmente-oculto"> (día siguiente)</span></span>}</span>
           </li>
         ))}
       </ul>
-      <nav class="dia-nav" aria-label="Más">
+      <nav class="dia-nav" aria-label="Más sobre horario">
         <a class="dia-nav__a dia-nav__der" href={`/${anio}/#horarios`}>Ver todos los horarios →</a>
       </nav>
     </section>
   )}
 
   {pasoReal && (
-    <section class="panel contenedor">
+    <section class="panel contenedor" id="paso-real">
       <div class="panel__cab"><h2>Paso real por La Campana {anio}</h2></div>
       <p class="descargas-intro">
-        Tiempos reales registrados al paso por La Campana durante el desfile de {anio}.
-        El retraso acumulado mide los minutos de adelanto (−) o retraso (+) respecto al horario oficial.
+        Horas oficiales de paso y retraso real con el que se cumplieron en {anio}. El retraso acumulado
+        son los minutos de adelanto (−) o retraso (+) de la jornada respecto al horario oficial.
       </p>
       <ul class="itinerario">
         <li>
-          <span class="it-punto">Cruz de Guía en La Campana</span>
+          <span class="it-punto">Cruz de guía en La Campana (hora oficial)</span>
           <span class="it-hora">{pasoReal.cruzGuiaCampana}</span>
         </li>
         <li>
-          <span class="it-punto">Último paso en La Campana</span>
+          <span class="it-punto">Último paso en La Campana (hora oficial)</span>
           <span class="it-hora">{pasoReal.ultimoPasoCampana}</span>
         </li>
       </ul>
@@ -329,22 +345,19 @@ const jsonLd = {
           <div class="kpi__lbl">Retraso acumulado en Catedral</div>
         </div>
       </div>
-      {pasoReal.tiempoRecortado !== 0 && (
-        <p class="descargas-intro" style="margin-top:1rem">
-          Entre La Campana y la Catedral {pasoReal.tiempoRecortado > 0
-            ? <><strong class="var pos">recuperó {pasoReal.tiempoRecortado} min</strong> respecto al acumulado en Campana.</>
-            : <><strong class="var neg">perdió {Math.abs(pasoReal.tiempoRecortado)} min</strong> adicionales respecto al acumulado en Campana.</>
-          }
-        </p>
-      )}
-      <nav class="dia-nav" aria-label="Más">
+      <p class="descargas-intro" style="margin-top:1rem">
+        Descontado el retraso que ya dejó la cofradía anterior, el paso de {r.nombre} supuso
+        <strong class={`var ${clsRetraso(pasoReal.retrasoRealCampana)}`}>{fmtRetraso(pasoReal.retrasoRealCampana).replace('En hora', '0 min')}</strong> en La Campana y
+        <strong class={`var ${clsRetraso(pasoReal.retrasoRealCatedral)}`}>{fmtRetraso(pasoReal.retrasoRealCatedral).replace('En hora', '0 min')}</strong> en la Catedral.
+      </p>
+      <nav class="dia-nav" aria-label="Más sobre la Carrera Oficial">
         <a class="dia-nav__a dia-nav__der" href={`/${anio}/#carrera-oficial`}>Ver todos los datos de la Carrera Oficial →</a>
       </nav>
     </section>
   )}
 
   {comparecencia && (
-    <section class="panel contenedor">
+    <section class="panel contenedor" id="comparecencia">
       <div class="panel__cab"><h2>De lo anunciado a lo real {anio}</h2></div>
       <p class="descargas-intro">
         Cuántos cofrades salieron realmente frente a los anunciados, según {etiquetaBaseComp}.
@@ -385,14 +398,14 @@ const jsonLd = {
         </p>
       )}
       {comparecencia.nota && <p class="descargas-intro" style="margin-top:0.5rem">{comparecencia.nota}</p>}
-      <nav class="dia-nav" aria-label="Más">
+      <nav class="dia-nav" aria-label="Más sobre la comparecencia">
         <a class="dia-nav__a dia-nav__der" href={`/${anio}/#comparecencia`}>Ver la comparecencia de todas las hermandades →</a>
       </nav>
     </section>
   )}
 
   {horariosEvolucion.length >= 2 && (
-    <section class="panel contenedor">
+    <section class="panel contenedor" id="evolucion-horario">
       <div class="panel__cab"><h2>Evolución del horario</h2></div>
       <p class="descargas-intro">Comparativa de duración y ritmo en los años con horario oficial disponible.</p>
       <div class="tabla-wrap">
@@ -423,7 +436,7 @@ const jsonLd = {
     </section>
   )}
 
-  <section class="panel contenedor">
+  <section class="panel contenedor" id="desglose">
     <div class="panel__cab"><h2>Desglose por año</h2></div>
     <div class="tabla-wrap">
       <table class="datos">
@@ -448,7 +461,7 @@ const jsonLd = {
     </div>
   </section>
 
-  <section class="panel contenedor">
+  <section class="panel contenedor" id="por-anio">
     <div class="panel__cab"><h2>Datos por año</h2></div>
     <div class="tabla-wrap">
       <table class="datos">
@@ -517,12 +530,12 @@ const jsonLd = {
     </section>
   )}
 
-  <section class="panel contenedor">
+  <section class="panel contenedor" id="graficas">
     <div class="panel__cab"><h2>Gráficas</h2></div>
 
     <GraficasHermandad nombre={r.nombre} datos={porAnioAsc} />
 
-    <nav class="dia-nav" aria-label="Más">
+    <nav class="dia-nav" aria-label="Más sobre la hermandad">
       <a class="dia-nav__a" href={`/${anio}/dia/${r.diaSlug}/`}>← Todas las hermandades del {r.diaNombre}</a>
       <a class="dia-nav__a dia-nav__der" href="/comparativa/">Comparar años →</a>
     </nav>

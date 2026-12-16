@@ -14,7 +14,7 @@ const etiquetaTipo = {
 };
 ---
 
-<section class="fuentes-resumen" aria-label="Fuentes de los datos">
+<section class="fuentes-resumen" id="fuentes" aria-label="Fuentes de los datos">
   <div class="fuentes-resumen__cab">
     <h3 class="fuentes-resumen__titulo">Fuentes de los datos</h3>
     {descargas.length > 0 && (
@@ -42,6 +42,7 @@ const etiquetaTipo = {
       </li>
     ))}
   </ul>
+  <p class="fuentes-resumen__metodo"><a href="/metodologia/">Cómo se calculan los datos y qué significa cada campo →</a></p>
 </section>
 
 <style>
@@ -91,6 +92,7 @@ const etiquetaTipo = {
     color: var(--gris);
     font-size: 0.88rem;
   }
+  .fuentes-resumen__metodo { margin: 0.9rem 0 0; }
   .fuentes-resumen__desc a {
     color: var(--morado);
   }

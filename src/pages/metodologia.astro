@@ -1,0 +1,152 @@
+---
+import Base from '../layouts/Base.astro';
+import {
+  anios, dias, getAnio, getDatasetExport, fmt,
+  hayHorarios, hayPasoReal, hayRecorridos, hayVelocidades, hayComparecencia,
+} from '../lib/datos.js';
+
+const title = 'Metodología y diccionario de datos | Semana Santa Open Data';
+const description =
+  'De dónde salen los datos de Semana Santa Open Data, qué es dato publicado y qué es cálculo propio, ' +
+  'y qué significa cada campo de las descargas CSV y JSON.';
+
+const cobertura = anios.map((a) => {
+  const { diasPresentes, totalGeneral } = getAnio(a.anio);
+  const con = new Set(diasPresentes.map((d) => d.slug));
+  return { ...a, totalGeneral, faltan: dias.filter((d) => !con.has(d.slug)).map((d) => d.nombre) };
+});
+const si = (v) => (v ? 'Sí' : 'No');
+
+const campos = {
+  anio: ['Año del conteo', 'Publicado'],
+  id_hermandad: ['Identificador numérico estable de la hermandad en esta web', 'Propio'],
+  hermandad: ['Nombre habitual de la hermandad', 'Propio'],
+  dia: ['Jornada en la que procesiona', 'Publicado'],
+  dia_slug: ['La jornada en formato de URL', 'Propio'],
+  nazarenos: ['Nazarenos, sin contar penitentes', 'Publicado'],
+  penitentes: ['Penitentes', 'Publicado'],
+  total_nazarenos: ['Nazarenos más penitentes. Es la cifra «Nazarenos» de las tablas', 'Publicado'],
+  acolitos: ['Acólitos', 'Publicado'],
+  monaguillos: ['Monaguillos', 'Publicado'],
+  acompanamiento: ['Acompañamiento del cortejo', 'Publicado'],
+  total_cortejo: ['Todos los participantes. Es la cifra «Total cortejo» de las tablas', 'Publicado'],
+  pct_nazarenos_dia: ['Parte de los nazarenos de su día que aporta la hermandad (%)', 'Calculado'],
+  pct_cortejo_dia: ['Parte del cortejo de su día que aporta la hermandad (%)', 'Calculado'],
+};
+const columnas = Object.keys(getDatasetExport(anios[0].anio)[0]);
+// Si cambia la exportación, el build obliga a actualizar el diccionario.
+const sinDocumentar = columnas.filter((c) => !campos[c]);
+if (sinDocumentar.length) throw new Error(`[metodologia] Campos sin documentar: ${sinDocumentar.join(', ')}`);
+---
+
+<Base title={title} description={description}>
+  <section class="hero">
+    <div class="contenedor">
+      <nav class="migas" aria-label="Migas de pan">
+        <a href="/">Inicio</a> <span aria-hidden="true">›</span> <span>Metodología</span>
+      </nav>
+      <h1>Metodología y diccionario de datos</h1>
+      <p>Qué publican las fuentes, qué calcula esta web y qué limitaciones tiene cada dato.</p>
+    </div>
+  </section>
+
+  <section class="panel contenedor prosa">
+    <h2>Dos cifras distintas: nazarenos y cortejo</h2>
+    <p>
+      <strong>Nazarenos</strong> suma nazarenos y penitentes. <strong>Cortejo</strong> añade acólitos,
+      monaguillos y acompañamiento. Por eso el cortejo siempre es igual o mayor.
+    </p>
+  </section>
+
+  <section class="panel contenedor">
+    <div class="panel__cab"><h2>Qué hay de cada año</h2></div>
+    <div class="tabla-wrap">
+      <table class="datos">
+        <caption>Conjuntos de datos disponibles por año.</caption>
+        <thead>
+          <tr>
+            <th class="txt" scope="col">Año</th><th scope="col">Hermandades</th><th scope="col">Horarios</th>
+            <th scope="col">Paso real</th><th scope="col">Recorridos</th><th scope="col">Velocidades</th>
+            <th scope="col">Comparecencia</th><th class="txt" scope="col">Días sin conteo</th>
+          </tr>
+        </thead>
+        <tbody>
+          {cobertura.map((a) => (
+            <tr>
+              <td class="txt fuerte"><a href={`/${a.slug}/`}>{a.anio}</a></td>
+              <td>{fmt(a.totalGeneral.hermandades)}</td>
+              <td>{si(hayHorarios(a.anio))}</td><td>{si(hayPasoReal(a.anio))}</td><td>{si(hayRecorridos(a.anio))}</td>
+              <td>{si(hayVelocidades(a.anio))}</td><td>{si(hayComparecencia(a.anio))}</td>
+              <td class="txt">{a.faltan.join(', ') || 'Ninguno'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <div class="prosa">
+      <p>
+        <strong>«Sin datos» no es cero.</strong> Significa que no hay conteo oficial de esa hermandad o
+        ese día. A menudo se debe a la lluvia o a una suspensión, pero el dato por sí solo no lo confirma.
+      </p>
+      <p>
+        Como cada año cubre días y hermandades distintos, los totales anuales no se pueden comparar
+        directamente. La <a href="/comparativa/">comparativa</a> enfrenta cada día y cada hermandad consigo misma.
+      </p>
+    </div>
+  </section>
+
+  <section class="panel contenedor prosa">
+    <h2>Qué es publicado y qué es calculado</h2>
+    <h3>Publicado por las fuentes y transcrito aquí</h3>
+    <ul>
+      <li>El conteo de participantes y los horarios oficiales, del Consejo de Hermandades.</li>
+      <li>El retraso acumulado en La Campana y en la Catedral.</li>
+      <li>La comparecencia (anunciados frente a los que salieron), de boletines y anuarios de cada hermandad.</li>
+    </ul>
+    <h3>Calculado por esta web</h3>
+    <ul>
+      <li><strong>Porcentajes del día:</strong> la cifra de la hermandad entre la suma de las contadas ese día.</li>
+      <li><strong>Variación entre años:</strong> diferencia entre los dos años, dividida por el más antiguo. Solo si hay dato en ambos.</li>
+      <li><strong>Duración:</strong> de la salida a la entrada, según el horario oficial.</li>
+      <li><strong>Tiempo en Carrera Oficial:</strong> desde que la cruz de guía llega a La Campana hasta que el último paso sale de la Catedral.</li>
+      <li><strong>Retraso de cada hermandad:</strong> el acumulado tras su paso menos el que dejó la anterior de ese día.</li>
+    </ul>
+    <h3>Estimado</h3>
+    <ul>
+      <li><strong>Recorridos:</strong> trazados elaborados por esta web sobre el itinerario oficial. En 2026, algunos tramos nuevos están en línea recta, pendientes de ajuste.</li>
+      <li><strong>Velocidades:</strong> distancia de esos trazados entre el tiempo del horario oficial. No son velocidades medidas en la calle.</li>
+      <li><strong>Nazarenos en la calle:</strong> suma, cada 5 minutos, de las hermandades que según el horario están fuera. Cuenta el cortejo completo desde la salida hasta la entrada.</li>
+    </ul>
+  </section>
+
+  <section class="panel contenedor" id="diccionario">
+    <div class="panel__cab"><h2>Diccionario de la descarga del conteo</h2></div>
+    <div class="tabla-wrap">
+      <table class="datos">
+        <caption>Campos de los ficheros CSV y JSON del conteo. Hay una fila por hermandad.</caption>
+        <thead><tr><th class="txt" scope="col">Campo</th><th class="txt" scope="col">Significado</th><th class="txt" scope="col">Origen</th></tr></thead>
+        <tbody>
+          {columnas.map((c) => (
+            <tr><td class="txt"><code>{c}</code></td><td class="txt celda-larga">{campos[c][0]}</td><td class="txt">{campos[c][1]}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <div class="prosa">
+      <p>El CSV usa codificación UTF-8, coma como separador y punto decimal.</p>
+      <ul>
+        {anios.map((a) => (
+          <li>Conteo {a.anio}: <a href={`/${a.slug}/datos/conteo.csv`} download>CSV</a> · <a href={`/${a.slug}/datos/conteo.json`}>JSON</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .prosa { line-height: 1.6; }
+  .prosa p, .prosa ul { max-width: 72ch; }
+  .prosa li { margin-bottom: 0.35rem; }
+  .prosa h3 { font-size: 1.05rem; margin: 1.3rem 0 0.3rem; }
+  .celda-larga { white-space: normal !important; min-width: 16rem; }
+</style>
