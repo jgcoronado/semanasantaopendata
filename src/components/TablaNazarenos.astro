@@ -69,7 +69,7 @@ const etiquetaColspan = conColumnaDia ? 2 : 1;
     <thead>
       <tr>
         {columnas.map((c) => (
-          <th class={`orden${c.txt ? ' txt' : ''}`} data-key={c.key} data-tipo={c.tipo} scope="col">
+          <th class={`orden${c.txt ? ' txt' : ''}${c.key === 'nombre' ? ' col-fija' : ''}`} data-key={c.key} data-tipo={c.tipo} scope="col">
             <button type="button">
               <span>{c.etiqueta}</span><span class="flecha" aria-hidden="true"></span>
             </button>
@@ -89,12 +89,12 @@ const etiquetaColspan = conColumnaDia ? 2 : 1;
           data-nototal={r.noTotal}
           data-pcttotal={r.pctTotal}
           data-metros={r.metros ?? ''}
-          style={`background-color:${diaBg(r.diaOrden)}`}
+          style={`background-color:${diaBg(r.diaOrden)};--fila-bg:${diaBg(r.diaOrden)}`}
         >
           {conColumnaDia && (
             <td class="txt"><a class="pildora-dia" href={`/${anio}/dia/${r.diaSlug}/`}>{r.diaNombre}</a></td>
           )}
-          <td class="txt"><a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a></td>
+          <td class="txt col-fija"><a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a></td>
           <td class="fuerte">{fmt(r.noNaz)}</td>
           <td>{fmtPct(r.pctNaz)}</td>
           <td class="fuerte">{fmt(r.noTotal)}</td>
