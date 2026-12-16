@@ -75,6 +75,8 @@ const etiqueta = etiquetaTipo[fuente.tipo] ?? fuente.tipo;
     background: color-mix(in srgb, var(--fuente-color) 16%, transparent);
     text-decoration: none;
   }
+  /* Nombres largos: en móviles estrechos se parten en vez de desbordar la página. */
+  @media (max-width: 400px) { .fuente-badge { max-width: 100%; white-space: normal; } }
   .fuente-badge__dot {
     width: 0.45rem;
     height: 0.45rem;
