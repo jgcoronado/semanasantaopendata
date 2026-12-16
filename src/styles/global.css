@@ -4,6 +4,9 @@
   --oro: #c8a24a;
   --tinta: #1c1a22;
   --gris: #6b6776;
+  --gris-osc: #4d4958; /* texto secundario sobre filas tintadas (AA) */
+  --sube: #145a36;
+  --baja: #94301c;
   --linea: #e7e3ee;
   --fondo: #faf9fc;
   --fondo-alt: #f3f0f8;
@@ -76,7 +79,8 @@ a { color: var(--morado); }
     -webkit-overflow-scrolling: touch;
   }
   .nav::-webkit-scrollbar { display: none; }
-  .nav a { flex: 0 0 auto; }
+  .nav { gap: 0; font-size: 0.9rem; }
+  .nav a { flex: 0 0 auto; padding-inline: 0.5rem; }
 }
 
 /* ---------- Hero ---------- */
@@ -97,14 +101,29 @@ a { color: var(--morado); }
 .anio-cab__links a.activo { font-weight: 700; background: var(--fondo-alt); }
 .anio-cab__dl { color: var(--gris) !important; }
 .anio-cab__dl:hover { color: var(--morado) !important; }
-@media (max-width: 600px) { .anio-cab__top { flex-direction: column; } }
+@media (max-width: 600px) {
+  .anio-cab__top { flex-direction: column; }
+  /* Los nueve días en una fila deslizable, no en cinco. */
+  .anio-cab__links { flex-wrap: nowrap; overflow-x: auto; gap: 0.2rem; }
+  .anio-cab__links a { flex: 0 0 auto; }
+}
 
 /* ---------- Hub (home) ---------- */
 .hub { padding-block: clamp(1.8rem, 4vw, 2.8rem); }
-.hub__titulo { font-size: clamp(1.2rem, 2.5vw, 1.5rem); font-weight: 700; color: var(--gris); margin: 0 0 1.2rem; letter-spacing: 0.01em; }
+.hub__titulo { font-size: clamp(1.7rem, 4.5vw, 2.5rem); line-height: 1.12; margin: 0 0 0.6rem; max-width: 22ch; }
+.hub__intro { color: var(--gris); font-size: 1.05rem; max-width: 62ch; margin: 0 0 1.6rem; }
+.hub h2 { font-size: 1.3rem; margin: 2.4rem 0 0.9rem; }
+.hub h2:first-of-type { margin-top: 0; }
+.hub__nota { color: var(--gris); font-size: 0.9rem; max-width: 72ch; }
+.anio-card__num { font-size: 1.5rem; font-weight: 800; color: var(--morado-osc); line-height: 1.15; }
+.anio-card__num small { font-size: 0.95rem; font-weight: 400; color: var(--tinta); }
+.anio-card__titulo { font-size: 1.15rem; font-weight: 700; color: var(--morado); }
+.anio-card__datasets { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.3rem; }
+.hub__faq { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.4rem 2rem; }
+.hub__faq h3 { font-size: 1rem; margin: 0.6rem 0 0.2rem; color: var(--morado-osc); }
+.hub__faq p { margin: 0; color: var(--gris); }
 .anio-card--cta { border-color: var(--linea); background: var(--fondo-alt); }
 .anio-card--cta:hover { border-color: var(--morado); }
-.anio-card__anio--cta { font-size: 1.6rem; color: var(--morado); }
 
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-top: 1.6rem; }
 .kpi { background: var(--blanco); border: 1px solid var(--linea); border-radius: var(--radio); padding: 1rem 1.1rem; box-shadow: var(--sombra); }
@@ -116,8 +135,7 @@ a { color: var(--morado); }
 
 /* ---------- Migas de pan ---------- */
 .migas { font-size: 0.9rem; color: var(--gris); margin-bottom: 0.6rem; }
-.migas a { color: var(--morado); text-decoration: none; }
-.migas a:hover { text-decoration: underline; }
+.migas a { color: var(--morado); }
 .migas span[aria-hidden] { margin-inline: 0.3rem; opacity: 0.6; }
 
 /* ---------- Rejilla de días ---------- */
@@ -174,20 +192,67 @@ a { color: var(--morado); }
 @media (max-width: 600px) { .kpi-mini { white-space: normal; } }
 
 /* ---------- Controles de tabla (buscador + día) ---------- */
-.tabla-controles { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 0.75rem; }
+.tabla-controles { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: end; margin-bottom: 0.75rem; }
 .tabla-controles input[type="search"] {
   font: inherit; font-size: 0.97rem; padding: 0.5rem 0.9rem;
   border: 1px solid var(--linea); border-radius: 8px; background: var(--blanco);
-  flex: 1 1 220px; min-width: 160px;
+  width: 100%; color: var(--tinta);
 }
 .tabla-controles input[type="search"]:focus { outline: 2px solid var(--morado); outline-offset: 1px; border-color: var(--morado); }
 
+/* Botón de texto junto a los filtros */
+.btn-texto {
+  font: inherit; font-size: 0.93rem; font-weight: 600; color: var(--morado); cursor: pointer;
+  background: var(--blanco); border: 1px solid var(--morado); border-radius: 8px; padding: 0.45rem 0.8rem;
+}
+.btn-texto:hover { background: var(--fondo-alt); }
+.btn-texto[aria-pressed="true"] { background: var(--morado); color: var(--blanco); }
+.btn-texto[hidden] { display: none; }
+.tabla-controles .campo select { padding-block: 0.56rem; }
+.campo--buscar { flex: 1 1 220px; max-width: 420px; }
+
+/* Vista resumida en móvil: nombre, nazarenos y cortejo. Sin JS se ven todas las columnas. */
+.solo-movil { display: none; }
+@media (max-width: 600px) and (scripting: enabled) {
+  .solo-movil { display: inline-block; }
+  table.datos--resumible:not(.completa) .col-extra { display: none; }
+  /* Las tres columnas que quedan deben caber a 320 px sin deslizar. */
+  table.datos--resumible:not(.completa) :is(th, td) { padding-inline: 0.45rem !important; }
+  table.datos--resumible:not(.completa) thead th { white-space: normal; letter-spacing: 0; font-size: 0.7rem; }
+  table.datos--resumible:not(.completa) .col-fija { min-width: 0; }
+}
+
+@media (max-width: 350px) and (scripting: enabled) {
+  table.datos--resumible:not(.completa) :is(th, td) { padding-inline: 0.2rem !important; }
+  table.datos--resumible:not(.completa) { font-size: 0.86rem; }
+}
+
+/* ---------- Índice de secciones (páginas largas) ---------- */
+.indice { position: sticky; top: 0; z-index: 1100; background: var(--fondo); border-bottom: 1px solid var(--linea); }
+.indice ul { display: flex; gap: 0.2rem; list-style: none; margin-block: 0; padding-block: 0.3rem; overflow-x: auto; scrollbar-width: none; }
+.indice ul::-webkit-scrollbar { display: none; }
+.indice li { flex: 0 0 auto; }
+.indice a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 0.7rem; border-radius: 6px; font-size: 0.92rem; text-decoration: none; white-space: nowrap; }
+.indice a:hover { text-decoration: underline; }
+.indice a:focus-visible { outline-offset: -2px; }
+.indice a[aria-current] { background: var(--morado); color: var(--blanco); font-weight: 600; }
+.indice ~ [id], .indice ~ * [id] { scroll-margin-top: 4rem; }
+
 /* ---------- Tabla ---------- */
-.tabla-wrap { overflow-x: auto; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--blanco); box-shadow: var(--sombra); }
+/* Escritorio: `overflow: clip` no crea caja de scroll, así la cabecera se pega a la ventana. */
+.tabla-wrap { overflow: clip; container-type: inline-size; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--blanco); box-shadow: var(--sombra); }
 table.datos { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
 table.datos caption { text-align: left; padding: 0.75rem 1rem 0; color: var(--gris); font-size: 0.85rem; caption-side: top; }
+.indice ~ * table.datos thead th { top: 2.9rem; }
+/* Por debajo de este ancho las tablas pueden no caber: se desplazan dentro de su caja, con la
+   cabecera fija, y la leyenda se queda del ancho visible en vez de cortarse. */
+@media (max-width: 1000px) {
+  .tabla-wrap { overflow: auto; max-height: 80vh; max-height: 80svh; }
+  .tabla-wrap caption { position: sticky; left: 0; width: 100cqi; box-sizing: border-box; }
+  .indice ~ * table.datos thead th { top: 0; }
+}
 table.datos thead th {
-  position: sticky; top: 0;
+  position: sticky; top: 0; z-index: 2;
   background: var(--fondo-alt);
   text-align: right;
   padding: 0.6rem 0.8rem;
@@ -224,7 +289,7 @@ table.datos tbody tr:hover { background: var(--fondo-alt) !important; }
     box-shadow: inset -1px 0 0 var(--linea);
     white-space: normal; min-width: 8.5rem; max-width: 11rem;
   }
-  table.datos thead th.col-fija { z-index: 2; background: var(--fondo-alt); }
+  table.datos thead th.col-fija { z-index: 3; background: var(--fondo-alt); }
   table.datos tbody tr:hover td.col-fija { background-image: linear-gradient(var(--fondo-alt), var(--fondo-alt)); }
   table.datos tbody tr.fila-resaltada td.col-fija { background-image: linear-gradient(var(--resalte), var(--resalte)); }
 }
@@ -323,14 +388,15 @@ table.datos tbody tr.fila-resaltada td.txt { font-weight: 700; color: var(--mora
 
 /* ---------- Variación interanual ---------- */
 td.var { font-weight: 600; white-space: nowrap; }
-.var.pos { color: #1f7a4d; }
-.var.neg { color: #b5462f; }
+.var.pos { color: var(--sube); }
+.var.neg { color: var(--baja); }
+table.datos tbody td.sd { color: var(--gris-osc); font-size: 0.85em; font-style: italic; font-weight: 400; }
 
 /* ---------- Año en H1 de hermandad ---------- */
-.h1-anio { color: var(--oro); font-weight: 700; }
+.h1-anio { color: #856514; font-weight: 700; }
 
 /* ---------- Horarios ---------- */
-.dia-sig { color: var(--gris); font-size: 0.75em; }
+.dia-sig { color: var(--gris-osc); font-size: 0.75em; }
 .itinerario { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.6rem; margin: 0.4rem 0 0; padding: 0; list-style: none; }
 .itinerario li { background: var(--blanco); border: 1px solid var(--linea); border-radius: 8px; padding: 0.6rem 0.7rem; }
 .itinerario .it-punto { font-size: 0.78rem; color: var(--gris); display: block; }
@@ -354,7 +420,8 @@ table.datos thead th.col-actual { background: #f6eccf; color: var(--morado-osc);
 .hdad-item a:hover { transform: translateY(-2px); border-color: var(--morado); }
 .hdad-item__nombre { font-weight: 700; color: var(--morado-osc); }
 .hdad-item__meta { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
-.hdad-item__cortejo { font-size: 0.8rem; color: var(--gris); }
+.hdad-item__cortejo { font-size: 0.85rem; color: var(--gris); }
+.hdad-dia__n { font-weight: 400; text-transform: none; letter-spacing: 0; }
 .hdad-vacio { color: var(--gris); padding: 1rem 0; }
 
 /* ---------- Focus visible global (WCAG 2.4.7 / 2.4.11) ---------- */
@@ -431,12 +498,14 @@ table.datos th.orden button:focus-visible {
 @media (pointer: coarse) {
   .nav a,
   .anio-cab__links a,
+  .indice a,
   .dia-nav__a { min-height: 44px; display: inline-flex; align-items: center; }
   table.datos th.orden button { min-height: 44px; }
   .campo select,
   .tabla-controles input[type="search"],
   .buscador input { min-height: 44px; }
   .segmento label { min-height: 44px; }
+  .btn-texto { min-height: 44px; }
   .btn { min-height: 44px; display: inline-flex; align-items: center; }
 }
 

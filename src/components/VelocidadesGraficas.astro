@@ -86,7 +86,7 @@ const fmtVel = (n) => n.toLocaleString('es-ES') + ' m/h';
     <p class="grafica__nota visualmente-oculto">Gráfica de dispersión: cada punto representa una cofradía, con la velocidad de ida en el eje horizontal y la de vuelta en el vertical, ambas en metros por hora. El color y la forma del punto indican el día procesional.</p>
   </figure>
   {anio && (
-    <nav class="dia-nav" aria-label="Descargas de recorridos">
+    <nav class="dia-nav" aria-label="Descargas de los trazados de velocidad">
       <a class="dia-nav__a" href={`/${anio}/datos/recorridos.geojson`} download>⬇ GeoJSON recorridos {anio}</a>
     </nav>
   )}

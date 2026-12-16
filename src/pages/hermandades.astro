@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import FuentesResumen from '../components/FuentesResumen.astro';
-import { getComparativaHermandades, anios, anioPrincipal, dias, getFuentesAnio } from '../lib/datos.js';
+import { fmt, getComparativaHermandades, anios, anioPrincipal, dias, getFuentesAnio } from '../lib/datos.js';
 
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
@@ -35,6 +35,9 @@ const description =
 <Base title={title} description={description} hermandadesActiva={true}>
   <section class="hero">
     <div class="contenedor">
+      <nav class="migas" aria-label="Migas de pan">
+        <a href="/">Inicio</a> <span aria-hidden="true">›</span> <span>Hermandades</span>
+      </nav>
       <h1>Hermandades</h1>
       <p>Busca una hermandad para ver su ficha con los datos de todos los años.</p>
       <div class="buscador">
@@ -57,14 +60,14 @@ const description =
         if (!hdades.length) return null;
         return (
           <div class="hdad-dia" data-dia={dia.slug}>
-            <h2 class="hdad-dia__titulo">{dia.nombre}</h2>
+            <h2 class="hdad-dia__titulo">{dia.nombre} <span class="hdad-dia__n">· {hdades.length} hermandad{hdades.length === 1 ? '' : 'es'}</span></h2>
             <ul class="hdad-lista">
               {hdades.map((h) => (
                 <li class="hdad-item" data-nombre={h.busqueda}>
                   <a href={`/${h.anioEnlace}/hermandad/${h.slug}/`}>
                     <span class="hdad-item__nombre">{h.nombre}</span>
                     <span class="hdad-item__meta">
-                      <span class="hdad-item__cortejo">Cortejo de {h.porAnio[2026]?.noTotal.toLocaleString('es-ES')} personas en el año 2026</span>
+                      <span class="hdad-item__cortejo"><strong>{fmt(h.porAnio[h.anioEnlace].noNaz)}</strong> nazarenos · {fmt(h.porAnio[h.anioEnlace].noTotal)} en el cortejo ({h.anioEnlace})</span>
                     </span>
                   </a>
                 </li>
@@ -74,7 +77,7 @@ const description =
         );
       })}
     </div>
-    <p class="hdad-vacio" id="hdad-vacio" hidden>No hay ninguna hermandad con ese nombre.</p>
+    <p class="hdad-vacio" id="hdad-vacio" hidden>No hay ninguna hermandad con ese nombre. Prueba con una parte del nombre, por ejemplo «gran» o «cruz».</p>
   </section>
 
   <script>

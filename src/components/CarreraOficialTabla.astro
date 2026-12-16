@@ -43,8 +43,7 @@ const columnas = [
   <table class="datos" id="tabla-carrera">
     <caption>
       «Retraso Campana/Catedral» = minutos que añadió (o recuperó) esa hermandad al acumulado del día en cada punto.
-      «Dur. real» = Dur. oficial + Retraso. «Tiempo recortado» = Retraso Campana − Retraso Catedral
-      (positivo → fue más rápida entre los dos puntos). Pulsa una cabecera para ordenar.
+      «Dur. real» = Dur. oficial + Retraso. Pulsa una cabecera para ordenar.
     </caption>
     <thead>
       <tr>
@@ -63,11 +62,10 @@ const columnas = [
           data-diaorden={r.diaOrden}
           data-nombre={r.nombre}
           data-tiempopasooficial={r.tiempoPasoOficial}
-          data-retraso-real-campana={r.retrasoRealCampana}
-          data-tiempopasorealdecampana={r.tiempoPasoRealCampana}
-          data-retraso-real-catedral={r.retrasoRealCatedral}
-          data-tiempopasorealatedral={r.tiempoPasoRealCatedral}
-          data-tiemporecortado={r.tiempoRecortado}
+          data-retrasorealcampana={r.retrasoRealCampana}
+          data-tiempopasorealcampana={r.tiempoPasoRealCampana}
+          data-retrasorealcatedral={r.retrasoRealCatedral}
+          data-tiempopasorealcatedral={r.tiempoPasoRealCatedral}
         >
           {conColumnaDia && <td class="txt"><span class="pildora-dia">{r.diaNombre}</span></td>}
           <td class="txt col-fija">{tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}</td>
@@ -88,8 +86,8 @@ const columnas = [
 </div>
 
 <style>
-  .positivo { color: #198038; font-weight: 600; }
-  .negativo { color: #da1e28; font-weight: 600; }
+  .positivo { color: var(--sube); font-weight: 600; }
+  .negativo { color: var(--baja); font-weight: 600; }
 </style>
 
 <script>
@@ -102,11 +100,8 @@ const columnas = [
     const contador = document.getElementById('contador-car');
     let ordenKey = null, ordenAsc = true;
 
-    // Normalizar clave: quitar guiones para que coincida con dataset.*
-    const dataKey = (key) => key.replace(/-/g, '').toLowerCase();
-
     const valor = (f, key, tipo) => {
-      const raw = f.dataset[dataKey(key)];
+      const raw = f.dataset[key.toLowerCase()];
       return tipo === 'num' ? (raw === '' || raw == null ? -Infinity : parseFloat(raw)) : (raw || '').toLowerCase();
     };
 

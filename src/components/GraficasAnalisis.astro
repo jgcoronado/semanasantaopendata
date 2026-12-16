@@ -151,9 +151,9 @@ const datosCliente = {
     </div>
     <p class="descargas-intro">
       Variación en número de participantes y duración de la estación de penitencia entre ambos años.
-      Las hermandades marcadas con <strong>sin datos</strong> no procesionaron ese año (posible lluvia o suspensión).
+      Las hermandades marcadas con <strong>sin datos</strong> no tienen conteo oficial ese año (a menudo por lluvia o suspensión, pero el dato no lo confirma).
     </p>
-    <div style="overflow-x:auto">
+    <div class="tabla-wrap">
       <table class="tabla-comparativa">
         <caption>Comparativa de participantes y duración entre {anioActual} y {comparativaAnio} por hermandad.</caption>
         <thead>
@@ -219,10 +219,10 @@ const datosCliente = {
       Las siguientes hermandades figuran en el calendario oficial pero no tienen datos de conteo
       ese año, posiblemente por lluvia o suspensión.
     </p>
-    <div style="columns:2;gap:2rem">
+    <div style="columns:2 12rem;gap:2rem">
       {sinDatosPorDia.map((g) => (
         <div style="margin-bottom:1rem">
-          <h3 style={`margin:0 0 .3rem;font-size:.9rem;color:${COLORES_9[(g.dia.orden - 1) % 9]}`}>{g.dia.nombre}</h3>
+          <h3 style={`margin:0 0 .3rem;font-size:.9rem;padding-left:.5rem;border-left:4px solid ${COLORES_9[(g.dia.orden - 1) % 9]}`}>{g.dia.nombre}</h3>
           <ul style="list-style:none;padding:0;margin:0">
             {g.hermandades.map((r) => (
               <li style="margin-bottom:.3rem"><strong>{r.nombre}</strong></li>
@@ -486,9 +486,9 @@ const datosCliente = {
   .tabla-comparativa th { background:var(--fondo-alt, #f6f3fa); font-weight:600; }
   .tabla-comparativa td.num { text-align:right; font-variant-numeric:tabular-nums; }
   .tabla-comparativa tr:hover td { background:var(--fondo-alt, #f6f3fa) !important; }
-  .sube { color:#2a7a3b; }
-  .baja { color:#c0392b; }
-  .sin-datos { color:var(--gris-medio, #888); font-style:italic; font-size:.85em; }
+  .sube { color:var(--sube); }
+  .baja { color:var(--baja); }
+  .sin-datos { color:var(--gris-osc); font-style:italic; font-size:.85em; }
   .boxplot-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
   @media (max-width:700px) { .boxplot-grid { grid-template-columns:1fr; } }
 </style>

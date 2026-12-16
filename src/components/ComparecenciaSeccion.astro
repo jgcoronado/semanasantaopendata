@@ -221,8 +221,7 @@ const datosCliente = {
     text-transform: uppercase;
     letter-spacing: 0.3px;
     font-weight: 700;
-    color: var(--gris);
-    opacity: 0.8;
+    color: var(--gris-osc);
   }
   .comp-descargas {
     margin: 0 0 1.2rem;
@@ -266,7 +265,7 @@ const datosCliente = {
   .comp-card__titulo a:hover { text-decoration: underline; }
   .comp-card__dia {
     font-size: 0.72rem;
-    color: var(--dia-color);
+    color: color-mix(in srgb, var(--dia-color) 60%, #000);
     font-weight: 700;
     white-space: nowrap;
   }
@@ -279,7 +278,7 @@ const datosCliente = {
     gap: 0.5rem 1.1rem;
   }
   .comp-card__kpis li { display: flex; flex-direction: column; line-height: 1.15; }
-  .comp-card__kpis strong { font-size: 1.15rem; color: var(--dia-color); }
+  .comp-card__kpis strong { font-size: 1.15rem; color: color-mix(in srgb, var(--dia-color) 60%, #000); }
   .comp-card__kpis span { font-size: 0.74rem; color: var(--gris); }
   .comp-card__linea { margin: 0.3rem 0; font-size: 0.85rem; }
   .comp-card__aviso { color: var(--gris); font-style: italic; }

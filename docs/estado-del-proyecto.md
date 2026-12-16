@@ -61,6 +61,8 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
   `dia/[dia].zip` — trazados GeoJSON (fuente única: `public/geojson/AAAA/`).
 - `/2026/datos/conteo.csv` y `conteo.json` — descargas open data por año.
 - `/hermandades/` — índice con **buscador** en vivo de todas las hermandades.
+- `/metodologia/` — procedencia, dato publicado frente a calculado, cobertura por año y
+  diccionario de campos (el build falla si la exportación gana un campo sin documentar).
 - `/comparativa/` — comparativa por día y por hermandad, con conmutador de métrica
   (nazarenos / cortejo) y **selector del año base** de la variación.
 
