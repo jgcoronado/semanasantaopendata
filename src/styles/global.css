@@ -140,6 +140,11 @@ a { color: var(--morado); }
 .dia-nav__a:hover { text-decoration: underline; }
 .dia-nav__centro { color: var(--gris); font-weight: 500; }
 .dia-nav__der { margin-left: auto; }
+/* Enlaces sueltos (no anterior/siguiente): en móvil, uno por línea en vez de partirse. */
+@media (max-width: 600px) {
+  .dia-nav--enlaces { flex-direction: column; align-items: flex-start; gap: 0.2rem; }
+  .dia-nav--enlaces .dia-nav__der { margin-left: 0; }
+}
 
 /* ---------- Descargas ---------- */
 .descargas-intro { color: var(--gris); margin-top: -0.2rem; }
@@ -222,6 +227,32 @@ table.datos tbody tr:hover { background: var(--fondo-alt) !important; }
   table.datos thead th.col-fija { z-index: 2; background: var(--fondo-alt); }
   table.datos tbody tr:hover td.col-fija { background-image: linear-gradient(var(--fondo-alt), var(--fondo-alt)); }
   table.datos tbody tr.fila-resaltada td.col-fija { background-image: linear-gradient(var(--resalte), var(--resalte)); }
+}
+/* Velocidad por tramos (ficha): debe caber entera en el móvil, sin cifras partidas. */
+table.datos--tramos tbody th { padding: 0.55rem 0.8rem; text-align: left; font-weight: 600; border-bottom: 1px solid var(--linea); }
+table.datos--tramos tbody tr:last-child > * { border-bottom: 0; }
+table.datos--tramos .tramo-desc { display: block; font-size: 0.8rem; font-weight: 400; color: var(--gris); }
+/* Móvil: cada tramo en dos líneas (nombre y velocidad arriba; detalle, km y tiempo debajo).
+   Los role="…" del marcado conservan la semántica de tabla al cambiar el display. */
+@media (max-width: 600px) {
+  table.datos--tramos, table.datos--tramos tbody { display: block; }
+  table.datos--tramos thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.datos--tramos tbody tr {
+    display: grid; grid-template-columns: 1fr auto auto; gap: 0.1rem 0.6rem; align-items: baseline;
+    padding: 0.7rem 0.85rem; border-bottom: 1px solid var(--linea);
+  }
+  table.datos--tramos tbody tr:last-child { border-bottom: 0; }
+  table.datos--tramos tbody tr > * { padding: 0; border: 0; }
+  table.datos--tramos tbody th { display: contents; font-size: 1rem; }
+  table.datos--tramos .tramo-nombre { grid-area: 1 / 1; font-size: 1rem; }
+  table.datos--tramos .tramo-desc { grid-area: 2 / 1; }
+  table.datos--tramos .tramo-vel { grid-area: 1 / 2 / 2 / 4; font-size: 1.1rem; }
+  table.datos--tramos .tramo-km { grid-area: 2 / 2; font-size: 0.85rem; }
+  table.datos--tramos .tramo-min { grid-area: 2 / 3; font-size: 0.85rem; }
+}
+@media (max-width: 350px) {
+  table.datos--tramos .tramo-desc { font-size: 0.72rem; }
+  table.datos--tramos :is(.tramo-km, .tramo-min) { font-size: 0.78rem; }
 }
 .pildora-dia { display: inline-block; font-size: 0.78rem; padding: 0.12rem 0.5rem; border-radius: 999px; background: var(--fondo-alt); color: var(--morado-osc); border: 1px solid var(--linea); }
 
