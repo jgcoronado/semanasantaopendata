@@ -36,6 +36,7 @@ const datosCliente = {
 
 <script>
   import { Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip } from 'chart.js';
+  import { graficaDiferida } from '../lib/grafica-diferida.js';
   Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip);
 
   const datos = JSON.parse(document.getElementById('datos-composicion-dia').textContent);
@@ -64,12 +65,12 @@ const datosCliente = {
     },
   };
 
-  new Chart(document.getElementById('grafica-dia-pct-naz'), {
+  graficaDiferida(document.getElementById('grafica-dia-pct-naz'), {
     type: 'bar',
     data: { labels, datasets: [{ data: datos.hermandades.map((h) => h.pctNaz), backgroundColor: colBase }] },
     options: opciones,
   });
-  new Chart(document.getElementById('grafica-dia-pct-total'), {
+  graficaDiferida(document.getElementById('grafica-dia-pct-total'), {
     type: 'bar',
     data: { labels, datasets: [{ data: datos.hermandades.map((h) => h.pctTotal), backgroundColor: colBase }] },
     options: opciones,

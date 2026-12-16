@@ -68,6 +68,7 @@ const hayVariosAnios = datos.length >= 2;
 <script type="application/json" id="datos-graficas-hdad" set:html={JSON.stringify(datosCliente)}></script>
 <script>
   import { Chart, PieController, ArcElement, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend } from 'chart.js';
+  import { graficaDiferida } from '../lib/grafica-diferida.js';
   Chart.register(PieController, ArcElement, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
 
   const datos = JSON.parse(document.getElementById('datos-graficas-hdad').textContent);
@@ -110,7 +111,7 @@ const hayVariosAnios = datos.length >= 2;
   document.querySelectorAll('canvas.pie-anio').forEach((cv) => {
     const anio = Number(cv.dataset.anio);
     const p = datosPie(anio);
-    const ch = new Chart(cv, {
+    const ch = graficaDiferida(cv, {
       type: 'pie',
       plugins: [pctEnTarta],
       data: {
@@ -155,7 +156,7 @@ const hayVariosAnios = datos.length >= 2;
   const PALETA_ANIOS = ['#5b2a86', '#c8a24a', '#3d8a6b', '#b5462f', '#2f6fb5'];
   const cvHist = document.getElementById('hist-hdad');
   if (cvHist) {
-    new Chart(cvHist, {
+    graficaDiferida(cvHist, {
       type: 'bar',
       data: {
         labels: ['Nazarenos', 'Cortejo total'],
@@ -193,7 +194,7 @@ const hayVariosAnios = datos.length >= 2;
       { key: 'monaguillos',  label: 'Monaguillos' },
       { key: 'acompCortejo', label: 'Acompañamiento' },
     ];
-    new Chart(cvComp, {
+    graficaDiferida(cvComp, {
       type: 'bar',
       data: {
         labels: datos.composicion.map((x) => String(x.anio)),

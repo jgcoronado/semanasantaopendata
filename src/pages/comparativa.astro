@@ -143,6 +143,7 @@ const description =
   <script type="application/json" id="datos-comparativa" set:html={JSON.stringify(datosGrafica)}></script>
   <script>
     import { Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend } from 'chart.js';
+    import { graficaDiferida } from '../lib/grafica-diferida.js';
     Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
 
     const datos = JSON.parse(document.getElementById('datos-comparativa').textContent);
@@ -157,7 +158,7 @@ const description =
     let metrica = 'noNaz';
     let base = datos.anios[1];
 
-    const chart = new Chart(document.getElementById('grafica-comparativa'), {
+    const chart = graficaDiferida(document.getElementById('grafica-comparativa'), {
       type: 'bar',
       data: {
         labels: datos.dias,

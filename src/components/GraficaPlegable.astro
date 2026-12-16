@@ -1,0 +1,15 @@
+---
+// Envuelve el lienzo de una gráfica con una barra por hermandad. Si hay muchas (toda la semana),
+// en móvil se muestra plegada para no añadir más de un metro de scroll; en escritorio se abre sola
+// (script en Base.astro). La gráfica es diferida: no se crea hasta que se despliega.
+const { n, umbral = 20 } = Astro.props;
+const plegable = n > umbral;
+---
+{plegable ? (
+  <details class="plegable" data-abrir-escritorio>
+    <summary>Mostrar gráfica ({n} hermandades)</summary>
+    <slot />
+  </details>
+) : (
+  <slot />
+)}
