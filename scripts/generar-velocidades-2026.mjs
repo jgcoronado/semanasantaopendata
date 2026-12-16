@@ -14,7 +14,8 @@
 //     y se insertan puntos cada 5 m. Las distancias parciales se leen sobre ese muestreo.
 //   - Punto de fin de Carrera Oficial ("catedral") = coordenada fija -5.9925187, 37.3860585,
 //     común a todas las rutas (a <10 m del trazado, salvo Candelaria que lo tiene simplificado).
-//   - Punto de La Campana = Point "La Campana" propio de cada geojson.
+//   - Punto de La Campana = coordenada fija, idéntica en los 61 trazados de 2025 y a ≤2 m de todos los
+//     de 2026. No se usan los Points de 2026: en varios están desplazados y en Dulce Nombre falta.
 //   - Tiempos en minutos monotónicos (se suman 1440 min al cruzar la medianoche), igual que datos.js.
 
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
@@ -23,10 +24,11 @@ import { dirname, join } from 'node:path';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const RAIZ = join(__dirname, '..');
-const DIR_GEO = join(RAIZ, 'public', 'geojson', '2025');
+const DIR_GEO = join(RAIZ, 'public', 'geojson', '2026');
 
 const PASO_M = 5;                                  // remuestreo cada 5 m
 const CATEDRAL = [-5.9925187, 37.3860585];         // fin de Carrera Oficial (coordenada fija)
+const CAMPANA = [-5.995376, 37.392725];            // La Campana (coordenada fija)
 const R = 6371000;                                 // radio terrestre (m)
 const rad = (d) => (d * Math.PI) / 180;
 
@@ -116,7 +118,6 @@ const registros = [];
 for (const archivo of archivos) {
   const geo = JSON.parse(readFileSync(join(DIR_GEO, archivo), 'utf8'));
   const linea = geo.features.find((f) => f.geometry.type === 'LineString');
-  const puntos = geo.features.filter((f) => f.geometry.type === 'Point');
   const id = linea.properties.id_hdad;
   if (OMITIR.has(id)) { console.warn(`↷  ${archivo}: omitida (id ${id}).`); continue; }
   const hdad = hdadPorId.get(id);
@@ -129,8 +130,7 @@ for (const archivo of archivos) {
   const { muestras, total } = remuestrear(linea.geometry.coordinates, PASO_M);
 
   // distancias acumuladas de los cortes
-  const ptCampana = puntos.find((p) => /campana/i.test(p.properties.calle));
-  const cortCampana = cumMasCercano(muestras, ptCampana.geometry.coordinates);
+  const cortCampana = cumMasCercano(muestras, CAMPANA);
   const cortCatedral = cumMasCercano(muestras, CATEDRAL);
 
   const distIda = cortCampana.cum;
@@ -152,7 +152,13 @@ for (const archivo of archivos) {
   const minVuelta = cabezaEntrada - t.catedral; // = entrada − ultimoPasoFuera
 
   const notas = [];
-  if (cortCatedral.separacion > 10) {
+  // Trazado que no llega a la Catedral o la alcanza antes que La Campana (El Cerro 2026): los
+  // tramos parciales no se pueden medir; quedan en null hasta que se corrija el GeoJSON.
+  const sinTramos = distIda <= 0 || distCO <= 0 || distVuelta <= 0;
+  if (sinTramos) {
+    console.warn(`⚠  ${archivo}: el trazado no permite separar ida/Carrera Oficial/vuelta; tramos sin dato.`);
+    notas.push('trazado pendiente de corregir en la Carrera Oficial: sin velocidades por tramo');
+  } else if (cortCatedral.separacion > 10) {
     notas.push(`corte de Catedral a ${cortCatedral.separacion.toFixed(0)} m del trazado (geometría simplificada en este tramo): ida/vuelta aproximadas`);
   }
 
@@ -163,9 +169,9 @@ for (const archivo of archivos) {
     dia: hdad.dia,
     distancias_m: {
       total: Math.round(total),
-      ida: Math.round(distIda),
-      carrera_oficial: Math.round(distCO),
-      vuelta: Math.round(distVuelta),
+      ida: sinTramos ? null : Math.round(distIda),
+      carrera_oficial: sinTramos ? null : Math.round(distCO),
+      vuelta: sinTramos ? null : Math.round(distVuelta),
     },
     duracion_min: {
       total: minTotal,
@@ -175,9 +181,9 @@ for (const archivo of archivos) {
     },
     velocidad_mh: {
       completa: velMH(total, minTotal),
-      ida: velMH(distIda, minIda),
-      carrera_oficial: velMH(distCO, minCO),
-      vuelta: velMH(distVuelta, minVuelta),
+      ida: sinTramos ? null : velMH(distIda, minIda),
+      carrera_oficial: sinTramos ? null : velMH(distCO, minCO),
+      vuelta: sinTramos ? null : velMH(distVuelta, minVuelta),
     },
     notas: notas.join('; '),
   });

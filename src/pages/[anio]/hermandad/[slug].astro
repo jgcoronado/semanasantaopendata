@@ -74,7 +74,7 @@ const tramosVel = velocidad ? [
   { lbl: 'Ida', desc: 'salida → La Campana', v: velocidad.velocidad_mh.ida, m: velocidad.distancias_m.ida, min: velocidad.duracion_min.ida },
   { lbl: 'Carrera Oficial', desc: 'La Campana → Catedral', v: velocidad.velocidad_mh.carrera_oficial, m: velocidad.distancias_m.carrera_oficial, min: velocidad.duracion_min.carrera_oficial },
   { lbl: 'Vuelta', desc: 'Catedral → templo', v: velocidad.velocidad_mh.vuelta, m: velocidad.distancias_m.vuelta, min: velocidad.duracion_min.vuelta },
-] : [];
+].filter((t) => t.v != null) : [];
 
 // Fuentes de comparecencia de esta hermandad en cualquier año con datos.
 const fuentesComparecencia = anios

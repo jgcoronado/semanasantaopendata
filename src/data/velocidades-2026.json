@@ -1,6 +1,6 @@
 {
   "anio": 2026,
-  "generado": "2026-07-01",
+  "generado": "2026-12-16",
   "unidad_velocidad": "m/h",
   "unidad_distancia": "m",
   "remuestreo_m": 5,
@@ -23,10 +23,10 @@
       "slug": "la-borriquita",
       "dia": "domingo-de-ramos",
       "distancias_m": {
-        "total": 2629,
-        "ida": 980,
+        "total": 2302,
+        "ida": 655,
         "carrera_oficial": 1055,
-        "vuelta": 594
+        "vuelta": 592
       },
       "duracion_min": {
         "total": 216,
@@ -35,10 +35,10 @@
         "vuelta": 70
       },
       "velocidad_mh": {
-        "completa": 730,
-        "ida": 735,
+        "completa": 639,
+        "ida": 491,
         "carrera_oficial": 959,
-        "vuelta": 509
+        "vuelta": 507
       },
       "notas": ""
     },
@@ -48,10 +48,10 @@
       "slug": "la-cena",
       "dia": "domingo-de-ramos",
       "distancias_m": {
-        "total": 3644,
-        "ida": 1220,
+        "total": 3476,
+        "ida": 1010,
         "carrera_oficial": 1060,
-        "vuelta": 1364
+        "vuelta": 1406
       },
       "duracion_min": {
         "total": 425,
@@ -60,10 +60,10 @@
         "vuelta": 244
       },
       "velocidad_mh": {
-        "completa": 514,
-        "ida": 637,
+        "completa": 491,
+        "ida": 527,
         "carrera_oficial": 964,
-        "vuelta": 335
+        "vuelta": 346
       },
       "notas": ""
     },
@@ -98,10 +98,10 @@
       "slug": "la-hiniesta",
       "dia": "domingo-de-ramos",
       "distancias_m": {
-        "total": 5002,
-        "ida": 1935,
-        "carrera_oficial": 1060,
-        "vuelta": 2007
+        "total": 4402,
+        "ida": 1540,
+        "carrera_oficial": 1055,
+        "vuelta": 1807
       },
       "duracion_min": {
         "total": 535,
@@ -110,10 +110,10 @@
         "vuelta": 273
       },
       "velocidad_mh": {
-        "completa": 561,
-        "ida": 592,
-        "carrera_oficial": 964,
-        "vuelta": 441
+        "completa": 494,
+        "ida": 471,
+        "carrera_oficial": 959,
+        "vuelta": 397
       },
       "notas": ""
     },
@@ -123,10 +123,10 @@
       "slug": "la-paz",
       "dia": "domingo-de-ramos",
       "distancias_m": {
-        "total": 6479,
-        "ida": 3130,
+        "total": 6444,
+        "ida": 3240,
         "carrera_oficial": 1055,
-        "vuelta": 2294
+        "vuelta": 2149
       },
       "duracion_min": {
         "total": 624,
@@ -135,10 +135,10 @@
         "vuelta": 271
       },
       "velocidad_mh": {
-        "completa": 623,
-        "ida": 654,
+        "completa": 620,
+        "ida": 677,
         "carrera_oficial": 959,
-        "vuelta": 508
+        "vuelta": 476
       },
       "notas": ""
     },
@@ -148,10 +148,10 @@
       "slug": "san-roque",
       "dia": "domingo-de-ramos",
       "distancias_m": {
-        "total": 4176,
+        "total": 4179,
         "ida": 1570,
         "carrera_oficial": 1055,
-        "vuelta": 1551
+        "vuelta": 1554
       },
       "duracion_min": {
         "total": 471,
@@ -163,7 +163,7 @@
         "completa": 532,
         "ida": 557,
         "carrera_oficial": 959,
-        "vuelta": 394
+        "vuelta": 395
       },
       "notas": ""
     },
@@ -173,10 +173,10 @@
       "slug": "la-estrella",
       "dia": "domingo-de-ramos",
       "distancias_m": {
-        "total": 4194,
-        "ida": 1395,
-        "carrera_oficial": 1060,
-        "vuelta": 1739
+        "total": 4103,
+        "ida": 1440,
+        "carrera_oficial": 1055,
+        "vuelta": 1608
       },
       "duracion_min": {
         "total": 511,
@@ -185,10 +185,10 @@
         "vuelta": 271
       },
       "velocidad_mh": {
-        "completa": 492,
-        "ida": 481,
-        "carrera_oficial": 964,
-        "vuelta": 385
+        "completa": 482,
+        "ida": 497,
+        "carrera_oficial": 959,
+        "vuelta": 356
       },
       "notas": ""
     },
@@ -198,10 +198,10 @@
       "slug": "la-amargura",
       "dia": "domingo-de-ramos",
       "distancias_m": {
-        "total": 3626,
+        "total": 3631,
         "ida": 1040,
-        "carrera_oficial": 1060,
-        "vuelta": 1526
+        "carrera_oficial": 1055,
+        "vuelta": 1536
       },
       "duracion_min": {
         "total": 349,
@@ -210,10 +210,10 @@
         "vuelta": 189
       },
       "velocidad_mh": {
-        "completa": 623,
+        "completa": 624,
         "ida": 664,
-        "carrera_oficial": 964,
-        "vuelta": 485
+        "carrera_oficial": 959,
+        "vuelta": 488
       },
       "notas": ""
     },
@@ -223,10 +223,10 @@
       "slug": "el-amor",
       "dia": "domingo-de-ramos",
       "distancias_m": {
-        "total": 2622,
+        "total": 2613,
         "ida": 975,
         "carrera_oficial": 1060,
-        "vuelta": 587
+        "vuelta": 578
       },
       "duracion_min": {
         "total": 207,
@@ -235,10 +235,10 @@
         "vuelta": 80
       },
       "velocidad_mh": {
-        "completa": 760,
+        "completa": 757,
         "ida": 959,
         "carrera_oficial": 964,
-        "vuelta": 440
+        "vuelta": 433
       },
       "notas": ""
     },
@@ -248,10 +248,10 @@
       "slug": "san-pablo",
       "dia": "lunes-santo",
       "distancias_m": {
-        "total": 10379,
+        "total": 10393,
         "ida": 4505,
         "carrera_oficial": 1060,
-        "vuelta": 4814
+        "vuelta": 4828
       },
       "duracion_min": {
         "total": 807,
@@ -260,10 +260,10 @@
         "vuelta": 431
       },
       "velocidad_mh": {
-        "completa": 772,
+        "completa": 773,
         "ida": 872,
         "carrera_oficial": 964,
-        "vuelta": 670
+        "vuelta": 672
       },
       "notas": ""
     },
@@ -273,10 +273,10 @@
       "slug": "redencion",
       "dia": "lunes-santo",
       "distancias_m": {
-        "total": 3831,
-        "ida": 1155,
-        "carrera_oficial": 1060,
-        "vuelta": 1616
+        "total": 3230,
+        "ida": 1045,
+        "carrera_oficial": 1055,
+        "vuelta": 1130
       },
       "duracion_min": {
         "total": 444,
@@ -285,10 +285,10 @@
         "vuelta": 244
       },
       "velocidad_mh": {
-        "completa": 518,
-        "ida": 517,
-        "carrera_oficial": 964,
-        "vuelta": 397
+        "completa": 436,
+        "ida": 468,
+        "carrera_oficial": 959,
+        "vuelta": 278
       },
       "notas": ""
     },
@@ -348,10 +348,10 @@
       "slug": "san-gonzalo",
       "dia": "lunes-santo",
       "distancias_m": {
-        "total": 5773,
-        "ida": 2295,
-        "carrera_oficial": 1060,
-        "vuelta": 2418
+        "total": 5186,
+        "ida": 1400,
+        "carrera_oficial": 1055,
+        "vuelta": 2731
       },
       "duracion_min": {
         "total": 625,
@@ -360,10 +360,10 @@
         "vuelta": 300
       },
       "velocidad_mh": {
-        "completa": 554,
-        "ida": 532,
-        "carrera_oficial": 964,
-        "vuelta": 484
+        "completa": 498,
+        "ida": 324,
+        "carrera_oficial": 959,
+        "vuelta": 546
       },
       "notas": ""
     },
@@ -473,10 +473,10 @@
       "slug": "el-cerro",
       "dia": "martes-santo",
       "distancias_m": {
-        "total": 10737,
-        "ida": 5080,
-        "carrera_oficial": 1055,
-        "vuelta": 4602
+        "total": 10964,
+        "ida": null,
+        "carrera_oficial": null,
+        "vuelta": null
       },
       "duracion_min": {
         "total": 817,
@@ -485,12 +485,12 @@
         "vuelta": 455
       },
       "velocidad_mh": {
-        "completa": 788,
-        "ida": 1016,
-        "carrera_oficial": 1021,
-        "vuelta": 607
+        "completa": 805,
+        "ida": null,
+        "carrera_oficial": null,
+        "vuelta": null
       },
-      "notas": ""
+      "notas": "trazado pendiente de corregir en la Carrera Oficial: sin velocidades por tramo"
     },
     {
       "id_hdad": 20,
@@ -498,10 +498,10 @@
       "slug": "san-esteban",
       "dia": "martes-santo",
       "distancias_m": {
-        "total": 3567,
-        "ida": 1385,
+        "total": 4056,
+        "ida": 1805,
         "carrera_oficial": 1055,
-        "vuelta": 1127
+        "vuelta": 1196
       },
       "duracion_min": {
         "total": 450,
@@ -510,10 +510,10 @@
         "vuelta": 203
       },
       "velocidad_mh": {
-        "completa": 476,
-        "ida": 449,
+        "completa": 541,
+        "ida": 585,
         "carrera_oficial": 1021,
-        "vuelta": 333
+        "vuelta": 354
       },
       "notas": ""
     },
@@ -523,10 +523,10 @@
       "slug": "la-candelaria",
       "dia": "martes-santo",
       "distancias_m": {
-        "total": 4151,
-        "ida": 1315,
+        "total": 4048,
+        "ida": 1110,
         "carrera_oficial": 1060,
-        "vuelta": 1776
+        "vuelta": 1878
       },
       "duracion_min": {
         "total": 499,
@@ -535,10 +535,10 @@
         "vuelta": 255
       },
       "velocidad_mh": {
-        "completa": 499,
-        "ida": 434,
+        "completa": 487,
+        "ida": 366,
         "carrera_oficial": 1026,
-        "vuelta": 418
+        "vuelta": 442
       },
       "notas": ""
     },
@@ -573,10 +573,10 @@
       "slug": "dulce-nombre",
       "dia": "martes-santo",
       "distancias_m": {
-        "total": 3514,
-        "ida": 625,
-        "carrera_oficial": 1060,
-        "vuelta": 1829
+        "total": 3734,
+        "ida": 595,
+        "carrera_oficial": 1040,
+        "vuelta": 2099
       },
       "duracion_min": {
         "total": 400,
@@ -585,12 +585,12 @@
         "vuelta": 231
       },
       "velocidad_mh": {
-        "completa": 527,
-        "ida": 350,
-        "carrera_oficial": 1026,
-        "vuelta": 475
+        "completa": 560,
+        "ida": 334,
+        "carrera_oficial": 1006,
+        "vuelta": 545
       },
-      "notas": ""
+      "notas": "corte de Catedral a 17 m del trazado (geometría simplificada en este tramo): ida/vuelta aproximadas"
     },
     {
       "id_hdad": 24,
@@ -598,10 +598,10 @@
       "slug": "los-javieres",
       "dia": "martes-santo",
       "distancias_m": {
-        "total": 3912,
-        "ida": 1070,
-        "carrera_oficial": 1060,
-        "vuelta": 1782
+        "total": 3526,
+        "ida": 975,
+        "carrera_oficial": 875,
+        "vuelta": 1676
       },
       "duracion_min": {
         "total": 297,
@@ -610,12 +610,12 @@
         "vuelta": 181
       },
       "velocidad_mh": {
-        "completa": 790,
-        "ida": 1189,
-        "carrera_oficial": 1026,
-        "vuelta": 591
+        "completa": 712,
+        "ida": 1083,
+        "carrera_oficial": 847,
+        "vuelta": 555
       },
-      "notas": ""
+      "notas": "corte de Catedral a 54 m del trazado (geometría simplificada en este tramo): ida/vuelta aproximadas"
     },
     {
       "id_hdad": 25,
@@ -623,10 +623,10 @@
       "slug": "los-estudiantes",
       "dia": "martes-santo",
       "distancias_m": {
-        "total": 3822,
-        "ida": 1965,
+        "total": 3351,
+        "ida": 1640,
         "carrera_oficial": 1060,
-        "vuelta": 797
+        "vuelta": 651
       },
       "duracion_min": {
         "total": 351,
@@ -635,10 +635,10 @@
         "vuelta": 90
       },
       "velocidad_mh": {
-        "completa": 653,
-        "ida": 592,
+        "completa": 573,
+        "ida": 494,
         "carrera_oficial": 1026,
-        "vuelta": 531
+        "vuelta": 434
       },
       "notas": ""
     },
@@ -648,10 +648,10 @@
       "slug": "santa-cruz",
       "dia": "martes-santo",
       "distancias_m": {
-        "total": 3373,
-        "ida": 1850,
+        "total": 3251,
+        "ida": 1740,
         "carrera_oficial": 1060,
-        "vuelta": 463
+        "vuelta": 451
       },
       "duracion_min": {
         "total": 282,
@@ -660,10 +660,10 @@
         "vuelta": 50
       },
       "velocidad_mh": {
-        "completa": 718,
-        "ida": 653,
+        "completa": 692,
+        "ida": 614,
         "carrera_oficial": 1026,
-        "vuelta": 556
+        "vuelta": 542
       },
       "notas": ""
     },
@@ -723,10 +723,10 @@
       "slug": "la-sed",
       "dia": "miercoles-santo",
       "distancias_m": {
-        "total": 8331,
-        "ida": 3815,
-        "carrera_oficial": 1055,
-        "vuelta": 3461
+        "total": 7157,
+        "ida": 3245,
+        "carrera_oficial": 1060,
+        "vuelta": 2852
       },
       "duracion_min": {
         "total": 802,
@@ -735,10 +735,10 @@
         "vuelta": 389
       },
       "velocidad_mh": {
-        "completa": 623,
-        "ida": 660,
-        "carrera_oficial": 959,
-        "vuelta": 534
+        "completa": 535,
+        "ida": 561,
+        "carrera_oficial": 964,
+        "vuelta": 440
       },
       "notas": ""
     },
@@ -773,10 +773,10 @@
       "slug": "la-lanzada",
       "dia": "miercoles-santo",
       "distancias_m": {
-        "total": 3571,
-        "ida": 1170,
+        "total": 3247,
+        "ida": 850,
         "carrera_oficial": 1060,
-        "vuelta": 1341
+        "vuelta": 1337
       },
       "duracion_min": {
         "total": 377,
@@ -785,10 +785,10 @@
         "vuelta": 198
       },
       "velocidad_mh": {
-        "completa": 568,
-        "ida": 621,
+        "completa": 517,
+        "ida": 451,
         "carrera_oficial": 964,
-        "vuelta": 406
+        "vuelta": 405
       },
       "notas": ""
     },
@@ -823,10 +823,10 @@
       "slug": "los-panaderos",
       "dia": "miercoles-santo",
       "distancias_m": {
-        "total": 2483,
-        "ida": 440,
-        "carrera_oficial": 1060,
-        "vuelta": 983
+        "total": 2507,
+        "ida": 480,
+        "carrera_oficial": 1055,
+        "vuelta": 972
       },
       "duracion_min": {
         "total": 328,
@@ -835,10 +835,10 @@
         "vuelta": 164
       },
       "velocidad_mh": {
-        "completa": 454,
-        "ida": 269,
-        "carrera_oficial": 964,
-        "vuelta": 360
+        "completa": 459,
+        "ida": 294,
+        "carrera_oficial": 959,
+        "vuelta": 356
       },
       "notas": ""
     },
@@ -848,10 +848,10 @@
       "slug": "cristo-de-burgos",
       "dia": "miercoles-santo",
       "distancias_m": {
-        "total": 2861,
-        "ida": 735,
+        "total": 3136,
+        "ida": 1035,
         "carrera_oficial": 1060,
-        "vuelta": 1066
+        "vuelta": 1041
       },
       "duracion_min": {
         "total": 366,
@@ -860,10 +860,10 @@
         "vuelta": 144
       },
       "velocidad_mh": {
-        "completa": 469,
-        "ida": 283,
+        "completa": 514,
+        "ida": 398,
         "carrera_oficial": 964,
-        "vuelta": 444
+        "vuelta": 434
       },
       "notas": ""
     },
@@ -923,10 +923,10 @@
       "slug": "la-exaltacion",
       "dia": "jueves-santo",
       "distancias_m": {
-        "total": 3541,
-        "ida": 1185,
+        "total": 3659,
+        "ida": 1315,
         "carrera_oficial": 1060,
-        "vuelta": 1296
+        "vuelta": 1284
       },
       "duracion_min": {
         "total": 446,
@@ -935,10 +935,10 @@
         "vuelta": 202
       },
       "velocidad_mh": {
-        "completa": 476,
-        "ida": 399,
+        "completa": 492,
+        "ida": 443,
         "carrera_oficial": 964,
-        "vuelta": 385
+        "vuelta": 381
       },
       "notas": ""
     },
@@ -973,10 +973,10 @@
       "slug": "montesion",
       "dia": "jueves-santo",
       "distancias_m": {
-        "total": 3705,
-        "ida": 940,
-        "carrera_oficial": 1055,
-        "vuelta": 1710
+        "total": 4402,
+        "ida": 1595,
+        "carrera_oficial": 1060,
+        "vuelta": 1747
       },
       "duracion_min": {
         "total": 413,
@@ -985,10 +985,10 @@
         "vuelta": 229
       },
       "velocidad_mh": {
-        "completa": 538,
-        "ida": 478,
-        "carrera_oficial": 959,
-        "vuelta": 448
+        "completa": 639,
+        "ida": 811,
+        "carrera_oficial": 964,
+        "vuelta": 458
       },
       "notas": ""
     },
@@ -1123,10 +1123,10 @@
       "slug": "la-macarena",
       "dia": "madruga",
       "distancias_m": {
-        "total": 5537,
-        "ida": 1670,
-        "carrera_oficial": 1055,
-        "vuelta": 2812
+        "total": 5206,
+        "ida": 1400,
+        "carrera_oficial": 1060,
+        "vuelta": 2746
       },
       "duracion_min": {
         "total": 683,
@@ -1135,10 +1135,10 @@
         "vuelta": 447
       },
       "velocidad_mh": {
-        "completa": 486,
-        "ida": 589,
-        "carrera_oficial": 959,
-        "vuelta": 377
+        "completa": 457,
+        "ida": 494,
+        "carrera_oficial": 964,
+        "vuelta": 369
       },
       "notas": ""
     },
@@ -1173,10 +1173,10 @@
       "slug": "esperanza-de-triana",
       "dia": "madruga",
       "distancias_m": {
-        "total": 5171,
-        "ida": 1780,
+        "total": 5008,
+        "ida": 1445,
         "carrera_oficial": 1060,
-        "vuelta": 2331
+        "vuelta": 2503
       },
       "duracion_min": {
         "total": 641,
@@ -1185,10 +1185,10 @@
         "vuelta": 348
       },
       "velocidad_mh": {
-        "completa": 484,
-        "ida": 470,
+        "completa": 469,
+        "ida": 382,
         "carrera_oficial": 964,
-        "vuelta": 402
+        "vuelta": 432
       },
       "notas": ""
     },
@@ -1198,10 +1198,10 @@
       "slug": "los-gitanos",
       "dia": "madruga",
       "distancias_m": {
-        "total": 4399,
-        "ida": 1720,
+        "total": 4527,
+        "ida": 1850,
         "carrera_oficial": 1060,
-        "vuelta": 1619
+        "vuelta": 1617
       },
       "duracion_min": {
         "total": 583,
@@ -1210,8 +1210,8 @@
         "vuelta": 275
       },
       "velocidad_mh": {
-        "completa": 453,
-        "ida": 426,
+        "completa": 466,
+        "ida": 459,
         "carrera_oficial": 964,
         "vuelta": 353
       },
@@ -1348,9 +1348,9 @@
       "slug": "montserrat",
       "dia": "viernes-santo",
       "distancias_m": {
-        "total": 3011,
-        "ida": 565,
-        "carrera_oficial": 1060,
+        "total": 3001,
+        "ida": 560,
+        "carrera_oficial": 1055,
         "vuelta": 1386
       },
       "duracion_min": {
@@ -1360,9 +1360,9 @@
         "vuelta": 169
       },
       "velocidad_mh": {
-        "completa": 589,
-        "ida": 471,
-        "carrera_oficial": 964,
+        "completa": 587,
+        "ida": 467,
+        "carrera_oficial": 959,
         "vuelta": 492
       },
       "notas": ""
@@ -1435,7 +1435,7 @@
         "vuelta": 187
       },
       "velocidad_mh": {
-        "completa": 594,
+        "completa": 595,
         "ida": 540,
         "carrera_oficial": 964,
         "vuelta": 505
@@ -1448,10 +1448,10 @@
       "slug": "la-trinidad",
       "dia": "sabado-santo",
       "distancias_m": {
-        "total": 5249,
-        "ida": 1880,
+        "total": 4805,
+        "ida": 1515,
         "carrera_oficial": 1060,
-        "vuelta": 2309
+        "vuelta": 2230
       },
       "duracion_min": {
         "total": 551,
@@ -1460,10 +1460,10 @@
         "vuelta": 302
       },
       "velocidad_mh": {
-        "completa": 572,
-        "ida": 616,
+        "completa": 523,
+        "ida": 497,
         "carrera_oficial": 964,
-        "vuelta": 459
+        "vuelta": 443
       },
       "notas": ""
     },
@@ -1523,10 +1523,10 @@
       "slug": "la-resurreccion",
       "dia": "domingo-resurreccion",
       "distancias_m": {
-        "total": 4353,
-        "ida": 1490,
-        "carrera_oficial": 1060,
-        "vuelta": 1803
+        "total": 5142,
+        "ida": 2285,
+        "carrera_oficial": 1055,
+        "vuelta": 1802
       },
       "duracion_min": {
         "total": 441,
@@ -1535,9 +1535,9 @@
         "vuelta": 210
       },
       "velocidad_mh": {
-        "completa": 592,
-        "ida": 559,
-        "carrera_oficial": 896,
+        "completa": 700,
+        "ida": 857,
+        "carrera_oficial": 892,
         "vuelta": 515
       },
       "notas": ""
