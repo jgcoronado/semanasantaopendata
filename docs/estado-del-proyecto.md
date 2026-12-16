@@ -1,8 +1,8 @@
 # Estado del proyecto — Semana Santa Open Data
 
-_Última actualización: 27 de junio de 2026 — recorridos GeoJSON 2026 generados (rama `recorridos-2026`)_
+_Última actualización: 16 de diciembre de 2026 — optimización móvil y GeoJSON unificado_
 
-> **Estado de esta rama (`recorridos-2026`)**
+> **Recorridos 2026 (rama `recorridos-2026`, ya en `pre`)**
 > Genera los **61 recorridos GeoJSON de 2026** a partir de los de 2025:
 > - **30 idénticos** (el itinerario no cambió) → se copia el trazado 2025.
 > - **31 compuestos** encadenando fragmentos canónicos (priorizando la geometría propia 2025 de
@@ -55,8 +55,10 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
 - `/2026/hermandad/[slug]/` — ficha de una hermandad: datos de **todos los años** (tabla
   resumen con incremento + matriz de desglose concepto×año), tartas con **% superpuesto** y
   conmutador nazarenos/cortejo, e histograma.
-- `/2026/horarios/`, `/2025/horarios/` — horarios oficiales: tabla y 4 gráficas (Gantt,
-  ocupación Carrera Oficial, dispersión salida/duración, duración por hermandad).
+- Horarios, análisis y paso real ya no tienen página propia: sus tablas y gráficas están en
+  la portada del año (`/2026/`) y en cada página de día.
+- `/2025/datos/recorrido/[slug].geojson`, `recorridos.geojson`, `recorridos.zip` y
+  `dia/[dia].zip` — trazados GeoJSON (fuente única: `public/geojson/AAAA/`).
 - `/2026/datos/conteo.csv` y `conteo.json` — descargas open data por año.
 - `/hermandades/` — índice con **buscador** en vivo de todas las hermandades.
 - `/comparativa/` — comparativa por día y por hermandad, con conmutador de métrica
