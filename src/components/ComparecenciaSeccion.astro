@@ -167,6 +167,7 @@ const datosCliente = {
   import {
     Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend,
   } from 'chart.js';
+  import { graficaDiferida } from '../lib/grafica-diferida.js';
   Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
 
   const datos = JSON.parse(document.getElementById('datos-comparecencia').textContent);
@@ -179,7 +180,7 @@ const datosCliente = {
   // ── Barras: comparecencia por hermandad ──
   const conPct = datos.registros.filter((r) => r.comparecenciaNaz != null);
   if (conPct.length) {
-    new Chart(document.getElementById('comp-barras'), {
+    graficaDiferida(document.getElementById('comp-barras'), {
       type: 'bar',
       data: {
         labels: conPct.map((r) => r.nombre),

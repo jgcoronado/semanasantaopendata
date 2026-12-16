@@ -3,7 +3,10 @@ const { registros, dias } = Astro.props;
 
 const diasOrd = [...dias].sort((a, b) => a.orden - b.orden);
 
-const altoBarras = Math.max(220, registros.length * 13);
+// Alto inicial = el del primer día del selector (el script lo ajusta al cambiar de día).
+const nPrimerDia = registros.filter((r) => r.diaSlug === diasOrd[0]?.slug).length;
+const altoBarras = Math.max(220, nPrimerDia * 26 + 60);
+const altoDuracion = Math.max(260, nPrimerDia * 40 + 80);
 
 const datosCliente = {
   dias: diasOrd.map((d) => ({ slug: d.slug, nombre: d.nombre, orden: d.orden })),
@@ -90,7 +93,7 @@ const datosCliente = {
   </div>
   <figure class="grafica grafica--ancha">
     <figcaption>Duración oficial, real Campana y real Catedral por hermandad (min)</figcaption>
-    <div class="grafica__lienzo" style={`height:${altoBarras}px`}>
+    <div class="grafica__lienzo" style={`height:${altoDuracion}px`}>
       <canvas id="barras-duracion" aria-hidden="true"></canvas>
     </div>
     <p class="grafica__nota visualmente-oculto">Barras agrupadas comparando la duración oficial del paso, la duración real en Campana y la duración real en Catedral para cada hermandad. Los valores están en la tabla de carrera oficial.</p>
@@ -125,6 +128,7 @@ const datosCliente = {
     PointElement, ScatterController, CategoryScale, LinearScale,
     Tooltip, Legend, Filler,
   } from 'chart.js';
+  import { graficaDiferida } from '../lib/grafica-diferida.js';
   Chart.register(BarController, BarElement, LineController, LineElement, PointElement,
     ScatterController, CategoryScale, LinearScale, Tooltip, Legend, Filler);
 
@@ -163,7 +167,7 @@ const datosCliente = {
   : COLOR_NEU;
 
   // ── Línea de acumulado por día ──
-  const chartAcum = new Chart(document.getElementById('linea-acumulado'), {
+  const chartAcum = graficaDiferida(document.getElementById('linea-acumulado'), {
     type: 'line',
     data: { labels: [], datasets: [] },
     options: {
@@ -203,7 +207,7 @@ const datosCliente = {
   pintarAcumulado();
 
   // ── Barras retraso real: Campana y Catedral ──
-  const makeBarChart = (canvasId) => new Chart(document.getElementById(canvasId), {
+  const makeBarChart = (canvasId) => graficaDiferida(document.getElementById(canvasId), {
     type: 'bar',
     data: { labels: [], datasets: [{ data: [], backgroundColor: [], borderColor: [], borderWidth: 1 }] },
     options: {
@@ -227,6 +231,11 @@ const datosCliente = {
   function pintarRetrasos() {
     const slug = document.getElementById('sel-dia-retraso').value;
     const regs = [...datos.registros.filter(r => r.diaSlug === slug)];
+    // Alto según las hermandades del día elegido (no las de toda la semana).
+    const alto = `${Math.max(220, regs.length * 26 + 60)}px`;
+    for (const id of ['barras-retraso-campana', 'barras-retraso-catedral']) {
+      document.getElementById(id).parentElement.style.height = alto;
+    }
 
     // Campana: retraso > 0 es malo (más tiempo del programado)
     chartRetrasoCampana.data.labels = regs.map(r => r.nombre);
@@ -245,7 +254,7 @@ const datosCliente = {
   pintarRetrasos();
 
   // ── Barras agrupadas: duración oficial vs real Campana vs real Catedral ──
-  const chartDuracion = new Chart(document.getElementById('barras-duracion'), {
+  const chartDuracion = graficaDiferida(document.getElementById('barras-duracion'), {
     type: 'bar',
     data: { labels: [], datasets: [
       { label: 'Dur. oficial',      data: [], backgroundColor: '#6b6776aa', borderColor: '#6b6776', borderWidth: 1 },
@@ -270,6 +279,7 @@ const datosCliente = {
   function pintarDuracion() {
     const slug = document.getElementById('sel-dia-duracion').value;
     const regs = datos.registros.filter(r => r.diaSlug === slug);
+    document.getElementById('barras-duracion').parentElement.style.height = `${Math.max(260, regs.length * 40 + 80)}px`;
     chartDuracion.data.labels = regs.map(r => r.nombre);
     chartDuracion.data.datasets[0].data = regs.map(r => r.tiempoPasoOficial);
     chartDuracion.data.datasets[1].data = regs.map(r => r.tiempoPasoRealCampana);
@@ -294,7 +304,7 @@ const datosCliente = {
       };
     });
 
-  new Chart(document.getElementById('dispersion-retraso'), {
+  graficaDiferida(document.getElementById('dispersion-retraso'), {
     type: 'scatter',
     data: { datasets: scatterDatasets },
     options: {
@@ -322,7 +332,7 @@ const datosCliente = {
              campana: ultimo?.acumuladoCampana ?? 0, catedral: ultimo?.acumuladoCatedral ?? 0 };
   });
 
-  new Chart(document.getElementById('barras-acum-dia'), {
+  graficaDiferida(document.getElementById('barras-acum-dia'), {
     type: 'bar',
     data: {
       labels: acumPorDia.map(d => d.nombre),
