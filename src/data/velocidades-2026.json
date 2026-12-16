@@ -473,10 +473,10 @@
       "slug": "el-cerro",
       "dia": "martes-santo",
       "distancias_m": {
-        "total": 10964,
-        "ida": null,
-        "carrera_oficial": null,
-        "vuelta": null
+        "total": 11193,
+        "ida": 5080,
+        "carrera_oficial": 1055,
+        "vuelta": 5058
       },
       "duracion_min": {
         "total": 817,
@@ -485,12 +485,12 @@
         "vuelta": 455
       },
       "velocidad_mh": {
-        "completa": 805,
-        "ida": null,
-        "carrera_oficial": null,
-        "vuelta": null
+        "completa": 822,
+        "ida": 1016,
+        "carrera_oficial": 1021,
+        "vuelta": 667
       },
-      "notas": "trazado pendiente de corregir en la Carrera Oficial: sin velocidades por tramo"
+      "notas": ""
     },
     {
       "id_hdad": 20,
