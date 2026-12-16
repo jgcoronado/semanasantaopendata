@@ -7,6 +7,7 @@ import HorariosGraficas from '../../../components/HorariosGraficas.astro';
 import GraficasAnalisis from '../../../components/GraficasAnalisis.astro';
 import CarreraOficialTabla from '../../../components/CarreraOficialTabla.astro';
 import CarreraOficialGraficas from '../../../components/CarreraOficialGraficas.astro';
+import IndiceSecciones from '../../../components/IndiceSecciones.astro';
 import FuentesResumen from '../../../components/FuentesResumen.astro';
 import {
   anios, aniosConHorarios, hayPasoReal, hayRecorridos, getGeojsonAnio,
@@ -99,6 +100,15 @@ const fuentesPagina = getFuentesAnio(anioNum, [
 
 const totalDia = { hermandades: totales.hermandades, noNaz: totales.noNaz, noTotal: totales.noTotal };
 
+const secciones = [
+  { id: 'tabla', label: 'Nazarenos' },
+  { id: 'graficas-dia', label: 'Composición' },
+  ...(tieneHorarios && horariosRegistros.length > 0 ? [{ id: 'horarios', label: 'Horarios' }] : []),
+  ...(tieneHorarios && analisisRegistros.length > 0 ? [{ id: 'dispersion', label: 'Análisis' }] : []),
+  ...(tienePasoReal && pasoRealRegistros.length > 0 ? [{ id: 'carrera-oficial', label: 'Carrera Oficial' }] : []),
+  { id: 'fuentes', label: 'Fuentes y descargas' },
+];
+
 const title = `Nazarenos del ${diaInfo.nombre} ${anio} · Semana Santa de Sevilla | Open Data`;
 const description =
   `Conteo del ${diaInfo.nombre} de la Semana Santa de Sevilla ${anio}: ${fmt(totales.noNaz)} nazarenos y ` +
@@ -120,9 +130,14 @@ const jsonLd = {
 
 <Base title={title} description={description} jsonLd={jsonLd} anioActivo={anioNum}>
   <section class="anio-cab contenedor">
+    <nav class="migas" aria-label="Migas de pan">
+      <a href="/">Inicio</a> <span aria-hidden="true">›</span>
+      <a href={`/${anio}/`}>{anio}</a> <span aria-hidden="true">›</span>
+      <span>{diaInfo.nombre}</span>
+    </nav>
     <div class="anio-cab__top">
       <div>
-        <h1 class="anio-cab__titulo"><a href={`/${anio}/`}>{anio}</a> — {diaInfo.nombre}</h1>
+        <h1 class="anio-cab__titulo">{diaInfo.nombre} <span class="h1-anio">{anio}</span></h1>
       </div>
       <div class="anio-cab__kpis">
         <span class="kpi-mini"><strong>{fmt(totales.hermandades)}</strong> hermandades</span>
@@ -130,15 +145,18 @@ const jsonLd = {
         <span class="kpi-mini"><strong>{fmt(totales.noTotal)}</strong> en el cortejo</span>
       </div>
     </div>
-    <div class="anio-cab__links">
+    <nav class="anio-cab__links" aria-label="Otros días">
       {anterior && <a href={`/${anio}/dia/${anterior.slug}/`}>← {anterior.nombre}</a>}
       {siguiente && <a href={`/${anio}/dia/${siguiente.slug}/`}>{siguiente.nombre} →</a>}
       <a href={`/${anio}/`} class="anio-cab__dl">Todos los días</a>
-    </div>
+    </nav>
   </section>
 
+  <IndiceSecciones secciones={secciones} />
+
   <!-- Tabla nazarenos del día -->
-  <section class="panel contenedor">
+  <section class="panel contenedor" id="tabla">
+    <h2 class="visualmente-oculto">Nazarenos y cortejo por hermandad</h2>
     <TablaNazarenos registros={regs} totalGeneral={totalDia} anio={anio} conColumnaDia={false} conFiltroDia={false} conRecorridos={tieneRecorridos} />
   </section>
 

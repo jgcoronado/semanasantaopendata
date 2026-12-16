@@ -1,0 +1,42 @@
+---
+// Índice fijo de las páginas largas (año, día y ficha).
+// Uso: <IndiceSecciones secciones={[{ id: 'horarios', label: 'Horarios' }]} />
+// Debe ir antes de las secciones, como hermano suyo (ver `.indice ~` en global.css).
+const { secciones = [] } = Astro.props;
+---
+
+<nav class="indice" aria-label="Secciones de esta página">
+  <ul class="contenedor">
+    {secciones.map((s) => <li><a href={`#${s.id}`}>{s.label}</a></li>)}
+  </ul>
+</nav>
+
+<script>
+  // Marca la última sección cuyo inicio ya ha pasado bajo el índice. Se mira la posición y no
+  // solo qué sección es visible porque entre dos entradas hay paneles que no están en el índice.
+  const indice = document.querySelector<HTMLElement>('.indice');
+  if (indice) {
+    const lista = indice.querySelector('ul')!;
+    const pares = [...indice.querySelectorAll('a')].map((a) => ({ a, sec: document.getElementById(a.hash.slice(1)) }));
+    let actual: HTMLAnchorElement | null = null;
+    let pendiente = false;
+
+    const marcar = () => {
+      pendiente = false;
+      const limite = indice.offsetHeight + 40;
+      const alFinal = window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      const pasadas = pares.filter((p) => p.sec && p.sec.getBoundingClientRect().top <= limite);
+      const nueva = (alFinal ? pares.at(-1)?.a : pasadas.at(-1)?.a) ?? null;
+      if (nueva === actual) return;
+      actual?.removeAttribute('aria-current');
+      nueva?.setAttribute('aria-current', 'true');
+      actual = nueva;
+      // Solo desplaza la fila del índice, nunca la página.
+      if (nueva) lista.scrollTo({ left: nueva.offsetLeft - lista.clientWidth / 2 + nueva.offsetWidth / 2 });
+    };
+    window.addEventListener('scroll', () => {
+      if (!pendiente) { pendiente = true; requestAnimationFrame(marcar); }
+    }, { passive: true });
+    marcar();
+  }
+</script>

@@ -78,6 +78,7 @@ const listaAnios = aniosAsc.length <= 1 ? String(aniosAsc[0] ?? '') : aniosAsc.s
         <div>
           Datos transcritos de fuentes públicas (Consejo de Hermandades, prensa, hermandades).
           Cada página incluye sus fuentes. Este sitio no es oficial.
+          <a href="/metodologia/">Metodología y diccionario de datos</a>.
         </div>
         <div>
           Página creada por <a href="https://x.com/JaviWarSVQ" rel="noopener" target="_blank">@JaviWarSVQ<span class="visualmente-oculto"> (abre en nueva pestaña)</span></a>.
@@ -90,6 +91,17 @@ const listaAnios = aniosAsc.length <= 1 ? String(aniosAsc[0] ?? '') : aniosAsc.s
       if (window.matchMedia('(min-width: 721px)').matches) {
         document.querySelectorAll('details[data-abrir-escritorio]').forEach((d) => { d.open = true; });
       }
+      // Tablas que se desplazan dentro de su caja: deben poder recorrerse con el teclado. Solo
+      // entran en el orden de tabulación cuando de verdad desbordan.
+      const ajustarTabla = (caja) => {
+        const desborda = caja.scrollWidth > caja.clientWidth + 1 || (getComputedStyle(caja).overflowY === 'auto' && caja.scrollHeight > caja.clientHeight + 1);
+        if (!desborda) { ['tabindex', 'role', 'aria-label'].forEach((a) => caja.removeAttribute(a)); return; }
+        caja.tabIndex = 0;
+        caja.setAttribute('role', 'region');
+        caja.setAttribute('aria-label', `Tabla: ${caja.closest('section')?.querySelector('h2')?.textContent.trim() ?? 'datos'}`);
+      };
+      const obsTablas = new ResizeObserver((es) => es.forEach((e) => ajustarTabla(e.target.closest('.tabla-wrap'))));
+      document.querySelectorAll('.tabla-wrap').forEach((c) => { obsTablas.observe(c); obsTablas.observe(c.querySelector('table')); });
     </script>
   </body>
 </html>

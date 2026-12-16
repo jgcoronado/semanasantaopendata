@@ -1,13 +1,28 @@
 ---
 import Base from '../layouts/Base.astro';
-import { anios, getAnio, fmt } from '../lib/datos.js';
+import {
+  anios, dias, getAnio, fmt,
+  hayHorarios, hayPasoReal, hayRecorridos, hayVelocidades, hayComparecencia,
+} from '../lib/datos.js';
 
 const title = 'Semana Santa de Sevilla en datos abiertos: nazarenos por año, día y hermandad';
 const description =
   'Datos abiertos del conteo oficial de la Semana Santa de Sevilla por año. Tablas y gráficas de ' +
   'nazarenos y participantes por hermandad y día, con comparativa entre años.';
 
-const resumen = anios.map((a) => ({ ...a, datos: getAnio(a.anio).totalGeneral }));
+const resumen = anios.map((a) => ({
+  ...a,
+  datos: getAnio(a.anio).totalGeneral,
+  // Conjuntos de datos que existen ese año (el conteo, siempre).
+  conjuntos: [
+    'Conteo',
+    hayHorarios(a.anio) && 'Horarios',
+    hayPasoReal(a.anio) && 'Paso real',
+    hayRecorridos(a.anio) && 'Recorridos',
+    hayVelocidades(a.anio) && 'Velocidades',
+    hayComparecencia(a.anio) && 'Comparecencia',
+  ].filter(Boolean),
+}));
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -21,22 +36,61 @@ const jsonLd = {
 
 <Base title={title} description={description} jsonLd={jsonLd}>
   <section class="hub contenedor">
-    <h1 class="hub__titulo">Semana Santa de Sevilla — datos abiertos</h1>
+    <h1 class="hub__titulo">Explora y compara los datos de la Semana Santa de Sevilla</h1>
+    <p class="hub__intro">
+      Cuántos nazarenos saca cada hermandad, a qué hora sale y entra, por dónde pasa y cómo ha
+      cambiado de un año a otro. En tablas, gráficas y descargas abiertas.
+    </p>
+
+    <h2>Por año</h2>
     <div class="anios-grid">
       {resumen.map((a) => (
         <a class="anio-card" href={`/${a.slug}/`}>
           <span class="anio-card__anio">{a.anio}</span>
-          <span class="anio-card__datos">
-            <strong>{fmt(a.datos.noNaz)}</strong> nazarenos · {fmt(a.datos.noTotal)} en el cortejo
+          <span class="anio-card__num">{fmt(a.datos.noNaz)} <small>nazarenos</small></span>
+          <span class="anio-card__datos">{fmt(a.datos.noTotal)} personas en el cortejo</span>
+          <span class="anio-card__datasets">
+            {a.conjuntos.map((c) => <><span class="pildora-dia">{c}</span>{' '}</>)}
           </span>
-          <span class="anio-card__meta">{fmt(a.datos.hermandades)} hermandades · {fmt(a.datos.dias)} días →</span>
+          <span class="anio-card__meta">{fmt(a.datos.hermandades)} hermandades · {fmt(a.datos.dias)} de {dias.length} días con conteo</span>
         </a>
       ))}
-      <a class="anio-card anio-card--cta" href="/comparativa/">
-        <span class="anio-card__anio anio-card__anio--cta">↔</span>
-        <span class="anio-card__datos">Comparativa entre años</span>
-        <span class="anio-card__meta">Evolución por hermandad y día →</span>
+    </div>
+    <p class="hub__nota">
+      No todos los años se contaron los mismos días ni las mismas hermandades, así que los totales
+      anuales no son comparables entre sí. Para ver la evolución, usa la comparativa.
+    </p>
+
+    <h2>Otras formas de consultar</h2>
+    <div class="anios-grid">
+      <a class="anio-card anio-card--cta" href="/hermandades/">
+        <span class="anio-card__titulo">Buscar una hermandad</span>
+        <span class="anio-card__datos">Su ficha con nazarenos, horario, recorrido y evolución.</span>
       </a>
+      <a class="anio-card anio-card--cta" href="/comparativa/">
+        <span class="anio-card__titulo">Comparar años</span>
+        <span class="anio-card__datos">Qué días y hermandades crecen o bajan, y cuánto.</span>
+      </a>
+    </div>
+
+    <h2>Sobre los datos</h2>
+    <div class="hub__faq">
+      <div>
+        <h3>¿De dónde salen?</h3>
+        <p>De fuentes públicas: el Consejo de Hermandades, la prensa y las propias hermandades. Cada página cita las suyas. Este sitio no es oficial.</p>
+      </div>
+      <div>
+        <h3>¿Cómo se calculan?</h3>
+        <p>La <a href="/metodologia/">metodología</a> separa lo publicado por las fuentes de lo que calcula esta web y explica cada campo.</p>
+      </div>
+      <div>
+        <h3>¿Puedo descargarlos?</h3>
+        <p>
+          Sí. El conteo de cada año, en CSV:{' '}
+          {anios.map((a, i) => <>{i > 0 && ', '}<a href={`/${a.slug}/datos/conteo.csv`} download>{a.anio}<span class="visualmente-oculto"> (descargar CSV)</span></a></>)}.
+          Hay más formatos al final de cada página.
+        </p>
+      </div>
     </div>
   </section>
 </Base>
