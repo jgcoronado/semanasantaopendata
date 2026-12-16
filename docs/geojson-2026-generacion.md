@@ -35,7 +35,7 @@ Salida: `public/geojson/2026/` y `src/data/recorridos-2026.json`.
 | 16 | Las Penas | copiado | — | 3131 m | +0% | ✅ idéntico a 2025 |
 | 17 | Las Aguas | copiado | — | 3247 m | +0% | ✅ idéntico a 2025 |
 | 18 | El Museo | copiado | — | 3147 m | +0% | ✅ idéntico a 2025 |
-| 19 | El Cerro | compuesto | 3+ | 10964 m | +2% | 🟡 Bizco Amate→San Fernando y tramos del centro copiados de 2025. Quedan genuinamente nuevos: Campana→Francos (538m), Candilejo→Demetrio (706m), San Bernardo→Nª Sª Dolores (2617m) |
+| 19 | El Cerro | compuesto | 0 | 11193 m | +4% | ✅ Rehecho (dic 2026): ida y final de 2025; Catedral→Alfalfa de Redención 2026; Candilejo→San Bernardo de San Bernardo 2026 (invertido); Gallinato→Cristo de la Salud→Almonacid→Campamento→Clara Campoamor→Buhaira con geometría de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL) |
 | 20 | San Esteban | compuesto | 1 | 4056 m | +14% | 🟡 ok (Águilas, Dormitorio y Alfalfa copiados de 2025; queda Pilatos→Zamudio 168m) |
 | 21 | La Candelaria | compuesto | 0 | 4048 m | -2% | ✅ Cuna→Orfila, Campana→Cuna, Sierpes, Constitución, San Fernando copiados de 2025; gaps internos son geometría real de 2025 |
 | 22 | San Benito | copiado | — | 4759 m | +0% | ✅ idéntico a 2025 |
@@ -79,7 +79,7 @@ Salida: `public/geojson/2026/` y `src/data/recorridos-2026.json`.
 | 60 | Soledad de San Lorenzo | copiado | — | 3422 m | +0% | ✅ idéntico a 2025 |
 | 61 | La Resurrección | compuesto | 0 | 5142 m | +18% | ✅ San Luis→Alameda y Boteros→Cristo de Burgos copiados de 2025; Trajano→Conde de Barajas (346m) recta confirmada |
 
-**55** correctos (idénticos, compuestos limpios o editados a mano) · **6** ok con algún tramo en recta · **0** a revisar a mano. **Los 61 recorridos 2026 están completos.**
+**56** correctos (idénticos, compuestos limpios o editados a mano) · **5** ok con algún tramo en recta · **0** a revisar a mano. **Los 61 recorridos 2026 están completos.**
 
 ## Correcciones aplicadas (2026-06-28, segunda ronda)
 
