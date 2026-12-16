@@ -1,5 +1,5 @@
 ---
-import { fmtDur } from '../lib/datos.js';
+import { fmtDur, tieneFicha } from '../lib/datos.js';
 
 const { registros, dias = [], anio, conColumnaDia = true, conFiltroDia = true } = Astro.props;
 
@@ -70,7 +70,7 @@ const columnas = [
           style={`background-color:${diaBg(r.diaOrden)};--fila-bg:${diaBg(r.diaOrden)}`}
         >
           {conColumnaDia && <td class="txt"><span class="pildora-dia">{r.diaNombre}</span></td>}
-          <td class="txt col-fija"><a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a></td>
+          <td class="txt col-fija">{tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}</td>
           <td>{r.horas.salida}</td>
           <td>{r.horas.entrada}{r.entradaMin >= 1440 && <span class="dia-sig"> +1<span class="visualmente-oculto"> (día siguiente)</span></span>}</td>
           <td class="fuerte">{fmtDur(r.duracionMin)}</td>

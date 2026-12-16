@@ -2,7 +2,7 @@
 // Sección "De lo anunciado a lo real": comparecencia y merma por hermandad.
 // Dataset complementario (boletines/anuarios), solo para las hermandades con dato.
 // Las fuentes NO se muestran aquí: se consolidan al final de la página.
-import { fmt, fmtPct } from '../lib/datos.js';
+import { fmt, fmtPct, tieneFicha } from '../lib/datos.js';
 
 const { registros, anio } = Astro.props;
 
@@ -76,7 +76,7 @@ const datosCliente = {
           const bg = `${colorDia(r.diaOrden)}1a`;
           return (
             <tr style={`background:${bg}`}>
-              <td class="txt fuerte"><a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a></td>
+              <td class="txt fuerte">{tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}</td>
               <td class="txt">{r.diaNombre}</td>
               <td>
                 {r.baseNaz != null ? fmt(r.baseNaz) : '—'}
@@ -108,7 +108,7 @@ const datosCliente = {
         <article class="comp-card" style={`--dia-color:${colorDia(r.diaOrden)}`}>
           <header class="comp-card__cab">
             <h3 class="comp-card__titulo">
-              <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a>
+              {tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}
             </h3>
             <span class="comp-card__dia">{r.diaNombre}</span>
           </header>

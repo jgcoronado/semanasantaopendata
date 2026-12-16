@@ -804,6 +804,14 @@ export function getGeojsonHermandad(anio, idHdad) {
   return geojsonPorAnio[Number(anio)]?.get(idHdad) ?? null;
 }
 
+/**
+ * ¿Existe la ficha `/[anio]/hermandad/[slug]/`? Solo se generan las de hermandades con conteo ese
+ * año; las tablas de horarios incluyen también las que no lo tienen (lluvia/suspensión).
+ */
+export function tieneFicha(anio, slug) {
+  return getAnio(Number(anio))?.registros.some((r) => r.slug === slug) ?? false;
+}
+
 /** Hermandad del catálogo por slug (incluye las que no tienen conteo ese año). */
 export function getHermandadPorSlug(slug) {
   return hermandadesRaw.find((h) => h.slug === slug) ?? null;
