@@ -5,7 +5,7 @@ Para probar cambios grandes sin tocar el sitio en vivo.
 ## Ramas
 
 - **`main`** → **producción**. Es lo único que se publica en
-  `https://semanasantaopendata.jaguerra27.workers.dev/`. Cada push a `main` redespliega el sitio.
+  `https://semanasantaopendata.org/` (y en `semanasantaopendata.jaguerra27.workers.dev`). Cada push a `main` redespliega el sitio.
 - **`pre`** → **pruebas**. Aquí se hacen los cambios grandes. No afecta a producción.
 
 ## Cómo probar la rama `pre`

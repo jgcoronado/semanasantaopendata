@@ -1,4 +1,5 @@
 ---
+import GraficaPlegable from './GraficaPlegable.astro';
 const { registros, dias, anio } = Astro.props;
 
 const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
@@ -40,6 +41,7 @@ function fmtKm(n) {
       <span class="kpi-mini">media: <strong>{fmtKm(mediaMetros)}</strong></span>
       {masLarga && <span class="kpi-mini">más larga: <strong>{masLarga.nombre}</strong> ({fmtKm(masLarga.metros)})</span>}
       {masCorta && <span class="kpi-mini">más corta: <strong>{masCorta.nombre}</strong> ({fmtKm(masCorta.metros)})</span>}
+      <a class="kpi-mini" href={`/${anio}/recorridos/mapa/`}>🗺 Ver todos en el mapa</a>
     </div>
   </div>
   <p class="descargas-intro">
@@ -49,9 +51,11 @@ function fmtKm(n) {
 
   <figure class="grafica grafica--ancha">
     <figcaption>Kilómetros de recorrido por hermandad (ordenadas de mayor a menor)</figcaption>
-    <div class="grafica__lienzo" style={`height:${altoRanking}px`}>
-      <canvas id="rec-ranking" aria-hidden="true"></canvas>
-    </div>
+    <GraficaPlegable n={regsConMetros.length}>
+      <div class="grafica__lienzo" style={`height:${altoRanking}px`}>
+        <canvas id="rec-ranking" aria-hidden="true"></canvas>
+      </div>
+    </GraficaPlegable>
     <p class="grafica__nota visualmente-oculto">Barras horizontales con los kilómetros de recorrido de cada hermandad, ordenadas de mayor a menor. El color de cada barra indica el día procesional.</p>
   </figure>
 </section>
@@ -84,6 +88,7 @@ function fmtKm(n) {
     Chart, BarController, BarElement, ScatterController, PointElement,
     CategoryScale, LinearScale, Tooltip, Legend,
   } from 'chart.js';
+  import { graficaDiferida } from '../lib/grafica-diferida.js';
   Chart.register(BarController, BarElement, ScatterController, PointElement, CategoryScale, LinearScale, Tooltip, Legend);
 
   const datos = JSON.parse(document.getElementById('datos-recorridos').textContent);
@@ -99,7 +104,7 @@ function fmtKm(n) {
   // ── §1 Ranking horizontal: metros por hermandad, ordenados de mayor a menor ──
   const sorted = [...datos.registros].sort((a, b) => b.metros - a.metros);
 
-  new Chart(document.getElementById('rec-ranking'), {
+  graficaDiferida(document.getElementById('rec-ranking'), {
     type: 'bar',
     data: {
       labels: sorted.map((r) => r.nombre),
@@ -149,7 +154,7 @@ function fmtKm(n) {
       pointHoverRadius: 9,
     }));
 
-  new Chart(document.getElementById('rec-scatter'), {
+  graficaDiferida(document.getElementById('rec-scatter'), {
     type: 'scatter',
     data: { datasets: scatterDs },
     options: {

@@ -1,5 +1,5 @@
 ---
-import { fmtDur } from '../lib/datos.js';
+import { fmtDur, tieneFicha } from '../lib/datos.js';
 
 const { registros, dias = [], anio, conColumnaDia = true, conFiltroDia = true } = Astro.props;
 
@@ -50,7 +50,7 @@ const columnas = [
     <thead>
       <tr>
         {columnas.map((c) => (
-          <th class={`orden${c.txt ? ' txt' : ''}`} data-key={c.key} data-tipo={c.tipo} scope="col">
+          <th class={`orden${c.txt ? ' txt' : ''}${c.key === 'nombre' ? ' col-fija' : ''}`} data-key={c.key} data-tipo={c.tipo} scope="col">
             <button type="button"><span>{c.etiqueta}</span><span class="flecha" aria-hidden="true"></span></button>
           </th>
         ))}
@@ -67,10 +67,10 @@ const columnas = [
           data-entradamin={r.entradaMin}
           data-duracionmin={r.duracionMin}
           data-carreraoficialmin={r.carreraOficialMin}
-          style={`background-color:${diaBg(r.diaOrden)}`}
+          style={`background-color:${diaBg(r.diaOrden)};--fila-bg:${diaBg(r.diaOrden)}`}
         >
           {conColumnaDia && <td class="txt"><span class="pildora-dia">{r.diaNombre}</span></td>}
-          <td class="txt"><a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a></td>
+          <td class="txt col-fija">{tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}</td>
           <td>{r.horas.salida}</td>
           <td>{r.horas.entrada}{r.entradaMin >= 1440 && <span class="dia-sig"> +1<span class="visualmente-oculto"> (día siguiente)</span></span>}</td>
           <td class="fuerte">{fmtDur(r.duracionMin)}</td>

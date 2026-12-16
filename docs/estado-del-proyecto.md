@@ -1,6 +1,21 @@
 # Estado del proyecto — Semana Santa Open Data
 
-_Última actualización: 2 de junio de 2026 — horarios 2025 añadidos_
+_Última actualización: 16 de diciembre de 2026 — optimización móvil y GeoJSON unificado_
+
+> **Recorridos 2026 (rama `recorridos-2026`, ya en `pre`)**
+> Genera los **61 recorridos GeoJSON de 2026** a partir de los de 2025:
+> - **30 idénticos** (el itinerario no cambió) → se copia el trazado 2025.
+> - **31 compuestos** encadenando fragmentos canónicos (priorizando la geometría propia 2025 de
+>   cada hermandad); los tramos nuevos sin fragmento se trazan en recta y quedan marcados.
+> - Reparto de calidad: **30 ✅ + 25 🟡 (algún tramo en recta) + 6 🔴 a revisar a mano**
+>   (La Paz, San Pablo, Santa Cruz, La Sed, Montesión, Montserrat).
+>
+> Documentación añadida: `docs/fuentes/cofradias-{2025,2026}-itinerarios.md` (Nóminas oficiales),
+> `docs/diferencias-recorridos-2025-2026.md`, `docs/viabilidad-geojson-2026.md`,
+> `docs/geojson-2026-generacion.md` y `docs/metodologia-recorridos-2026.md`. Salida en
+> `public/geojson/2026/` y `src/data/recorridos-2026.json`. El visor
+> de la ficha (`RecorridoMapa`) y el mapa global ya funcionan por año. Pendiente: repasar a mano
+> los 6 🔴 con `componer-ruta.mjs`.
 
 ## Resumen
 
@@ -8,17 +23,20 @@ Web estática **multi-año** de datos abiertos del conteo de la Semana Santa de 
 Construida con **Astro 5** + **Chart.js** (HTML estático, SEO óptimo) y desplegada en
 **Cloudflare** con auto-deploy en cada `git push`.
 
-- **En vivo:** https://semanasantaopendata.jaguerra27.workers.dev/
+- **En vivo:** https://semanasantaopendata.org/ (también en semanasantaopendata.jaguerra27.workers.dev)
 - **Repositorio:** https://github.com/jgcoronado/semanasantaopendata
 - **Crédito:** página creada por [@JaviWarSVQ](https://x.com/JaviWarSVQ) en X.
 
 ## Datos disponibles
 
-| Año | Hermandades | Días | Nazarenos | Cortejo | Horarios |
-| --- | --: | --: | --: | --: | :--: |
-| 2026 | 61 | 9 | 70.865 | 75.999 | ✓ |
-| 2025 | 44 | 7 | 49.161 | 52.694 | ✓ |
-| 2023 | 55 | 7 | 57.539 | 61.587 | — |
+| Año | Hermandades | Días | Nazarenos | Cortejo | Horarios | Recorridos |
+| --- | --: | --: | --: | --: | :--: | :--: |
+| 2026 | 61 | 9 | 70.865 | 75.999 | ✓ | ✓ (parcial) |
+| 2025 | 44 | 7 | 49.161 | 52.694 | ✓ | ✓ |
+| 2023 | 55 | 7 | 57.539 | 61.587 | — | — |
+
+> Recorridos: **2025** completos (61 GeoJSON dibujados a mano). **2026** generados desde 2025
+> (ver rama `recorridos-2026`); 6 recorridos con cambios mayores quedan pendientes de repaso manual.
 
 > Días no contados (el modelo los contempla; una hermandad simplemente no tiene registro el año
 > que no salió, y la home del año lo avisa):
@@ -37,8 +55,10 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
 - `/2026/hermandad/[slug]/` — ficha de una hermandad: datos de **todos los años** (tabla
   resumen con incremento + matriz de desglose concepto×año), tartas con **% superpuesto** y
   conmutador nazarenos/cortejo, e histograma.
-- `/2026/horarios/`, `/2025/horarios/` — horarios oficiales: tabla y 4 gráficas (Gantt,
-  ocupación Carrera Oficial, dispersión salida/duración, duración por hermandad).
+- Horarios, análisis y paso real ya no tienen página propia: sus tablas y gráficas están en
+  la portada del año (`/2026/`) y en cada página de día.
+- `/2025/datos/recorrido/[slug].geojson`, `recorridos.geojson`, `recorridos.zip` y
+  `dia/[dia].zip` — trazados GeoJSON (fuente única: `public/geojson/AAAA/`).
 - `/2026/datos/conteo.csv` y `conteo.json` — descargas open data por año.
 - `/hermandades/` — índice con **buscador** en vivo de todas las hermandades.
 - `/comparativa/` — comparativa por día y por hermandad, con conmutador de métrica
@@ -82,11 +102,9 @@ npm run preview   # sirve dist/ para revisar
 Gráficas, resaltado cruzado y comparativa están construidos y validados en compilación;
 conviene comprobarlos en navegador real.
 
-### Fase 5 — dominio propio (opcional)
-1. **Registrar** en Cloudflare → *Domain Registration → Register Domains*
-   (`semanasantaopendata.org` ≈ 10 $/año a precio de coste; o `.es`).
-2. **Conectarlo**: proyecto → *Settings → Domains & Routes → Add → Custom domain*.
-3. Actualizar `site` en `astro.config.mjs` al nuevo dominio y hacer push.
+### Dominio propio — hecho
+`semanasantaopendata.org` está conectado y es el `site` de `astro.config.mjs`. `robots.txt` se
+genera en build (`src/pages/robots.txt.js`) a partir de `site`.
 
 ---
 

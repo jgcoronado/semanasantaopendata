@@ -85,5 +85,11 @@ const listaAnios = aniosAsc.length <= 1 ? String(aniosAsc[0] ?? '') : aniosAsc.s
         </div>
       </div>
     </footer>
+    <script is:inline>
+      // Gráficas largas plegadas por defecto (móvil); en pantallas anchas se abren.
+      if (window.matchMedia('(min-width: 721px)').matches) {
+        document.querySelectorAll('details[data-abrir-escritorio]').forEach((d) => { d.open = true; });
+      }
+    </script>
   </body>
 </html>

@@ -1,4 +1,5 @@
 ---
+import { tieneFicha } from '../lib/datos.js';
 const { registros, dias = [], anio, conColumnaDia = false, conFiltroDia = true } = Astro.props;
 
 const fmtMin = (n) => {
@@ -48,7 +49,7 @@ const columnas = [
     <thead>
       <tr>
         {columnas.map((c) => (
-          <th class={`orden${c.txt ? ' txt' : ''}`} data-key={c.key} data-tipo={c.tipo} scope="col">
+          <th class={`orden${c.txt ? ' txt' : ''}${c.key === 'nombre' ? ' col-fija' : ''}`} data-key={c.key} data-tipo={c.tipo} scope="col">
             <button type="button"><span>{c.etiqueta}</span><span class="flecha" aria-hidden="true"></span></button>
           </th>
         ))}
@@ -69,7 +70,7 @@ const columnas = [
           data-tiemporecortado={r.tiempoRecortado}
         >
           {conColumnaDia && <td class="txt"><span class="pildora-dia">{r.diaNombre}</span></td>}
-          <td class="txt"><a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a></td>
+          <td class="txt col-fija">{tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}</td>
           <td>{durMin(r.tiempoPasoOficial)}</td>
           <td class={`fuerte ${r.retrasoRealCampana > 0 ? 'negativo' : r.retrasoRealCampana < 0 ? 'positivo' : ''}`}>
             {fmtMin(r.retrasoRealCampana)}
