@@ -85,7 +85,10 @@ const jsonLd = {
         Mapa de Sevilla con {regs.length} líneas, una por cada recorrido de cofradía, coloreadas por día litúrgico.
       </figcaption>
     </figure>
-    <p class="mapa-nota">Mapa no interactivo con scroll — usa los botones + / − para hacer zoom.</p>
+    <p class="mapa-nota">
+      <span class="mapa-nota--raton">Arrastra para mover el mapa; usa los botones + / − para hacer zoom.</span>
+      <span class="mapa-nota--tactil">Usa dos dedos para mover y ampliar el mapa.</span>
+    </p>
   </section>
 
   <script>
@@ -102,11 +105,13 @@ const jsonLd = {
     if (el) {
       const recorridos: Recorrido[] = JSON.parse(el.dataset.recorridos!);
 
-      const map = L.map(el, { zoomControl: true, scrollWheelZoom: false });
+      // En táctil un dedo desplaza la página y dos mueven el mapa (igual que RecorridoMapa).
+      const tactil = window.matchMedia('(pointer: coarse)').matches;
+      const map = L.map(el, { zoomControl: true, scrollWheelZoom: false, dragging: !tactil, zoomSnap: 0.25 });
       // Vista inicial sobre Sevilla para que las teselas carguen antes de las rutas;
       // luego se ajusta con fitBounds a los recorridos cargados.
       map.setView([37.386, -5.992], 14);
-      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
         maxZoom: 19,
       }).addTo(map);
@@ -233,6 +238,12 @@ const jsonLd = {
       margin: 0.5rem 0 0;
       font-size: 0.75rem;
       color: var(--gris, #666);
+    }
+    .mapa-nota--tactil { display: none; }
+    @media (pointer: coarse) {
+      .mapa-nota--raton { display: none; }
+      .mapa-nota--tactil { display: inline; }
+      .leyenda-dia { min-height: 44px; }
     }
     @media (max-width: 600px) {
       .mapa-global { height: 440px; }
