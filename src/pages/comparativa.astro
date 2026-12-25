@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
+import CrecimientoComparable from '../components/CrecimientoComparable.astro';
 import FuentesResumen from '../components/FuentesResumen.astro';
-import { anios, getComparativaDias, getComparativaHermandades, fmt, fmtPct, variacion, getFuentesAnio } from '../lib/datos.js';
+import { anios, getComparativaDias, getComparativaHermandades, fmt, fmtPct, variacion, getFuentesAnio, hayPasoReal } from '../lib/datos.js';
 
 const aniosOrden = anios.map((a) => a.anio); // descendente, p. ej. [2026, 2025, 2023]
 
@@ -14,7 +15,7 @@ function diaBg(orden) {
   return `rgba(${r},${g},${b},0.18)`;
 }
 const fuentesComparativa = [...new Map(
-  anios.flatMap((a) => getFuentesAnio(a.anio, ['nazarenos'])).map((f) => [f.id, f])
+  anios.flatMap((a) => getFuentesAnio(a.anio, ['nazarenos', ...(hayPasoReal(a.anio) ? ['paso_real'] : [])])).map((f) => [f.id, f])
 ).values()];
 const aLatest = aniosOrden[0];
 const basesPosibles = aniosOrden.slice(1); // años contra los que comparar
@@ -206,6 +207,8 @@ const description =
 
     aplicar();
   </script>
+
+  <CrecimientoComparable />
 
   <section class="panel contenedor">
     <FuentesResumen fuentes={fuentesComparativa} />

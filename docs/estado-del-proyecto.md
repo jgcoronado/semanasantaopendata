@@ -57,6 +57,8 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
   conmutador nazarenos/cortejo, e histograma.
 - Horarios, análisis y paso real ya no tienen página propia: sus tablas y gráficas están en
   la portada del año (`/2026/`) y en cada página de día.
+- **Ritmo de paso** (`RitmoPaso.astro`, en año y día con paso real): nazarenos por minuto
+  oficial/real, balance de minutos y longitud estimada del cortejo.
 - `/2025/datos/recorrido/[slug].geojson`, `recorridos.geojson`, `recorridos.zip` y
   `dia/[dia].zip` — trazados GeoJSON (fuente única: `public/geojson/AAAA/`).
 - `/2026/datos/conteo.csv` y `conteo.json` — descargas open data por año.
@@ -65,6 +67,7 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
   diccionario de campos (el build falla si la exportación gana un campo sin documentar).
 - `/comparativa/` — comparativa por día y por hermandad, con conmutador de métrica
   (nazarenos / cortejo) y **selector del año base** de la variación.
+  Incluye crecimiento con las mismas hermandades y simulador de minutos (`CrecimientoComparable.astro`).
 
 La cabecera tiene **pestañas por año** + **Hermandades** + **Comparativa**. `public/_redirects`
 redirige las rutas antiguas (sitio de un solo año) a `/2026/...`.
@@ -99,6 +102,15 @@ npm run preview   # sirve dist/ para revisar
 ```
 
 ## Pendiente
+
+### Dato por revisar: La Resurrección 2026
+En `paso-real-2026.json` el último paso por La Campana figura a las 11:35 (40 min). Según
+`horarios-2026.json` saldrían 35 min (11:30), y las 11:35 coinciden con la hora de la Plaza.
+Contrastar con la fuente antes de corregir.
+
+### Métricas propuestas sin hacer
+- Tiempo asignado frente al esperado por tamaño (requiere el número de pasos por hermandad).
+- Ocupación de calles por hora y cruces entre cofradías, con los itinerarios de 2027.
 
 ### Verificación visual
 Gráficas, resaltado cruzado y comparativa están construidos y validados en compilación;

@@ -110,11 +110,15 @@ if (sinDocumentar.length) throw new Error(`[metodologia] Campos sin documentar: 
       <li><strong>Duración:</strong> de la salida a la entrada, según el horario oficial.</li>
       <li><strong>Tiempo en Carrera Oficial:</strong> desde que la cruz de guía llega a La Campana hasta que el último paso sale de la Catedral.</li>
       <li><strong>Retraso de cada hermandad:</strong> el acumulado tras su paso menos el que dejó la anterior de ese día.</li>
+      <li><strong>Nazarenos por minuto:</strong> nazarenos y penitentes entre los minutos de paso por La Campana. Con el tiempo oficial y con el real (oficial más el retraso propio). La media de un día divide la suma de nazarenos por la suma de minutos.</li>
+      <li><strong>Crecimiento comparable:</strong> suma solo las hermandades contadas en los dos años. La media anual es la tasa compuesta del periodo.</li>
     </ul>
     <h3>Estimado</h3>
     <ul>
       <li><strong>Recorridos:</strong> trazados elaborados por esta web sobre el itinerario oficial. En 2026, algunos tramos nuevos están en línea recta, pendientes de ajuste.</li>
       <li><strong>Velocidades:</strong> distancia de esos trazados entre el tiempo del horario oficial. No son velocidades medidas en la calle.</li>
+      <li><strong>Longitud del cortejo:</strong> velocidad media de la cruz de guía en Carrera Oficial por el tiempo oficial de paso. Supone que todo el cortejo avanza al mismo ritmo.</li>
+      <li><strong>Simulador de crecimiento:</strong> aumenta en la misma proporción los nazarenos y los minutos reales de paso, y resta los minutos oficiales del año. No tiene en cuenta que pasos y bandas ocupan un tiempo fijo, así que tiende a exagerar el efecto.</li>
       <li><strong>Nazarenos en la calle:</strong> suma, cada 5 minutos, de las hermandades que según el horario están fuera. Cuenta el cortejo completo desde la salida hasta la entrada.</li>
     </ul>
   </section>
