@@ -142,7 +142,7 @@ const jsonLd = {
         <h1 class="anio-cab__titulo">{diaInfo.nombre} <span class="h1-anio">{anio}</span></h1>
       </div>
       <div class="anio-cab__kpis">
-        <span class="kpi-mini"><strong>{fmt(totales.hermandades)}</strong> hermandades</span>
+        <span class="kpi-mini"><strong>{fmt(totales.hermandades)}</strong> {totales.hermandades === 1 ? 'hermandad' : 'hermandades'}</span>
         <span class="kpi-mini"><strong>{fmt(totales.noNaz)}</strong> nazarenos</span>
         <span class="kpi-mini"><strong>{fmt(totales.noTotal)}</strong> en el cortejo</span>
       </div>
@@ -178,7 +178,7 @@ const jsonLd = {
 
   <!-- Análisis del día -->
   {tieneHorarios && analisisRegistros.length > 0 && (
-    <BloquePlegable titulo="Análisis" detalle="Duración, composición y nazarenos en la calle">
+    <BloquePlegable titulo="Análisis" detalle="Nazarenos en la calle, duración y cortejo">
       <GraficasAnalisis
         registros={analisisRegistros}
         sinDatos={analisisSinDatos}

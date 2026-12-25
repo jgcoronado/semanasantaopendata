@@ -3,17 +3,11 @@ import Base from '../layouts/Base.astro';
 import CrecimientoComparable from '../components/CrecimientoComparable.astro';
 import FuentesResumen from '../components/FuentesResumen.astro';
 import { anios, getComparativaDias, getComparativaHermandades, fmt, fmtPct, variacion, getFuentesAnio, hayPasoReal } from '../lib/datos.js';
+import Leyenda from '../components/Leyenda.astro';
+import { fondoDia, altoFilas, TONOS_ANIO } from '../lib/graficas-comun.js';
 
 const aniosOrden = anios.map((a) => a.anio); // descendente, p. ej. [2026, 2025, 2023]
 
-const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-function diaBg(orden) {
-  const hex = COLORES_9[(orden - 1) % 9] ?? '#888888';
-  const r = parseInt(hex.slice(1, 3), 16);
-  const g = parseInt(hex.slice(3, 5), 16);
-  const b = parseInt(hex.slice(5, 7), 16);
-  return `rgba(${r},${g},${b},0.18)`;
-}
 const fuentesComparativa = [...new Map(
   anios.flatMap((a) => getFuentesAnio(a.anio, ['nazarenos', ...(hayPasoReal(a.anio) ? ['paso_real'] : [])])).map((f) => [f.id, f])
 ).values()];
@@ -26,7 +20,7 @@ const compHerms = getComparativaHermandades();
 
 // Variación interanual (año más reciente vs un año base) para una métrica.
 const varDe = (porAnio, metrica, base) => variacion(porAnio[aLatest]?.[metrica] ?? null, porAnio[base]?.[metrica] ?? null);
-const celdaVar = (v) => (v == null ? { txt: 'no comparable', cls: 'sd' } : { txt: (v > 0 ? '+' : '') + fmtPct(v), cls: v > 0 ? 'pos' : v < 0 ? 'neg' : '' });
+const celdaVar = (v) => (v == null ? { txt: '—', cls: 'sd' } : { txt: (v > 0 ? '+' : '') + fmtPct(v), cls: v > 0 ? 'pos' : v < 0 ? 'neg' : '' });
 
 // Datos para el gráfico (por día, una serie por año).
 const datosGrafica = {
@@ -74,19 +68,21 @@ const description =
 
   <section class="panel contenedor">
     <div class="panel__cab"><h2>Por día</h2></div>
-    <figure class="grafica grafica--ancha">
-      <figcaption>Comparativa por día — <span id="titulo-metrica">nazarenos</span></figcaption>
-      <div class="grafica__lienzo"><canvas id="grafica-comparativa" aria-label="Comparativa por día entre años"></canvas></div>
+    <Leyenda series={aniosOrden.map((an, i) => ({ label: String(an), color: TONOS_ANIO[i % TONOS_ANIO.length] }))} />
+    <figure class="grafica">
+      <figcaption><span id="titulo-metrica">Nazarenos</span> por día</figcaption>
+      <div class="grafica__lienzo" style={`height:${altoFilas(compDias.length, { fila: aniosOrden.length * 15 + 12 })}px`}><canvas id="grafica-comparativa" aria-hidden="true"></canvas></div>
+      <p class="grafica__nota visualmente-oculto">Barras con el total de cada día en cada año. Los valores están en la tabla siguiente.</p>
     </figure>
 
     <div class="tabla-wrap" style="margin-top:1.2rem">
       <table class="datos">
-        <caption>Totales por día y año. La variación es {aLatest} respecto al año elegido.</caption>
+        <caption>Variación de {aLatest} respecto al año elegido. «—»: falta el dato de uno de los dos.</caption>
         <thead>
           <tr>
             <th class="txt col-fija" scope="col">Día</th>
-            {aniosOrden.map((an) => <th scope="col">{an}</th>)}
-            <th scope="col">{aLatest} frente a <span class="anio-base-lbl">{baseInicial}</span></th>
+            {aniosOrden.map((an) => <th scope="col" data-col-anio={an} class={an !== aLatest && an !== baseInicial ? 'no-movil' : undefined}>{an}</th>)}
+            <th scope="col">Variación con <span class="anio-base-lbl">{baseInicial}</span></th>
           </tr>
         </thead>
         <tbody>
@@ -96,7 +92,7 @@ const description =
               <tr>
                 <td class="txt col-fija">{d.nombre}</td>
                 {aniosOrden.map((an) => (
-                  <td class={d.porAnio[an] ? undefined : 'sd'} data-anio={an} data-naz={d.porAnio[an]?.noNaz ?? ''} data-total={d.porAnio[an]?.noTotal ?? ''}>
+                  <td class:list={[{ sd: !d.porAnio[an], 'no-movil': an !== aLatest && an !== baseInicial }]} data-anio={an} data-col-anio={an} data-naz={d.porAnio[an]?.noNaz ?? ''} data-total={d.porAnio[an]?.noTotal ?? ''}>
                     {d.porAnio[an] ? fmt(d.porAnio[an].noNaz) : 'sin datos'}
                   </td>
                 ))}
@@ -113,22 +109,22 @@ const description =
     <div class="panel__cab"><h2>Por hermandad</h2></div>
     <div class="tabla-wrap">
       <table class="datos">
-        <caption>Cifras por hermandad y año, agrupadas por día (color de fondo) y ordenadas por orden de cortejo. La variación es {aLatest} respecto al año elegido.</caption>
+        <caption>El color de fondo indica el día. Variación de {aLatest} respecto al año elegido.</caption>
         <thead>
           <tr>
             <th class="txt col-fija" scope="col">Hermandad</th>
-            {aniosOrden.map((an) => <th scope="col">{an}</th>)}
-            <th scope="col">{aLatest} frente a <span class="anio-base-lbl">{baseInicial}</span></th>
+            {aniosOrden.map((an) => <th scope="col" data-col-anio={an} class={an !== aLatest && an !== baseInicial ? 'no-movil' : undefined}>{an}</th>)}
+            <th scope="col">Variación con <span class="anio-base-lbl">{baseInicial}</span></th>
           </tr>
         </thead>
         <tbody>
           {compHerms.map((h) => {
             const v = celdaVar(varDe(h.porAnio, 'noNaz', baseInicial));
             return (
-              <tr style={`background-color:${diaBg(h.diaOrden)};--fila-bg:${diaBg(h.diaOrden)}`}>
+              <tr style={`background-color:${fondoDia(h.diaOrden)};--fila-bg:${fondoDia(h.diaOrden)}`}>
                 <td class="txt col-fija"><a href={`/${h.porAnio[aLatest] ? aLatest : aniosOrden.find((an) => h.porAnio[an])}/hermandad/${h.slug}/`}>{h.nombre}</a></td>
                 {aniosOrden.map((an) => (
-                  <td class={h.porAnio[an] ? undefined : 'sd'} data-anio={an} data-naz={h.porAnio[an]?.noNaz ?? ''} data-total={h.porAnio[an]?.noTotal ?? ''}>
+                  <td class:list={[{ sd: !h.porAnio[an], 'no-movil': an !== aLatest && an !== baseInicial }]} data-anio={an} data-col-anio={an} data-naz={h.porAnio[an]?.noNaz ?? ''} data-total={h.porAnio[an]?.noTotal ?? ''}>
                     {h.porAnio[an] ? fmt(h.porAnio[an].noNaz) : 'sin datos'}
                   </td>
                 ))}
@@ -143,37 +139,18 @@ const description =
 
   <script type="application/json" id="datos-comparativa" set:html={JSON.stringify(datosGrafica)}></script>
   <script>
-    import { Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend } from 'chart.js';
-    import { graficaDiferida } from '../lib/grafica-diferida.js';
-    Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
+    import { barras, ent, leerDatos, esEstrecho } from '../lib/graficas.js';
+    import { TONOS_ANIO, diaCorto } from '../lib/graficas-comun.js';
 
-    const datos = JSON.parse(document.getElementById('datos-comparativa').textContent);
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      Chart.defaults.animation = false;
-    }
-    const PALETA = ['#5b2a86', '#c8a24a', '#3d8a6b', '#b5462f', '#2f6fb5'];
-    const nf = new Intl.NumberFormat('es-ES', { useGrouping: 'always' });
+    const datos = leerDatos('datos-comparativa');
     const pf = (v) => `${(v > 0 ? '+' : '')}${v.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
 
     const A_LATEST = datos.anios[0];
     let metrica = 'noNaz';
     let base = datos.anios[1];
 
-    const chart = graficaDiferida(document.getElementById('grafica-comparativa'), {
-      type: 'bar',
-      data: {
-        labels: datos.dias,
-        datasets: datos.anios.map((an, i) => ({ label: String(an), data: datos[metrica][an], backgroundColor: PALETA[i % PALETA.length] })),
-      },
-      options: {
-        responsive: true, maintainAspectRatio: false,
-        plugins: {
-          legend: { position: 'bottom' },
-          tooltip: { callbacks: { label: (c) => `${c.dataset.label}: ${c.parsed.y == null ? 'sin datos' : nf.format(c.parsed.y)}` } },
-        },
-        scales: { y: { beginAtZero: true, ticks: { callback: (v) => nf.format(v) } } },
-      },
-    });
+    const series = () => ({ series: datos.anios.map((an, i) => ({ label: String(an), data: datos[metrica][an], color: TONOS_ANIO[i % TONOS_ANIO.length] })) });
+    const chart = barras('grafica-comparativa', { nombres: datos.dias.map((d) => (esEstrecho() ? diaCorto(d) : d)), valor: ent, vacio: 'sin datos', ...series() });
 
     const tituloMetrica = document.getElementById('titulo-metrica');
     const selBase = document.getElementById('selector-base');
@@ -182,22 +159,26 @@ const description =
       const cd = metrica === 'noNaz' ? 'naz' : 'total';
       document.querySelectorAll('td[data-anio]').forEach((td) => {
         const v = td.dataset[cd];
-        td.textContent = v === '' ? 'sin datos' : nf.format(+v);
+        td.textContent = v === '' ? 'sin datos' : ent(+v);
       });
       document.querySelectorAll('td.var').forEach((td) => {
         const tr = td.closest('tr');
         const a = tr.querySelector(`td[data-anio="${A_LATEST}"]`)?.dataset[cd];
         const b = tr.querySelector(`td[data-anio="${base}"]`)?.dataset[cd];
         td.classList.remove('pos', 'neg', 'sd');
-        if (a == null || a === '' || b == null || b === '' || +b === 0) { td.textContent = 'no comparable'; td.classList.add('sd'); return; }
+        if (a == null || a === '' || b == null || b === '' || +b === 0) { td.textContent = '—'; td.classList.add('sd'); return; }
         const vv = ((+a - +b) / +b) * 100;
         td.textContent = pf(vv);
         if (vv !== 0) td.classList.add(vv > 0 ? 'pos' : 'neg');
       });
-      chart.data.datasets.forEach((ds, i) => { ds.data = datos[metrica][datos.anios[i]]; });
-      chart.update();
+      chart.pintar(series());
+      // En móvil solo caben el último año y el elegido.
+      document.querySelectorAll('[data-col-anio]').forEach((c) => {
+        const an = Number(c.dataset.colAnio);
+        c.classList.toggle('no-movil', an !== A_LATEST && an !== base);
+      });
       document.querySelectorAll('.anio-base-lbl').forEach((el) => { el.textContent = base; });
-      tituloMetrica.textContent = metrica === 'noNaz' ? 'nazarenos' : 'cortejo total';
+      tituloMetrica.textContent = metrica === 'noNaz' ? 'Nazarenos' : 'Cortejo total';
     }
 
     document.querySelectorAll('input[name="metrica"]').forEach((r) => {

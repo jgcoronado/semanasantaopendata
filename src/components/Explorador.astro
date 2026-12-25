@@ -1,5 +1,6 @@
 ---
 import { getAnio } from '../lib/datos.js';
+import { altoFilas } from '../lib/graficas-comun.js';
 
 const { anio } = Astro.props;
 const { totalesPorDia } = getAnio(anio);
@@ -10,71 +11,24 @@ const datosGraficas = {
 ---
 
 <section class="panel contenedor" id="graficas">
-  <div class="panel__cab">
-    <h2>Participantes por día</h2>
-  </div>
-
-  <div class="graficas-grid">
-    <figure class="grafica grafica--ancha">
-      <figcaption>Nazarenos y cortejo total por día</figcaption>
-      <div class="grafica__lienzo"><canvas id="grafica-dias" aria-hidden="true"></canvas></div>
-      <p class="grafica__nota visualmente-oculto">Gráfica de barras con los totales de nazarenos y del cortejo por cada día procesional. Los datos completos están disponibles en la tabla de esta página.</p>
-    </figure>
-  </div>
+  <div class="panel__cab"><h2>Nazarenos por día</h2></div>
+  <figure class="grafica">
+    <figcaption class="visualmente-oculto">Nazarenos por día</figcaption>
+    <div class="grafica__lienzo" style={`height:${altoFilas(totalesPorDia.length)}px`}><canvas id="grafica-dias" aria-hidden="true"></canvas></div>
+    <p class="grafica__nota visualmente-oculto">Barras con los nazarenos de cada día. Los datos completos están en la tabla de esta página.</p>
+  </figure>
 
   <script type="application/json" id="datos-graficas" set:html={JSON.stringify(datosGraficas)}></script>
 </section>
 
 <script>
-  import { Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend } from 'chart.js';
-  import { graficaDiferida } from '../lib/grafica-diferida.js';
-  Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
-
-  const datos = JSON.parse(document.getElementById('datos-graficas').textContent);
-  const noAnim = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-  const TINTA = '#1c1a22';
-  const nf = new Intl.NumberFormat('es-ES', { useGrouping: 'always' });
-
-  const colDia = (orden) => COLORES_9[(orden - 1) % 9];
-
-  const coloresDiasNaz     = datos.dias.map((d) => colDia(d.orden));
-  const coloresDiasCortejo = datos.dias.map((d) => colDia(d.orden) + '80');
-
-  graficaDiferida(document.getElementById('grafica-dias'), {
-    type: 'bar',
-    data: {
-      labels: datos.dias.map((d) => d.nombre),
-      datasets: [
-        {
-          label: 'Nazarenos',
-          data: datos.dias.map((d) => d.noNaz),
-          backgroundColor: coloresDiasNaz,
-          borderWidth: 0,
-        },
-        {
-          label: 'Cortejo total',
-          data: datos.dias.map((d) => d.noTotal),
-          backgroundColor: coloresDiasCortejo,
-          borderWidth: 0,
-        },
-      ],
-    },
-    options: {
-      animation: noAnim ? false : undefined,
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: {
-        legend: { position: 'bottom' },
-        tooltip: {
-          callbacks: {
-            title: (items) => items[0]?.label ?? '',
-            label: (c) => `${c.dataset.label}: ${nf.format(c.parsed.y)}`,
-          },
-        },
-      },
-      scales: { y: { beginAtZero: true, ticks: { callback: (v) => nf.format(v) } } },
-    },
+  import { barras, ent, leerDatos, esEstrecho } from '../lib/graficas.js';
+  import { colorDia, diaCorto } from '../lib/graficas-comun.js';
+  const { dias } = leerDatos('datos-graficas');
+  barras('grafica-dias', {
+    nombres: dias.map((d) => (esEstrecho() ? diaCorto(d.nombre) : d.nombre)),
+    series: [{ data: dias.map((d) => d.noNaz), color: dias.map((d) => colorDia(d.orden)) }],
+    valor: ent,
+    tooltip: (i) => [`${ent(dias[i].noNaz)} nazarenos`, `${ent(dias[i].noTotal)} en el cortejo`],
   });
 </script>

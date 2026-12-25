@@ -79,8 +79,8 @@ a { color: var(--morado); }
     -webkit-overflow-scrolling: touch;
   }
   .nav::-webkit-scrollbar { display: none; }
-  .nav { gap: 0; font-size: 0.9rem; }
-  .nav a { flex: 0 0 auto; padding-inline: 0.5rem; }
+  .nav { gap: 0; font-size: clamp(0.8rem, 3.7vw, 0.9rem); }
+  .nav a { flex: 0 0 auto; padding-inline: clamp(0.3rem, 1.9vw, 0.55rem); }
 }
 
 /* ---------- Hero ---------- */
@@ -187,7 +187,7 @@ a { color: var(--morado); }
   font: inherit; font-size: 0.95rem; color: var(--tinta);
   padding: 0.45rem 0.6rem; border: 1px solid var(--linea); border-radius: 8px; background: var(--blanco);
 }
-.contador { font-size: 0.9rem; color: var(--gris); margin-left: auto; }
+.contador { font-size: 0.9rem; color: var(--gris); margin: 0 0 0 auto; }
 .panel__cab-meta { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; }
 @media (max-width: 600px) { .kpi-mini { white-space: normal; } }
 
@@ -251,6 +251,7 @@ table.datos caption { text-align: left; padding: 0.75rem 1rem 0; color: var(--gr
   .tabla-wrap caption { position: sticky; left: 0; width: 100cqi; box-sizing: border-box; }
   .indice ~ * table.datos thead th { top: 0; }
 }
+.tabla-wrap caption.visualmente-oculto { position: absolute; width: 1px; padding: 0; }
 table.datos thead th {
   position: sticky; top: 0; z-index: 2;
   background: var(--fondo-alt);
@@ -337,12 +338,35 @@ table.datos tbody tr.fila-resaltada td.txt { font-weight: 700; color: var(--mora
 .grafica figcaption strong { color: var(--morado); }
 .grafica__lienzo { position: relative; height: 340px; }
 .grafica__nota { color: var(--gris); font-size: 0.85rem; margin-top: 0.9rem; }
-.pies-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.2rem; }
-.grafica__lienzo--pie { height: 260px; }
 @media (max-width: 720px) {
   .graficas-grid { grid-template-columns: minmax(0, 1fr); } /* 0: el lienzo no debe ensanchar la rejilla */
   .grafica__lienzo { height: 300px; }
+  /* Menos marco y más gráfica. */
+  .grafica { padding: 0.8rem 0.7rem; }
 }
+/* Antes de dibujarse, un canvas mide 300 px y desbordaría en pantallas de 320. */
+.grafica__lienzo canvas { max-width: 100%; }
+.grafica + .grafica, .graficas-grid + .grafica { margin-top: 1rem; }
+.graficas-grid > .grafica { margin-top: 0; }
+p + .controles { margin-top: 0.9rem; }
+.controles + :is(.grafica, .graficas-grid, .leyenda, .tabla-wrap) { margin-top: 0.8rem; }
+.grafica + .tabla-wrap { margin-top: 1rem; }
+.panel__desc { color: var(--gris); margin: 0 0 0.9rem; max-width: 72ch; }
+
+/* Leyendas (Leyenda.astro). Las de filtro resaltan un día en la gráfica. */
+.leyenda { list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; margin: 0.6rem 0 0.7rem; padding: 0; font-size: 0.85rem; color: var(--gris-osc); }
+.leyenda :is(span, button) { display: inline-flex; align-items: center; gap: 0.3rem; }
+.leyenda svg { flex: none; }
+/* Con la gráfica plegada, su leyenda sobra. */
+.leyenda:has(+ .grafica .plegable:not([open])) + .grafica { margin-top: 1rem; }
+.leyenda:has(+ .grafica .plegable:not([open])) { display: none; }
+.leyenda--filtro { gap: 0.4rem; }
+.leyenda--filtro button {
+  font: inherit; color: inherit; cursor: pointer; min-height: 32px; padding: 0.2rem 0.6rem 0.2rem 0.4rem;
+  background: var(--blanco); border: 1px solid var(--linea); border-radius: 999px;
+}
+.leyenda--filtro button:hover { border-color: var(--morado); }
+.leyenda--filtro button[aria-pressed="true"] { border-color: var(--morado); box-shadow: inset 0 0 0 1px var(--morado); color: var(--morado-osc); font-weight: 600; }
 
 /* Gráficas largas plegables (ver GraficaPlegable.astro) */
 .plegable > summary {
@@ -413,15 +437,20 @@ table.datos thead th.col-actual { background: #f6eccf; color: var(--morado-osc);
 .buscador__contador { color: var(--gris); font-size: 0.9rem; }
 
 /* ---------- Lista de hermandades ---------- */
-.hdad-dia { margin-bottom: 2.5rem; }
-.hdad-dia__titulo { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--gris); margin: 0 0 0.75rem 0; padding-bottom: 0.4rem; border-bottom: 1px solid var(--linea); }
-.hdad-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 0.7rem; }
-.hdad-item a { display: flex; flex-direction: column; gap: 0.4rem; background: var(--blanco); border: 1px solid var(--linea); border-radius: var(--radio); padding: 0.8rem 1rem; text-decoration: none; color: var(--tinta); box-shadow: var(--sombra); transition: transform 0.12s ease, border-color 0.12s ease; height: 100%; }
-.hdad-item a:hover { transform: translateY(-2px); border-color: var(--morado); }
-.hdad-item__nombre { font-weight: 700; color: var(--morado-osc); }
-.hdad-item__meta { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
-.hdad-item__cortejo { font-size: 0.85rem; color: var(--gris); }
-.hdad-dia__n { font-weight: 400; text-transform: none; letter-spacing: 0; }
+.hdad-dia { margin-bottom: 1.8rem; }
+.panel h2.hdad-dia__titulo { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; font-size: 1.05rem; color: var(--tinta); margin: 0 0 0.2rem; padding-bottom: 0.35rem; border-bottom: 2px solid var(--dia-color); }
+.hdad-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); column-gap: 1.6rem; }
+.hdad-item a {
+  display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0.3rem 0.8rem;
+  min-height: 44px; padding: 0.55rem 0; border-bottom: 1px solid var(--linea); text-decoration: none; color: var(--tinta);
+}
+.hdad-item a:hover .hdad-item__nombre { text-decoration: underline; }
+.hdad-item__nombre { font-weight: 600; color: var(--morado-osc); }
+.hdad-item__n { font-variant-numeric: tabular-nums; }
+.hdad-item__n small { color: var(--gris); }
+.hdad-item__barra { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--fondo-alt); }
+.hdad-item__barra span { display: block; height: 100%; border-radius: 2px; background: var(--dia-color); }
+.hdad-dia__n { font-weight: 400; font-size: 0.85rem; color: var(--gris); }
 .hdad-vacio { color: var(--gris); padding: 1rem 0; }
 
 /* ---------- Focus visible global (WCAG 2.4.7 / 2.4.11) ---------- */
@@ -506,6 +535,7 @@ table.datos th.orden button:focus-visible {
   .buscador input { min-height: 44px; }
   .segmento label { min-height: 44px; }
   .btn-texto { min-height: 44px; }
+  .leyenda--filtro button { min-height: 40px; }
   .btn { min-height: 44px; display: inline-flex; align-items: center; }
 }
 

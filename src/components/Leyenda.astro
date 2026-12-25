@@ -1,0 +1,28 @@
+---
+// Leyenda HTML de una gráfica (va antes del <figure>).
+//  - Por días: <Leyenda dias={dias} para="id-del-lienzo" /> → con `para`, pulsar un día lo resalta.
+//  - Por series: <Leyenda series={[{ label, color, forma?, hueco?, trazo? }]} />
+import { colorDia, simboloDia, diaCorto } from '../lib/graficas-comun.js';
+const { dias, series, para } = Astro.props;
+const items = dias
+  ? dias.map((d) => ({ label: diaCorto(d.nombre), color: colorDia(d.orden), forma: para ? simboloDia(d.orden) : 'rect', orden: d.orden }))
+  : series;
+const visible = !dias || dias.length > 1;
+---
+
+{visible && (
+  <ul class:list={['leyenda', { 'leyenda--filtro': para }]} data-leyenda={para} aria-label={para ? 'Resaltar un día' : 'Leyenda'}>
+    {items.map((it) => {
+      const relleno = it.hueco ? '#fff' : it.color;
+      const icono = (
+        <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true">
+          {it.trazo ? <line x1="0" y1="6" x2="16" y2="6" stroke={it.color} stroke-width="2.5" stroke-dasharray={it.trazo === true ? undefined : it.trazo} />
+            : it.forma === 'circle' ? <circle cx="8" cy="6" r="4.8" fill={relleno} stroke={it.color} stroke-width="1.6" />
+            : it.forma === 'triangle' ? <path d="M8 .8 14 11.2H2Z" fill={relleno} stroke={it.color} stroke-width="1" />
+            : <rect x="3" y="1" width="10" height="10" rx="1.5" fill={relleno} stroke={it.color} stroke-width="1" />}
+        </svg>
+      );
+      return <li>{para ? <button type="button" data-orden={it.orden} aria-pressed="false">{icono}{it.label}</button> : <span>{icono}{it.label}</span>}</li>;
+    })}
+  </ul>
+)}

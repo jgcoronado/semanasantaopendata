@@ -19,13 +19,15 @@ const etiquetaTipo = {
     <h3 class="fuentes-resumen__titulo">Fuentes de los datos</h3>
     {descargas.length > 0 && (
       <p class="fuentes-resumen__descargas">
-        Descargar datos:
+        <span>Descargar datos:</span>
         {descargas.map((d) => (
           <a href={d.href} class="anio-cab__dl" download={d.download}>{d.label}</a>
         ))}
       </p>
     )}
   </div>
+  <details class="plegable" data-abrir-escritorio open={fuentes.length <= 2}>
+  <summary>Ver las {fuentes.length} fuentes</summary>
   <ul class="fuentes-resumen__lista">
     {fuentes.map((f) => (
       <li class="fuentes-resumen__item">
@@ -42,6 +44,7 @@ const etiquetaTipo = {
       </li>
     ))}
   </ul>
+  </details>
   <p class="fuentes-resumen__metodo"><a href="/metodologia/">Cómo se calculan los datos y qué significa cada campo →</a></p>
 </section>
 
@@ -70,6 +73,7 @@ const etiquetaTipo = {
     font-weight: 700;
   }
   .fuentes-resumen__descargas {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.9rem;
     margin: 0 0 0.8rem;
     font-size: 0.85rem;
     color: var(--gris);

@@ -1,37 +1,26 @@
 ---
-// Gráficas de una hermandad a lo largo de los años:
-//  - una tarta por año con su % sobre el total del día (conmutable: nazarenos / cortejo),
-//  - un histograma (barras agrupadas) con nazarenos y cortejo por año.
-//  - una barra apilada con la composición del cortejo por año.
-// `datos` llega ordenado ascendente por año.
-const { nombre, datos } = Astro.props;
+// Gráficas de una hermandad a lo largo de los años: tamaño, peso en su día y resto del cortejo.
+// `datos` llega ordenado ascendente por año. El año que se está viendo va en tono pleno.
+import Leyenda from './Leyenda.astro';
+import { altoFilas, RESTO_CORTEJO } from '../lib/graficas-comun.js';
+const { datos, anio, orden } = Astro.props;
 
-const r1 = (n) => Math.round(n * 10) / 10;
 const datosCliente = {
-  nombre,
-  anios: datos.map((x) => x.anio),
-  noNaz: datos.map((x) => x.noNaz),
-  noTotal: datos.map((x) => x.noTotal),
-  pies: datos.map((x) => ({
+  anio, orden,
+  filas: datos.map((x) => ({
     anio: x.anio,
-    naz: { hdad: x.noNaz, resto: Math.max(x.diaNoNaz - x.noNaz, 0), pct: r1(x.pctNaz) },
-    total: { hdad: x.noTotal, resto: Math.max(x.diaNoTotal - x.noTotal, 0), pct: r1(x.pctTotal) },
-  })),
-  composicion: datos.map((x) => ({
-    anio: x.anio,
-    nazarenos:   x.nazarenos,
-    penitentes:  x.penitentes,
-    acolitos:    x.acolitos,
-    monaguillos: x.monaguillos,
-    acompCortejo:x.acompCortejo,
+    naz: { n: x.noNaz, pct: x.pctNaz, pos: x.rankNaz },
+    total: { n: x.noTotal, pct: x.pctTotal, pos: x.rankTotal },
+    de: x.hdadesEnDia,
+    resto: RESTO_CORTEJO.map((c) => x[c.key] ?? 0),
   })),
 };
-const hayVariosAnios = datos.length >= 2;
+const alto = altoFilas(datos.length);
 ---
 
 <div class="controles">
   <fieldset class="campo segmento-group">
-    <legend>Métrica de las tartas</legend>
+    <legend>Contar</legend>
     <span class="segmento">
       <label><input type="radio" name="metrica-hdad" value="naz" checked /> Nazarenos</label>
       <label><input type="radio" name="metrica-hdad" value="total" /> Cortejo total</label>
@@ -39,190 +28,53 @@ const hayVariosAnios = datos.length >= 2;
   </fieldset>
 </div>
 
-<div class="pies-grid">
-  {datos.map((x) => (
-    <figure class="grafica">
-      <figcaption><strong>{x.anio}</strong> · <span class="pie-metrica">% de nazarenos</span> sobre el día</figcaption>
-      <div class="grafica__lienzo grafica__lienzo--pie"><canvas class="pie-anio" data-anio={x.anio} aria-hidden="true"></canvas></div>
-      <p class="grafica__nota visualmente-oculto">Tarta que muestra el porcentaje de esta hermandad sobre el total del día en {x.anio}. El valor exacto se muestra en las gráficas de esta sección.</p>
-    </figure>
-  ))}
+<div class="graficas-grid">
+  <figure class="grafica">
+    <figcaption><span data-metrica>Nazarenos</span> por año</figcaption>
+    <div class="grafica__lienzo" style={`height:${alto}px`}><canvas id="hdad-tamano" aria-hidden="true"></canvas></div>
+    <p class="grafica__nota visualmente-oculto">Barras con el tamaño de la hermandad cada año. Los valores están en la tabla de datos por año.</p>
+  </figure>
+  <figure class="grafica">
+    <figcaption>Parte del total de su día</figcaption>
+    <div class="grafica__lienzo" style={`height:${alto}px`}><canvas id="hdad-peso" aria-hidden="true"></canvas></div>
+    <p class="grafica__nota visualmente-oculto">Barras con el porcentaje que supone la hermandad sobre el total de su día cada año. Los valores están en la tabla de datos por año.</p>
+  </figure>
 </div>
-
-{hayVariosAnios && (
-  <figure class="grafica grafica--ancha" style="margin-top:1.2rem">
-    <figcaption>Nazarenos y cortejo por año</figcaption>
-    <div class="grafica__lienzo"><canvas id="hist-hdad" aria-hidden="true"></canvas></div>
-    <p class="grafica__nota visualmente-oculto">Barras agrupadas comparando el número de nazarenos y el total del cortejo de esta hermandad año a año. Los valores numéricos están en la tabla de datos por año.</p>
-  </figure>
-)}
-
-{hayVariosAnios && (
-  <figure class="grafica grafica--ancha" style="margin-top:1.2rem">
-    <figcaption>Composición del cortejo por año</figcaption>
-    <div class="grafica__lienzo" style="height:220px"><canvas id="comp-hdad" aria-hidden="true"></canvas></div>
-    <p class="grafica__nota visualmente-oculto">Barras apiladas con el desglose del cortejo (nazarenos, penitentes, acólitos, monaguillos y acompañamiento) por año. Los valores están en la tabla de desglose por año.</p>
-  </figure>
-)}
+<Leyenda series={RESTO_CORTEJO} />
+<figure class="grafica">
+  <figcaption>Quién más va en el cortejo</figcaption>
+  <div class="grafica__lienzo" style={`height:${alto}px`}><canvas id="hdad-resto" aria-hidden="true"></canvas></div>
+  <p class="grafica__nota visualmente-oculto">Barras apiladas con penitentes, acólitos, monaguillos y acompañamiento por año. Los valores están en la tabla de desglose por año.</p>
+</figure>
 
 <script type="application/json" id="datos-graficas-hdad" set:html={JSON.stringify(datosCliente)}></script>
 <script>
-  import { Chart, PieController, ArcElement, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend } from 'chart.js';
-  import { graficaDiferida } from '../lib/grafica-diferida.js';
-  Chart.register(PieController, ArcElement, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
+  import { barras, ent, pct, leerDatos } from '../lib/graficas.js';
+  import { colorDia, RESTO_CORTEJO } from '../lib/graficas-comun.js';
 
-  const datos = JSON.parse(document.getElementById('datos-graficas-hdad').textContent);
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    Chart.defaults.animation = false;
-  }
-  const MORADO = '#5b2a86';
-  const ORO = '#c8a24a';
-  const MORADO_CLARO = '#ddd2ec';
-  const nf = new Intl.NumberFormat('es-ES', { useGrouping: 'always' });
+  const { filas, anio, orden } = leerDatos('datos-graficas-hdad');
+  const nombres = filas.map((f) => String(f.anio));
+  const color = filas.map((f) => colorDia(orden) + (f.anio === anio ? '' : '66'));
+  const serie = (m, campo) => ({ series: [{ data: filas.map((f) => f[m][campo]), color }] });
 
-  // Plugin inline: dibuja el % de cada porción dentro de la tarta.
-  const pctEnTarta = {
-    id: 'pctEnTarta',
-    afterDatasetsDraw(chart) {
-      const { ctx } = chart;
-      const ds = chart.data.datasets[0];
-      const total = ds.data.reduce((a, b) => a + b, 0);
-      if (!total) return;
-      chart.getDatasetMeta(0).data.forEach((arco, i) => {
-        const pct = (ds.data[i] / total) * 100;
-        if (pct < 6) return; // no etiquetar porciones diminutas
-        const { x, y } = arco.tooltipPosition();
-        ctx.save();
-        ctx.font = 'bold 14px system-ui, sans-serif';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillStyle = '#1c1a22';
-        ctx.fillText(`${pct.toFixed(1)} %`, x, y);
-        ctx.restore();
-      });
-    },
-  };
-
+  const tamano = barras('hdad-tamano', { nombres, valor: ent, ...serie('naz', 'n') });
+  const peso = barras('hdad-peso', {
+    nombres, valor: pct, ...serie('naz', 'pct'),
+    tooltip: (i) => { const f = filas[i], x = f[metrica]; return [`${pct(x.pct)} de su día`, `${x.pos}.ª de ${f.de} hermandades`]; },
+  });
   let metrica = 'naz';
-  const datosPie = (anio) => datos.pies.find((x) => x.anio === anio)[metrica];
-
-  // Tartas: una por año (conmutables entre nazarenos y cortejo).
-  const tartas = new Map();
-  document.querySelectorAll('canvas.pie-anio').forEach((cv) => {
-    const anio = Number(cv.dataset.anio);
-    const p = datosPie(anio);
-    const ch = graficaDiferida(cv, {
-      type: 'pie',
-      plugins: [pctEnTarta],
-      data: {
-        labels: [datos.nombre, 'Resto del día'],
-        datasets: [{ data: [p.hdad, p.resto], backgroundColor: [ORO, MORADO_CLARO], borderColor: '#fff', borderWidth: 2 }],
-      },
-      options: {
-        responsive: true, maintainAspectRatio: false,
-        plugins: {
-          legend: { position: 'bottom' },
-          tooltip: {
-            callbacks: {
-              label: (c) => {
-                const total = c.dataset.data[0] + c.dataset.data[1];
-                const pct = total ? ((c.parsed / total) * 100).toFixed(1) : '0';
-                return `${c.label}: ${nf.format(c.parsed)} (${pct} %)`;
-              },
-            },
-          },
-        },
-      },
+  for (const r of document.querySelectorAll('input[name="metrica-hdad"]')) {
+    r.addEventListener('change', () => {
+      if (!r.checked) return;
+      metrica = r.value;
+      tamano.pintar(serie(metrica, 'n'));
+      peso.pintar(serie(metrica, 'pct'));
+      document.querySelector('[data-metrica]').textContent = metrica === 'naz' ? 'Nazarenos' : 'Cortejo total';
     });
-    tartas.set(anio, ch);
+  }
+
+  barras('hdad-resto', {
+    nombres, valor: ent, apilado: true, totales: filas.map((f) => f.resto.reduce((a, b) => a + b, 0)),
+    series: RESTO_CORTEJO.map((c, s) => ({ label: c.label, color: c.color, data: filas.map((f) => f.resto[s]) })),
   });
-
-  function aplicarMetrica(m) {
-    metrica = m;
-    tartas.forEach((ch, anio) => {
-      const p = datosPie(anio);
-      ch.data.datasets[0].data = [p.hdad, p.resto];
-      ch.update();
-    });
-    const palabra = m === 'naz' ? '% de nazarenos' : '% del cortejo';
-    document.querySelectorAll('.pie-metrica').forEach((el) => { el.textContent = palabra; });
-  }
-
-  document.querySelectorAll('input[name="metrica-hdad"]').forEach((r) => {
-    r.addEventListener('change', () => { if (r.checked) aplicarMetrica(r.value); });
-  });
-
-  // Histograma: agrupado por magnitud (Nazarenos / Cortejo), una barra por año.
-  const PALETA_ANIOS = ['#5b2a86', '#c8a24a', '#3d8a6b', '#b5462f', '#2f6fb5'];
-  const cvHist = document.getElementById('hist-hdad');
-  if (cvHist) {
-    graficaDiferida(cvHist, {
-      type: 'bar',
-      data: {
-        labels: ['Nazarenos', 'Cortejo total'],
-        datasets: datos.anios.map((an, i) => ({
-          label: String(an),
-          data: [datos.noNaz[i], datos.noTotal[i]],
-          backgroundColor: PALETA_ANIOS[(datos.anios.length - 1 - i) % PALETA_ANIOS.length],
-        })),
-      },
-      options: {
-        responsive: true, maintainAspectRatio: false,
-        plugins: {
-          legend: { position: 'bottom' },
-          tooltip: { callbacks: { label: (c) => `${c.dataset.label}: ${nf.format(c.parsed.y)}` } },
-        },
-        scales: { y: { beginAtZero: true, ticks: { callback: (v) => nf.format(v) } } },
-      },
-    });
-  }
-
-  // Composición apilada por año
-  const cvComp = document.getElementById('comp-hdad');
-  if (cvComp && datos.composicion) {
-    const COL_COMP = {
-      nazarenos:    '#6929c4',
-      penitentes:   '#1192e8',
-      acolitos:     '#198038',
-      monaguillos:  '#b28600',
-      acompCortejo: '#9f1853',
-    };
-    const CAPAS = [
-      { key: 'nazarenos',    label: 'Nazarenos' },
-      { key: 'penitentes',   label: 'Penitentes' },
-      { key: 'acolitos',     label: 'Acólitos' },
-      { key: 'monaguillos',  label: 'Monaguillos' },
-      { key: 'acompCortejo', label: 'Acompañamiento' },
-    ];
-    graficaDiferida(cvComp, {
-      type: 'bar',
-      data: {
-        labels: datos.composicion.map((x) => String(x.anio)),
-        datasets: CAPAS.map((c) => ({
-          label: c.label,
-          data: datos.composicion.map((x) => x[c.key] ?? 0),
-          backgroundColor: COL_COMP[c.key] + 'dd',
-          borderColor: COL_COMP[c.key],
-          borderWidth: 0,
-          stack: 'comp',
-        })),
-      },
-      options: {
-        responsive: true, maintainAspectRatio: false,
-        interaction: { mode: 'index', intersect: false },
-        plugins: {
-          legend: { position: 'bottom', labels: { padding: 14 } },
-          tooltip: {
-            callbacks: {
-              footer: (items) => `Total: ${nf.format(items.reduce((s, i) => s + i.parsed.y, 0))}`,
-            },
-          },
-        },
-        scales: {
-          x: { stacked: true },
-          y: { stacked: true, beginAtZero: true, ticks: { callback: (v) => nf.format(v) } },
-        },
-      },
-    });
-  }
 </script>
