@@ -314,9 +314,9 @@ export function getCruceNazarenosHorarios(anio) {
     const incidencia = nazarenos ? null : 'sin_datos';
 
     // Métricas derivadas (solo si hay datos de nazarenos)
-    const nazarenosPorMinuto = nazarenos && h.duracionMin ?
+    const nazarenosPorMinutoEnCalle = nazarenos && h.duracionMin ?
       Math.round((nazarenos.noNaz / h.duracionMin) * 10) / 10 : null;
-    const totalPorMinuto = nazarenos && h.duracionMin ?
+    const totalPorMinutoEnCalle = nazarenos && h.duracionMin ?
       Math.round((nazarenos.noTotal / h.duracionMin) * 10) / 10 : null;
 
     return {
@@ -336,8 +336,8 @@ export function getCruceNazarenosHorarios(anio) {
 
       // Métricas derivadas del cruce
       incidencia, // null = normal, 'sin_datos' = posible lluvia/suspensión
-      nazarenosPorMinuto,
-      totalPorMinuto,
+      nazarenosPorMinutoEnCalle,
+      totalPorMinutoEnCalle,
     };
   });
 
@@ -445,7 +445,9 @@ function construirPasoReal(anio) {
     const naz = nazPorId.get(p.idHdad) || null;
 
     // Duración oficial = diferencia real entre las dos horas del CSV
-    const tiempoPasoOficial = aMin(p.ultimoPasoCampana) - aMin(p.cruzGuiaCampana);
+    // (+1440 si el paso por La Campana cruza la medianoche)
+    let tiempoPasoOficial = aMin(p.ultimoPasoCampana) - aMin(p.cruzGuiaCampana);
+    if (tiempoPasoOficial < 0) tiempoPasoOficial += 1440;
 
     return {
       anio,
@@ -487,6 +489,15 @@ function construirPasoReal(anio) {
     r.tiempoPasoRealCampana  = r.tiempoPasoOficial + r.retrasoRealCampana;
     r.tiempoPasoRealCatedral = r.tiempoPasoOficial + r.retrasoRealCatedral;
     r.tiempoRecortado = r.retrasoRealCampana - r.retrasoRealCatedral;
+    // Ritmo de paso: nazarenos (con penitentes) por minuto en La Campana.
+    r.nazMinOficial = r.noNaz != null ? r.noNaz / r.tiempoPasoOficial : null;
+    r.nazMinReal = r.noNaz != null ? r.noNaz / r.tiempoPasoRealCampana : null;
+    // Longitud estimada: lo que avanza la cruz de guía, a su velocidad media en Carrera Oficial,
+    // durante el tiempo oficial de paso.
+    const vel = getVelocidadHermandad(anio, r.idHdad);
+    r.longitudCortejoM = vel
+      ? (vel.distancias_m.carrera_oficial / vel.duracion_min.carrera_oficial) * r.tiempoPasoOficial
+      : null;
     prevAcumC = r.acumuladoCampana;
     prevAcumK = r.acumuladoCatedral;
   }
@@ -503,6 +514,104 @@ export function getPasoReal(anio) {
   const a = Number(anio);
   if (!cachePasoReal.has(a)) cachePasoReal.set(a, construirPasoReal(a));
   return cachePasoReal.get(a);
+}
+
+/**
+ * Ritmo de paso por día: minutos oficiales y reales en La Campana y nazarenos por minuto.
+ * La media del día es ponderada (suma de nazarenos / suma de minutos).
+ */
+export function getRitmoDias(anio) {
+  const { registros, diasPresentes } = getPasoReal(anio);
+  return diasPresentes.map((d) => {
+    const regs = registros.filter((r) => r.diaSlug === d.slug);
+    const suma = (lista, k) => lista.reduce((s, r) => s + r[k], 0);
+    const conConteo = regs.filter((r) => r.noNaz != null);
+    const naz = suma(conConteo, 'noNaz');
+    return {
+      ...d,
+      minOficial: suma(regs, 'tiempoPasoOficial'),
+      minReal: suma(regs, 'tiempoPasoRealCampana'),
+      noNaz: naz,
+      nazMinOficial: conConteo.length ? naz / suma(conConteo, 'tiempoPasoOficial') : null,
+      nazMinReal: conConteo.length ? naz / suma(conConteo, 'tiempoPasoRealCampana') : null,
+    };
+  });
+}
+
+/**
+ * Reparto del tiempo de cada jornada en La Campana. El tiempo total de un día está cerrado, así que
+ * cada cofradía solo se compara con las de SU día: el esperado reparte los minutos oficiales de esa
+ * jornada en proporción al tamaño (nazarenos + pasos × equivalencia), y las diferencias de un día
+ * suman cero. `nazPorPaso` (cuántos nazarenos «ocupa» un paso) es lo único que se estima con todos
+ * los días: es el valor que menor error deja en los repartos internos de cada jornada.
+ * Los días con una sola cofradía no tienen reparto y se omiten.
+ */
+export function getRepartoTiempo(anio) {
+  const { registros, diasPresentes } = getPasoReal(anio);
+  const jornadas = diasPresentes
+    .map((d) => ({
+      ...d,
+      regs: registros.filter((r) => r.diaSlug === d.slug && r.noNaz != null).map((r) => {
+        const { pasos } = hdadPorId.get(r.idHdad);
+        if (![1, 2, 3].includes(pasos)) throw new Error(`[datos] "${r.nombre}" no tiene un número de pasos válido en hermandades.json.`);
+        return { nombre: r.nombre, slug: r.slug, diaSlug: r.diaSlug, diaOrden: r.diaOrden, noNaz: r.noNaz, pasos, oficial: r.tiempoPasoOficial };
+      }),
+    }))
+    .filter((d) => d.regs.length > 1);
+
+  const repartir = (regs, k) => {
+    const minutos = regs.reduce((s, r) => s + r.oficial, 0);
+    const tamano = regs.reduce((s, r) => s + r.noNaz + k * r.pasos, 0);
+    return regs.map((r) => (minutos * (r.noNaz + k * r.pasos)) / tamano);
+  };
+  const error = (k) => jornadas.reduce((s, d) => {
+    const esperados = repartir(d.regs, k);
+    return s + d.regs.reduce((e, r, n) => e + (r.oficial - esperados[n]) ** 2, 0);
+  }, 0);
+  let nazPorPaso = 0;
+  for (let k = 0; k <= 1000; k += 10) if (error(k) < error(nazPorPaso)) nazPorPaso = k;
+
+  return {
+    nazPorPaso,
+    dias: jornadas.map(({ regs, ...d }) => ({ ...d, minutos: regs.reduce((s, r) => s + r.oficial, 0) })),
+    registros: jornadas.flatMap((d) => {
+      const esperados = repartir(d.regs, nazPorPaso);
+      return d.regs.map((r, n) => ({ ...r, esperado: esperados[n], diferencia: r.oficial - esperados[n] }));
+    }),
+  };
+}
+
+/** Metros de Carrera Oficial (mediana de los trazados de ese año), o null si no hay velocidades. */
+export function getMetrosCarreraOficial(anio) {
+  const m = getVelocidadesAnio(anio).map((v) => v.distancias_m.carrera_oficial).sort((a, b) => a - b);
+  return m.length ? m[Math.floor(m.length / 2)] : null;
+}
+
+/**
+ * Crecimiento comparable: el año más reciente frente a cada año anterior, sumando solo las
+ * hermandades contadas en ambos. `pctAnual` es la media anual (compuesta) del periodo.
+ */
+export function getCrecimientoComparable() {
+  const actual = anios[0].anio;
+  const comparativa = getComparativaHermandades();
+  return anios.slice(1).map(({ anio: base }) => {
+    const resumir = (lista) => {
+      const previo = lista.reduce((s, h) => s + h.porAnio[base].noNaz, 0);
+      const nuevo = lista.reduce((s, h) => s + h.porAnio[actual].noNaz, 0);
+      return {
+        hermandades: lista.length, previo, nuevo, pct: variacion(nuevo, previo),
+        pctAnual: previo ? ((nuevo / previo) ** (1 / (actual - base)) - 1) * 100 : null,
+      };
+    };
+    const comunes = comparativa.filter((h) => h.porAnio[actual] && h.porAnio[base]);
+    return {
+      actual, base, total: resumir(comunes),
+      dias: dias
+        .map((d) => ({ ...d, lista: comunes.filter((h) => h.diaSlug === d.slug) }))
+        .filter((d) => d.lista.length)
+        .map(({ lista, ...d }) => ({ slug: d.slug, nombre: d.nombre, orden: d.orden, ...resumir(lista) })),
+    };
+  });
 }
 
 // ---------- Exportación de datos para el análisis cruzado ----------
@@ -735,8 +844,8 @@ export function getCruceExport(anio) {
     monaguillos: r.monaguillos,
     acompañamiento: r.acompCortejo,
     total_cortejo: r.noTotal,
-    nazarenos_por_minuto: r.nazarenosPorMinuto,
-    total_por_minuto: r.totalPorMinuto,
+    nazarenos_por_minuto_en_calle: r.nazarenosPorMinutoEnCalle,
+    total_por_minuto_en_calle: r.totalPorMinutoEnCalle,
     pct_nazarenos_dia: r.pctNaz ? Math.round(r.pctNaz * 10) / 10 : null,
     pct_cortejo_dia: r.pctTotal ? Math.round(r.pctTotal * 10) / 10 : null,
     incidencia: r.incidencia, // null o 'sin_datos'

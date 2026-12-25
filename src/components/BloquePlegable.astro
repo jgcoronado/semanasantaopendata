@@ -1,0 +1,19 @@
+---
+// Pliega en móvil un bloque entero de la página (una entrada del índice, con todos sus paneles).
+// En escritorio se abre solo y no se ve el botón. Los enlaces a un ancla interior lo abren
+// (script en Base.astro); las gráficas son diferidas y no se crean hasta desplegarlo.
+const { titulo, detalle } = Astro.props;
+---
+<details class="bloque">
+  <script is:inline>
+    // En el sitio, para que en escritorio no se llegue a pintar plegado.
+    if (window.matchMedia('(min-width: 721px)').matches) document.currentScript.parentElement.open = true;
+  </script>
+  <summary class="contenedor">
+    <span class="bloque__caja">
+      <span class="bloque__titulo">{titulo}</span>
+      <span class="bloque__detalle">{detalle}</span>
+    </span>
+  </summary>
+  <slot />
+</details>

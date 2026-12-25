@@ -75,7 +75,12 @@ solas.
   horizontales `interaction: { axis: 'y' }`.
 - **Filas de tabla**: fondo = color del día al 10 % de opacidad vía `style` inline calculado
   en frontmatter; `tr:hover` con `!important` en CSS.
-- Leyendas HTML junto a la gráfica que las usa, antes del `<figure>`.
+- Leyendas HTML junto a la gráfica que las usa, antes del `<figure>` (`Leyenda.astro`; con `para` se
+  puede pulsar un día para resaltarlo).
+- **Primero el móvil**: las gráficas se crean con `src/lib/graficas.js` (`barras`, `puntosPorFila`,
+  `dispersion`, `reparto`, `areaHoras`, `cronograma`), una fila por hermandad o día y el valor escrito
+  junto a la barra. Paleta, formas y altos, en `src/lib/graficas-comun.js`; no copiarlos en componentes.
+- Los selectores de día de las gráficas llevan `data-dia-comun`: al cambiar uno cambian todos.
 
 ## Git y despliegue
 

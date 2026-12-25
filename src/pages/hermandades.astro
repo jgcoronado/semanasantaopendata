@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import FuentesResumen from '../components/FuentesResumen.astro';
 import { fmt, getComparativaHermandades, anios, anioPrincipal, dias, getFuentesAnio } from '../lib/datos.js';
+import { colorDia } from '../lib/graficas-comun.js';
 
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
@@ -25,6 +26,7 @@ for (const slug of Object.keys(herDia)) {
   herDia[slug].sort((a, b) => a.id_hdad - b.id_hdad);
 }
 
+const maxNaz = Math.max(...todasHermandades.map((h) => h.porAnio[h.anioEnlace].noNaz));
 const totalHermandades = todasHermandades.length;
 
 const title = 'Hermandades de la Semana Santa de Sevilla — buscador | Open Data';
@@ -39,12 +41,12 @@ const description =
         <a href="/">Inicio</a> <span aria-hidden="true">›</span> <span>Hermandades</span>
       </nav>
       <h1>Hermandades</h1>
-      <p>Busca una hermandad para ver su ficha con los datos de todos los años.</p>
+      <p>Cada ficha reúne los datos de todos los años. La cifra es el número de nazarenos de {anioPrincipal}.</p>
       <div class="buscador">
         <input
           type="search"
           id="buscador-hdad"
-          placeholder="Escribe el nombre de una hermandad…"
+          placeholder="P. ej. Macarena"
           aria-label="Buscar hermandad"
           autocomplete="off"
         />
@@ -59,16 +61,15 @@ const description =
         const hdades = herDia[dia.slug] ?? [];
         if (!hdades.length) return null;
         return (
-          <div class="hdad-dia" data-dia={dia.slug}>
-            <h2 class="hdad-dia__titulo">{dia.nombre} <span class="hdad-dia__n">· {hdades.length} hermandad{hdades.length === 1 ? '' : 'es'}</span></h2>
+          <div class="hdad-dia" data-dia={dia.slug} style={`--dia-color:${colorDia(dia.orden)}`}>
+            <h2 class="hdad-dia__titulo">{dia.nombre} <span class="hdad-dia__n">{hdades.length} hermandad{hdades.length === 1 ? '' : 'es'}</span></h2>
             <ul class="hdad-lista">
               {hdades.map((h) => (
                 <li class="hdad-item" data-nombre={h.busqueda}>
                   <a href={`/${h.anioEnlace}/hermandad/${h.slug}/`}>
                     <span class="hdad-item__nombre">{h.nombre}</span>
-                    <span class="hdad-item__meta">
-                      <span class="hdad-item__cortejo"><strong>{fmt(h.porAnio[h.anioEnlace].noNaz)}</strong> nazarenos · {fmt(h.porAnio[h.anioEnlace].noTotal)} en el cortejo ({h.anioEnlace})</span>
-                    </span>
+                    <span class="hdad-item__n">{fmt(h.porAnio[h.anioEnlace].noNaz)}{h.anioEnlace !== anioPrincipal && <small> ({h.anioEnlace})</small>}<span class="visualmente-oculto"> nazarenos</span></span>
+                    <span class="hdad-item__barra" aria-hidden="true"><span style={`width:${((h.porAnio[h.anioEnlace].noNaz / maxNaz) * 100).toFixed(1)}%`}></span></span>
                   </a>
                 </li>
               ))}

@@ -51,12 +51,17 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
 
 - `/` — **hub**: presenta el proyecto, tarjetas por año y acceso a la comparativa.
 - `/2026/`, `/2025/` — portada de cada año (KPIs, días, tabla, gráficas, descargas).
+  En móvil, de Horarios a Velocidades van en bloques plegados (`BloquePlegable.astro`), igual que en la página de día.
 - `/2026/dia/[dia]/` — un día concreto (p. ej. `/2026/dia/madruga/`).
 - `/2026/hermandad/[slug]/` — ficha de una hermandad: datos de **todos los años** (tabla
   resumen con incremento + matriz de desglose concepto×año), tartas con **% superpuesto** y
   conmutador nazarenos/cortejo, e histograma.
 - Horarios, análisis y paso real ya no tienen página propia: sus tablas y gráficas están en
   la portada del año (`/2026/`) y en cada página de día.
+- **Ritmo de paso** (`RitmoPaso.astro`, en año y día con paso real): nazarenos por minuto
+  oficial/real, reparto del tiempo dentro de cada jornada (nazarenos + `pasos` de `hermandades.json`;
+  nunca entre días: el tiempo de cada uno es limitado),
+  balance de minutos y longitud estimada del cortejo.
 - `/2025/datos/recorrido/[slug].geojson`, `recorridos.geojson`, `recorridos.zip` y
   `dia/[dia].zip` — trazados GeoJSON (fuente única: `public/geojson/AAAA/`).
 - `/2026/datos/conteo.csv` y `conteo.json` — descargas open data por año.
@@ -65,6 +70,7 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
   diccionario de campos (el build falla si la exportación gana un campo sin documentar).
 - `/comparativa/` — comparativa por día y por hermandad, con conmutador de métrica
   (nazarenos / cortejo) y **selector del año base** de la variación.
+  Incluye crecimiento con las mismas hermandades y simulador de ritmo con el tiempo del día fijo (`CrecimientoComparable.astro`).
 
 La cabecera tiene **pestañas por año** + **Hermandades** + **Comparativa**. `public/_redirects`
 redirige las rutas antiguas (sitio de un solo año) a `/2026/...`.
@@ -99,6 +105,15 @@ npm run preview   # sirve dist/ para revisar
 ```
 
 ## Pendiente
+
+### La Resurrección 2026: último paso por La Campana a las 11:35 (revisado, se mantiene)
+Coincide con la hora de la cruz de guía en la Plaza, pero no es un error de transcripción: de las
+11:35 a la salida de la Catedral (13:00) van 85 min, los mismos que en todas las demás salvo el Martes
+Santo (80). Los 5 min de diferencia con el cálculo desde la Catedral vienen de que su cruz de guía
+tarda 71 min de La Campana a la Catedral, no 66. No se ha localizado el cuadro oficial de 2026 con esa hora.
+
+### Métricas propuestas sin hacer
+- Ocupación de calles por hora y cruces entre cofradías, con los itinerarios de 2027.
 
 ### Verificación visual
 Gráficas, resaltado cruzado y comparativa están construidos y validados en compilación;

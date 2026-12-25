@@ -1,78 +1,31 @@
 ---
+import { altoFilas } from '../lib/graficas-comun.js';
 const { registros, diaInfo } = Astro.props;
 
 const datosCliente = {
-  nombre: diaInfo.nombre,
   orden: diaInfo.orden,
-  hermandades: registros.map((r) => ({
-    slug: r.slug,
-    nombre: r.nombre,
-    pctNaz: Math.round(r.pctNaz * 10) / 10,
-    pctTotal: Math.round(r.pctTotal * 10) / 10,
-  })),
+  hermandades: registros.map((r) => ({ nombre: r.nombre, naz: r.noNaz, total: r.noTotal, pctNaz: r.pctNaz, pctTotal: r.pctTotal })),
 };
 ---
 
-<section class="panel contenedor" id="graficas-dia">
-  <div class="panel__cab">
-    <h2>Composición del {diaInfo.nombre}</h2>
-  </div>
-
-  <div class="graficas-grid">
-    <figure class="grafica">
-      <figcaption>% de <strong>nazarenos</strong> sobre el total del día</figcaption>
-      <div class="grafica__lienzo"><canvas id="grafica-dia-pct-naz" aria-hidden="true"></canvas></div>
-      <p class="grafica__nota visualmente-oculto">Barras con el porcentaje de nazarenos que aporta cada hermandad sobre el total del día. Los datos exactos están en la tabla de esta página.</p>
-    </figure>
-    <figure class="grafica">
-      <figcaption>% del <strong>cortejo total</strong> sobre el total del día</figcaption>
-      <div class="grafica__lienzo"><canvas id="grafica-dia-pct-total" aria-hidden="true"></canvas></div>
-      <p class="grafica__nota visualmente-oculto">Barras con el porcentaje del cortejo total que aporta cada hermandad sobre el total del día. Los datos exactos están en la tabla de esta página.</p>
-    </figure>
-  </div>
-
+{registros.length > 1 && <section class="panel contenedor" id="graficas-dia">
+  <div class="panel__cab"><h2>Peso de cada hermandad en el día</h2></div>
+  <figure class="grafica">
+    <figcaption>Parte de los nazarenos del {diaInfo.nombre}</figcaption>
+    <div class="grafica__lienzo" style={`height:${altoFilas(registros.length)}px`}><canvas id="grafica-dia-pct" aria-hidden="true"></canvas></div>
+    <p class="grafica__nota visualmente-oculto">Barras con el porcentaje de nazarenos que aporta cada hermandad sobre el total del día. Los datos exactos están en la tabla de esta página.</p>
+  </figure>
   <script type="application/json" id="datos-composicion-dia" set:html={JSON.stringify(datosCliente)}></script>
-</section>
+</section>}
 
 <script>
-  import { Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip } from 'chart.js';
-  import { graficaDiferida } from '../lib/grafica-diferida.js';
-  Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip);
-
-  const datos = JSON.parse(document.getElementById('datos-composicion-dia').textContent);
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    Chart.defaults.animation = false;
-  }
-  const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-  const colBase = COLORES_9[(datos.orden - 1) % 9] + 'cc';
-  const labels = datos.hermandades.map((h) => h.nombre);
-
-  const opciones = {
-    responsive: true,
-    maintainAspectRatio: false,
-    plugins: {
-      legend: { display: false },
-      tooltip: {
-        callbacks: {
-          title: (items) => datos.hermandades[items[0]?.dataIndex]?.nombre ?? '',
-          label: (c) => `${c.parsed.y} %`,
-        },
-      },
-    },
-    scales: {
-      y: { beginAtZero: true, ticks: { callback: (v) => v + ' %' } },
-      x: { ticks: { autoSkip: false, maxRotation: 90, minRotation: 45 } },
-    },
-  };
-
-  graficaDiferida(document.getElementById('grafica-dia-pct-naz'), {
-    type: 'bar',
-    data: { labels, datasets: [{ data: datos.hermandades.map((h) => h.pctNaz), backgroundColor: colBase }] },
-    options: opciones,
-  });
-  graficaDiferida(document.getElementById('grafica-dia-pct-total'), {
-    type: 'bar',
-    data: { labels, datasets: [{ data: datos.hermandades.map((h) => h.pctTotal), backgroundColor: colBase }] },
-    options: opciones,
+  import { barras, ent, pct, leerDatos } from '../lib/graficas.js';
+  import { colorDia } from '../lib/graficas-comun.js';
+  const { orden, hermandades: h } = document.getElementById('datos-composicion-dia') ? leerDatos('datos-composicion-dia') : { hermandades: [] };
+  barras('grafica-dia-pct', {
+    nombres: h.map((x) => x.nombre),
+    series: [{ data: h.map((x) => x.pctNaz), color: colorDia(orden) }],
+    valor: pct,
+    tooltip: (i) => [`${ent(h[i].naz)} nazarenos (${pct(h[i].pctNaz)} del día)`, `${ent(h[i].total)} en el cortejo (${pct(h[i].pctTotal)})`],
   });
 </script>

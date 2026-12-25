@@ -7,6 +7,8 @@ import HorariosGraficas from '../../components/HorariosGraficas.astro';
 import GraficasAnalisis from '../../components/GraficasAnalisis.astro';
 import CarreraOficialTabla from '../../components/CarreraOficialTabla.astro';
 import CarreraOficialGraficas from '../../components/CarreraOficialGraficas.astro';
+import RitmoPaso from '../../components/RitmoPaso.astro';
+import BloquePlegable from '../../components/BloquePlegable.astro';
 import IndiceSecciones from '../../components/IndiceSecciones.astro';
 import FuentesResumen from '../../components/FuentesResumen.astro';
 import ComparecenciaSeccion from '../../components/ComparecenciaSeccion.astro';
@@ -138,7 +140,7 @@ const secciones = [
   { id: 'tabla', label: 'Nazarenos' },
   { id: 'graficas', label: 'Por día' },
   ...(tieneHorarios ? [{ id: 'horarios', label: 'Horarios' }, { id: 'analisis', label: 'Análisis' }] : []),
-  ...(tienePasoReal ? [{ id: 'carrera-oficial', label: 'Carrera Oficial' }] : []),
+  ...(tienePasoReal ? [{ id: 'carrera-oficial', label: 'Carrera Oficial' }, { id: 'ritmo', label: 'Ritmo de paso' }] : []),
   ...(tieneComparecencia ? [{ id: 'comparecencia', label: 'Comparecencia' }] : []),
   ...(tieneRecorridos ? [{ id: 'recorridos', label: 'Recorridos' }] : []),
   ...(tieneVelocidades ? [{ id: 'velocidades', label: 'Velocidades' }] : []),
@@ -208,7 +210,7 @@ const jsonLd = {
 
   <!-- Horarios -->
   {tieneHorarios && (
-    <>
+    <BloquePlegable titulo="Horarios" detalle="Salidas, entradas y cronograma">
       <section class="panel contenedor" id="horarios">
         <div class="panel__cab">
           <h2>Horarios oficiales</h2>
@@ -216,21 +218,19 @@ const jsonLd = {
         <HorariosTabla registros={horariosRegistros} dias={horariosDias} anio={anio} conColumnaDia={false} />
       </section>
       <HorariosGraficas registros={horariosRegistros} dias={horariosDias} />
-    </>
+    </BloquePlegable>
   )}
 
   <!-- Análisis -->
   {tieneHorarios && (
-    <>
-      <section class="panel contenedor" id="analisis">
-        <div class="panel__cab">
-          <h2>Análisis</h2>
-          {analisisSinDatos.length > 0 && (
-            <p class="nota-aviso" style="margin-top:0.5rem">
-              <strong>{analisisSinDatos.length} hermandad{analisisSinDatos.length > 1 ? 'es' : ''} sin datos</strong> ese año (posible lluvia o suspensión).
-            </p>
-          )}
-        </div>
+    <BloquePlegable titulo="Análisis" detalle="Nazarenos en la calle, duración y cortejo">
+      <section class="contenedor" id="analisis">
+        <h2 class="visualmente-oculto">Análisis</h2>
+        {analisisSinDatos.length > 0 && (
+          <p class="nota-aviso">
+            <strong>{analisisSinDatos.length} hermandad{analisisSinDatos.length > 1 ? 'es' : ''} sin datos</strong> ese año (posible lluvia o suspensión).
+          </p>
+        )}
       </section>
       <GraficasAnalisis
         registros={analisisRegistros}
@@ -241,12 +241,12 @@ const jsonLd = {
         comparativaAnio={comparativaAnio}
         anioActual={anioNum}
       />
-    </>
+    </BloquePlegable>
   )}
 
   <!-- Carrera oficial -->
   {tienePasoReal && (
-    <>
+    <BloquePlegable titulo="Carrera Oficial" detalle="Retrasos reales en Campana y Catedral">
       <section class="panel contenedor" id="carrera-oficial">
         <div class="panel__cab">
           <h2>Carrera oficial — tiempos reales</h2>
@@ -265,22 +265,35 @@ const jsonLd = {
         <CarreraOficialTabla registros={pasoRealRegistros} dias={pasoRealDias} anio={anio} />
       </section>
       <CarreraOficialGraficas registros={pasoRealRegistros} dias={pasoRealDias} />
-    </>
+    </BloquePlegable>
+  )}
+
+  <!-- Ritmo de paso -->
+  {tienePasoReal && (
+    <BloquePlegable titulo="Ritmo de paso" detalle="Nazarenos por minuto, reparto del tiempo y longitud">
+      <RitmoPaso registros={pasoRealRegistros} dias={pasoRealDias} anio={anioNum} />
+    </BloquePlegable>
   )}
 
   <!-- Comparecencia -->
   {tieneComparecencia && (
-    <ComparecenciaSeccion registros={comparecenciaRegistros} anio={anio} />
+    <BloquePlegable titulo="Comparecencia" detalle="Papeletas frente a nazarenos que salieron">
+      <ComparecenciaSeccion registros={comparecenciaRegistros} anio={anio} />
+    </BloquePlegable>
   )}
 
   <!-- Recorridos -->
   {tieneRecorridos && (
-    <RecorridosGraficas registros={registros} dias={diasPresentes} anio={anio} />
+    <BloquePlegable titulo="Recorridos" detalle="Kilómetros por hermandad">
+      <RecorridosGraficas registros={registros} dias={diasPresentes} anio={anio} />
+    </BloquePlegable>
   )}
 
   <!-- Velocidades -->
   {tieneVelocidades && (
-    <VelocidadesGraficas registros={velocidadesRegistros} dias={diasPresentes} anio={anio} />
+    <BloquePlegable titulo="Velocidades" detalle="Ida, Carrera Oficial y vuelta">
+      <VelocidadesGraficas registros={velocidadesRegistros} anio={anio} />
+    </BloquePlegable>
   )}
 
   <section class="panel contenedor">

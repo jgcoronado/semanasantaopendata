@@ -1,31 +1,17 @@
 ---
 import GraficaPlegable from './GraficaPlegable.astro';
+import Leyenda from './Leyenda.astro';
+import { fmt, fmtPct } from '../lib/datos.js';
+import { colorDia, fondoDia, altoFilas, RESTO_CORTEJO } from '../lib/graficas-comun.js';
 const { registros, sinDatos, porDia, dias, comparativaRows, comparativaAnio, anioActual } = Astro.props;
 
 const diasOrd = [...dias].sort((a, b) => a.orden - b.orden);
 
-// Paleta oficial (un color único por día litúrgico, orden 1-9)
-const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-
-// Colores para composición del cortejo (stacked bars, tipos de participante)
-const COL_COMP = {
-  nazarenos:   '#6929c4',
-  penitentes:  '#1192e8',
-  acolitos:    '#198038',
-  monaguillos: '#b28600',
-  acompCortejo:'#9f1853',
-};
-
-// Helper: fondo de fila con el color del día al 10% de opacidad
-function diaBg(orden) {
-  const hex = COLORES_9[(orden - 1) % 9] ?? '#888888';
-  const r = parseInt(hex.slice(1, 3), 16);
-  const g = parseInt(hex.slice(3, 5), 16);
-  const b = parseInt(hex.slice(5, 7), 16);
-  return `rgba(${r},${g},${b},0.10)`;
-}
-
-const altoRanking = Math.max(420, registros.length * 24);
+const semana = diasOrd.length > 1;
+// Solo los días con algún punto que pintar, y solo si hay bastantes para comparar.
+const conPunto = registros.filter((r) => r.noTotal != null && r.duracionMin != null);
+const diasConPunto = diasOrd.filter((d) => conPunto.some((r) => r.diaSlug === d.slug));
+const fmtDif = (n) => (n == null ? '—' : `${n > 0 ? '+' : n < 0 ? '−' : ''}${Math.abs(n)} min`);
 
 // Hermandades sin datos, agrupadas por día procesional
 const sinDatosPorDia = sinDatos
@@ -48,99 +34,77 @@ const datosCliente = {
     monaguillos:       r.monaguillos,
     acompCortejo:      r.acompCortejo,
     duracionMin:       r.duracionMin,
-    totalPorMinuto:    r.totalPorMinuto,
-    nazarenosPorMinuto:r.nazarenosPorMinuto,
   })),
-  porDia,
-  colComp: COL_COMP,
+  // De la serie solo hace falta la hora inicial: va cada 5 minutos.
+  porDia: Object.fromEntries(Object.entries(porDia).map(([slug, d]) => [slug, { ini: d.serieTiempo[0].hhmm, naz: d.serieTiempo.map((p) => p.nazarenos) }])),
 };
 ---
-
-<!-- ======================== DISPERSIÓN: DURACIÓN VS TAMAÑO ======================== -->
-<section class="panel contenedor" id="dispersion">
-  <div class="panel__cab"><h2>Duración frente a tamaño del cortejo</h2></div>
-  <p class="descargas-intro">
-    Cada punto es una cofradía. El eje horizontal muestra el total de participantes y el vertical
-    la duración de la estación de penitencia. El color y la forma indican el día procesional.
-  </p>
-
-  <figure class="grafica grafica--ancha">
-    <figcaption>Duración (horas) frente a total de participantes del cortejo</figcaption>
-    <div class="grafica__lienzo" style="height:420px">
-      <canvas id="an-dispersion" aria-hidden="true"></canvas>
-    </div>
-    <p class="grafica__nota visualmente-oculto">Gráfica de dispersión: cada punto representa una cofradía, con el total de participantes en el eje horizontal y la duración de la procesión en el eje vertical. El color y la forma del punto indican el día procesional.</p>
-  </figure>
-</section>
-
-<!-- ======================== COMPOSICIÓN DEL CORTEJO ======================== -->
-<section class="panel contenedor" id="composicion">
-  <div class="panel__cab"><h2>Composición del cortejo</h2></div>
-  <p class="descargas-intro">
-    Cofradías ordenadas de mayor a menor total de participantes. Cada segmento muestra el
-    desglose por tipo: nazarenos, penitentes, acólitos, monaguillos y acompañamiento del cortejo.
-  </p>
-
-  <figure class="grafica grafica--ancha">
-    <figcaption>Total de participantes por hermandad (desglose por tipo)</figcaption>
-    <GraficaPlegable n={registros.length}>
-      <div class="grafica__lienzo" style={`height:${altoRanking}px`}>
-        <canvas id="an-composicion" aria-hidden="true"></canvas>
-      </div>
-    </GraficaPlegable>
-    <p class="grafica__nota visualmente-oculto">Barras horizontales apiladas con el número total de participantes de cada hermandad, desglosado por tipo: nazarenos, penitentes, acólitos, monaguillos y acompañamiento. Ordenadas de mayor a menor.</p>
-  </figure>
-</section>
 
 <!-- ======================== NAZARENOS EN CALLE ======================== -->
 <section class="panel contenedor" id="en-calle">
   <div class="panel__cab"><h2>Nazarenos en la calle por hora</h2></div>
-  <p class="descargas-intro">
-    Suma de nazarenos simultáneamente en la calle a lo largo del día, para todas las cofradías
-    que procesionan ese día. Muestra los picos de afluencia en cada jornada.
-  </p>
+  <p class="panel__desc">Suma de los nazarenos de todas las cofradías que están en la calle en cada momento, según el horario oficial.</p>
   <div class="controles">
-    <label class="campo">
-      Día
-      <select id="sel-dia-calle">
+    <label class="campo">Día
+      <select id="sel-dia-calle" data-dia-comun>
         {diasOrd.map((d) => <option value={d.slug}>{d.nombre}</option>)}
       </select>
     </label>
   </div>
-  <figure class="grafica grafica--ancha">
-    <figcaption>Nazarenos en la calle a cada hora del día</figcaption>
-    <div class="grafica__lienzo" style="height:320px">
-      <canvas id="an-encalle" aria-hidden="true"></canvas>
-    </div>
-    <p class="grafica__nota visualmente-oculto">Gráfica de área con la estimación de nazarenos simultáneamente en la calle a lo largo del día, en intervalos de una hora. Usa el selector de día para cambiar la jornada mostrada.</p>
+  <figure class="grafica">
+    <figcaption>Nazarenos a la vez en la calle<span id="pico-calle"></span></figcaption>
+    <div class="grafica__lienzo" style="height:260px"><canvas id="an-encalle" aria-hidden="true"></canvas></div>
+    <p class="grafica__nota visualmente-oculto">Estimación de nazarenos simultáneamente en la calle a lo largo del día. El selector de día cambia la jornada mostrada.</p>
   </figure>
 </section>
 
-
-<!-- ======================== BOX PLOT: DISTRIBUCIÓN POR JORNADA ======================== -->
-<section class="panel contenedor" id="boxplot">
-  <div class="panel__cab"><h2>Distribución por jornada: nazarenos y duración</h2></div>
-  <p class="descargas-intro">
-    Diagrama de cajas y bigotes del total de nazarenos por cortejo y de la duración de cada
-    procesión, agrupados por día procesional. La caja muestra el rango intercuartílico (Q1–Q3),
-    la línea central la mediana y los bigotes el rango completo salvo valores atípicos.
+<!-- ======================== DURACIÓN VS TAMAÑO ======================== -->
+{conPunto.length > 2 && <section class="panel contenedor" id="dispersion">
+  <div class="panel__cab"><h2>¿Tardan más las cofradías más grandes?</h2></div>
+  <p class="panel__desc">
+    Cada punto es una cofradía: cuanto más a la derecha, más participantes; cuanto más arriba, más horas en la calle.
+    {semana && 'Pulsa un día para resaltarlo.'}
   </p>
-  <div class="boxplot-grid">
-    <figure class="grafica">
-      <figcaption>Nazarenos por cortejo</figcaption>
-      <div class="grafica__lienzo" style="height:360px">
-        <canvas id="an-box-naz" aria-hidden="true"></canvas>
-      </div>
-      <p class="grafica__nota visualmente-oculto">Diagrama de cajas con la distribución del número de nazarenos por cortejo, agrupados por día procesional. Muestra mediana, rango intercuartílico y valores atípicos.</p>
-    </figure>
-    <figure class="grafica">
-      <figcaption>Duración de la estación de penitencia</figcaption>
-      <div class="grafica__lienzo" style="height:360px">
-        <canvas id="an-box-dur" aria-hidden="true"></canvas>
-      </div>
-      <p class="grafica__nota visualmente-oculto">Diagrama de cajas con la distribución de la duración de la estación de penitencia, agrupados por día procesional. Muestra mediana, rango intercuartílico y valores atípicos.</p>
-    </figure>
-  </div>
+  <Leyenda dias={diasConPunto} para="an-dispersion" />
+  <figure class="grafica">
+    <figcaption>Horas en la calle según el tamaño del cortejo</figcaption>
+    <div class="grafica__lienzo" style="height:340px"><canvas id="an-dispersion" aria-hidden="true"></canvas></div>
+    <p class="grafica__nota visualmente-oculto">Dispersión: participantes de cada cofradía en el eje horizontal y duración de la procesión en el vertical. El color y la forma indican el día.</p>
+  </figure>
+</section>}
+
+<!-- ======================== REPARTO POR JORNADA ======================== -->
+{semana && (
+  <section class="panel contenedor" id="distribucion">
+    <div class="panel__cab"><h2>Cómo es cada jornada</h2></div>
+    <p class="panel__desc">Cada punto es una cofradía. La raya negra es la mediana: la mitad de las cofradías del día queda a cada lado.</p>
+    <div class="graficas-grid">
+      <figure class="grafica">
+        <figcaption>Nazarenos por cofradía</figcaption>
+        <div class="grafica__lienzo" style={`height:${altoFilas(diasOrd.length, { fila: 36, eje: true })}px`}><canvas id="an-dist-naz" aria-hidden="true"></canvas></div>
+        <p class="grafica__nota visualmente-oculto">Una fila por día con el número de nazarenos de cada cofradía y la mediana.</p>
+      </figure>
+      <figure class="grafica">
+        <figcaption>Tiempo en la calle</figcaption>
+        <div class="grafica__lienzo" style={`height:${altoFilas(diasOrd.length, { fila: 36, eje: true })}px`}><canvas id="an-dist-dur" aria-hidden="true"></canvas></div>
+        <p class="grafica__nota visualmente-oculto">Una fila por día con la duración de cada cofradía y la mediana.</p>
+      </figure>
+    </div>
+  </section>
+)}
+
+<!-- ======================== RESTO DEL CORTEJO ======================== -->
+<section class="panel contenedor" id="composicion">
+  <div class="panel__cab"><h2>Quién más va en el cortejo</h2></div>
+  <p class="panel__desc">Participantes que no son nazarenos de fila. Los penitentes sí cuentan en el total de nazarenos.</p>
+  <Leyenda series={RESTO_CORTEJO} />
+  <figure class="grafica">
+    <figcaption>Penitentes, acólitos, monaguillos y acompañamiento</figcaption>
+    <GraficaPlegable n={registros.length}>
+      <div class="grafica__lienzo" style={`height:${altoFilas(registros.length)}px`}><canvas id="an-composicion" aria-hidden="true"></canvas></div>
+    </GraficaPlegable>
+    <p class="grafica__nota visualmente-oculto">Barras apiladas con los penitentes, acólitos, monaguillos y acompañamiento de cada hermandad, de mayor a menor.</p>
+  </figure>
 </section>
 
 <!-- ======================== COMPARATIVA ENTRE AÑOS ======================== -->
@@ -149,59 +113,37 @@ const datosCliente = {
     <div class="panel__cab">
       <h2>Comparativa {anioActual} vs {comparativaAnio}</h2>
     </div>
-    <p class="descargas-intro">
-      Variación en número de participantes y duración de la estación de penitencia entre ambos años.
-      Las hermandades marcadas con <strong>sin datos</strong> no tienen conteo oficial ese año (a menudo por lluvia o suspensión, pero el dato no lo confirma).
+    <p class="panel__desc">
+      Cambios en el cortejo y en el tiempo en la calle. «Sin datos» significa que no hay conteo oficial de ese año
+      (a menudo por lluvia o suspensión, pero el dato no lo confirma).
     </p>
     <div class="tabla-wrap">
-      <table class="tabla-comparativa">
-        <caption>Comparativa de participantes y duración entre {anioActual} y {comparativaAnio} por hermandad.</caption>
+      <table class="datos">
+        <caption class="visualmente-oculto">Cortejo y duración de cada hermandad en {anioActual} y {comparativaAnio}.</caption>
         <thead>
           <tr>
-            <th scope="col">Hermandad</th>
-            <th scope="col">Día</th>
-            <th scope="col">Participantes {anioActual}</th>
-            <th scope="col">Participantes {comparativaAnio}</th>
+            <th class="txt col-fija" scope="col">Hermandad</th>
+            <th scope="col">Cortejo {anioActual}</th>
+            <th scope="col">Cortejo {comparativaAnio}</th>
             <th scope="col">Variación</th>
-            <th scope="col">Duración {anioActual}</th>
-            <th scope="col">Duración {comparativaAnio}</th>
+            <th class="no-movil" scope="col">Duración {anioActual}</th>
+            <th class="no-movil" scope="col">Duración {comparativaAnio}</th>
+            <th class="no-movil" scope="col">Diferencia</th>
           </tr>
         </thead>
         <tbody>
           {comparativaRows.map((r) => {
-            const delta = r.otroNoTotal != null && r.noTotal != null
-              ? Math.round((r.noTotal - r.otroNoTotal) / r.otroNoTotal * 1000) / 10
-              : null;
-            const deltaDur = r.otroDuracionMin != null && r.duracionMin != null
-              ? r.duracionMin - r.otroDuracionMin
-              : null;
+            const delta = r.otroNoTotal != null && r.noTotal != null ? ((r.noTotal - r.otroNoTotal) / r.otroNoTotal) * 100 : null;
+            const durTxt = (m) => (m == null ? '—' : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')} min`);
             return (
-              <tr style={`background-color:${diaBg(r.diaOrden)}`}>
-                <td>{r.nombre}</td>
-                <td>{r.diaNombre}</td>
-                <td class="num">{r.noTotal != null ? r.noTotal.toLocaleString('es-ES') : '—'}</td>
-                <td class="num">
-                  {r.otroSinDatos
-                    ? <span class="sin-datos" title={`Sin datos en ${comparativaAnio}`}>sin datos</span>
-                    : r.otroNoTotal != null ? r.otroNoTotal.toLocaleString('es-ES') : '—'}
-                </td>
-                <td class="num">
-                  {delta != null
-                    ? <span class={delta > 0 ? 'sube' : delta < 0 ? 'baja' : ''}>{delta > 0 ? '+' : ''}{delta.toLocaleString('es-ES', {minimumFractionDigits:1,maximumFractionDigits:1})} %</span>
-                    : '—'}
-                </td>
-                <td class="num">
-                  {r.duracionMin != null
-                    ? `${Math.floor(r.duracionMin/60)} h ${String(r.duracionMin%60).padStart(2,'0')} min`
-                    : '—'}
-                </td>
-                <td class="num">
-                  {r.otroSinDatos
-                    ? <span class="sin-datos">sin datos</span>
-                    : r.otroDuracionMin != null
-                      ? `${Math.floor(r.otroDuracionMin/60)} h ${String(r.otroDuracionMin%60).padStart(2,'0')} min`
-                      : '—'}
-                </td>
+              <tr style={`background-color:${fondoDia(r.diaOrden)};--fila-bg:${fondoDia(r.diaOrden)}`}>
+                <td class="txt col-fija">{r.nombre}</td>
+                <td class="fuerte">{r.noTotal != null ? fmt(r.noTotal) : '—'}</td>
+                <td class={r.otroSinDatos ? 'sd' : undefined}>{r.otroSinDatos ? 'sin datos' : r.otroNoTotal != null ? fmt(r.otroNoTotal) : '—'}</td>
+                <td class={`var ${delta > 0 ? 'pos' : delta < 0 ? 'neg' : ''}`}>{delta == null ? '—' : `${delta > 0 ? '+' : ''}${fmtPct(delta)}`}</td>
+                <td class="no-movil">{durTxt(r.duracionMin)}</td>
+                <td class="no-movil">{durTxt(r.otroDuracionMin)}</td>
+                <td class="no-movil">{fmtDif(r.otroDuracionMin != null && r.duracionMin != null ? r.duracionMin - r.otroDuracionMin : null)}</td>
               </tr>
             );
           })}
@@ -215,280 +157,67 @@ const datosCliente = {
 {sinDatos && sinDatos.length > 0 && (
   <section class="panel contenedor" id="sin-datos">
     <div class="panel__cab"><h2>Hermandades sin datos</h2></div>
-    <p class="descargas-intro">
+    <p class="panel__desc">
       Las siguientes hermandades figuran en el calendario oficial pero no tienen datos de conteo
       ese año, posiblemente por lluvia o suspensión.
     </p>
-    <div style="columns:2 12rem;gap:2rem">
+    <ul class="sin-datos">
       {sinDatosPorDia.map((g) => (
-        <div style="margin-bottom:1rem">
-          <h3 style={`margin:0 0 .3rem;font-size:.9rem;padding-left:.5rem;border-left:4px solid ${COLORES_9[(g.dia.orden - 1) % 9]}`}>{g.dia.nombre}</h3>
-          <ul style="list-style:none;padding:0;margin:0">
-            {g.hermandades.map((r) => (
-              <li style="margin-bottom:.3rem"><strong>{r.nombre}</strong></li>
-            ))}
-          </ul>
-        </div>
+        <li style={`border-left:4px solid ${colorDia(g.dia.orden)}`}><strong>{g.dia.nombre}</strong>: {g.hermandades.map((r) => r.nombre).join(', ')}.</li>
       ))}
-    </div>
+    </ul>
   </section>
 )}
 
 
 <script type="application/json" id="datos-analisis" set:html={JSON.stringify(datosCliente)}></script>
 <script>
-  import {
-    Chart, BarController, BarElement, ScatterController,
-    LineController, LineElement, PointElement,
-    CategoryScale, LinearScale, Tooltip, Legend, Filler,
-  } from 'chart.js';
-  import { graficaDiferida } from '../lib/grafica-diferida.js';
-  import { BoxPlotController, BoxAndWiskers } from '@sgratzl/chartjs-chart-boxplot';
-  Chart.register(
-    BarController, BarElement, ScatterController,
-    LineController, LineElement, PointElement,
-    CategoryScale, LinearScale, Tooltip, Legend, Filler,
-    BoxPlotController, BoxAndWiskers,
-  );
+  import { dispersion, reparto, barras, areaHoras, ent, dur, leerDatos, alCambiarDia } from '../lib/graficas.js';
+  import { colorDia, RESTO_CORTEJO } from '../lib/graficas-comun.js';
 
-  const datos = JSON.parse(document.getElementById('datos-analisis').textContent);
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    Chart.defaults.animation = false;
-  }
-  const dur = (m) => { const h = Math.floor(m / 60); return h > 0 ? `${h} h ${String(m % 60).padStart(2,'0')} min` : `${m} min`; };
+  const datos = leerDatos('datos-analisis');
+  const horas = (m) => `${Math.round(m / 60)} h`;
+  const horasDec = (h) => `${h.toLocaleString('es-ES')} h`;
 
-  // Paleta oficial (orden 1-9)
-  const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-  const SIMBOLOS_3 = ['circle','triangle','rect'];
-
-  const estiloDia = (orden) => ({
-    color:   COLORES_9[(orden - 1) % 9],
-    simbolo: SIMBOLOS_3[(orden - 1) % 3],
-  });
-
-  // ── §1 Dispersión: duración vs tamaño ──
-  const scatterDs = datos.dias
-    .filter((d) => datos.registros.some((r) => r.diaSlug === d.slug))
-    .map((d) => {
-      const e = estiloDia(d.orden);
-      return {
-        label: d.nombre,
-        data: datos.registros
-          .filter((r) => r.diaSlug === d.slug && r.noTotal != null && r.duracionMin != null)
-          .map((r) => ({ x: r.noTotal, y: +(r.duracionMin / 60).toFixed(2), nombre: r.nombre })),
-        backgroundColor: e.color + 'bb',
-        borderColor: e.color,
-        pointStyle: e.simbolo,
-        pointRadius: 7,
-        pointHoverRadius: 9,
-      };
-    });
-
-  graficaDiferida(document.getElementById('an-dispersion'), {
-    type: 'scatter',
-    data: { datasets: scatterDs },
-    options: {
-      responsive: true, maintainAspectRatio: false,
-      plugins: {
-        legend: { position: 'bottom', labels: { usePointStyle: true, pointStyleWidth: 14, padding: 14 } },
-        tooltip: {
-          usePointStyle: true,
-          callbacks: {
-            title: (items) => items[0]?.raw?.nombre ?? '',
-            label: (c) => `${c.raw.x.toLocaleString('es-ES')} part. · ${dur(Math.round(c.raw.y * 60))}`,
-          },
-        },
-      },
-      scales: {
-        x: { title: { display: true, text: 'Participantes (cortejo total)' }, beginAtZero: true },
-        y: { title: { display: true, text: 'Duración (horas)' }, beginAtZero: true },
-      },
-    },
-  });
-
-  // ── §2 Composición del cortejo (stacked horizontal bars) ──
-  const ordenComp = [...datos.registros]
-    .filter((r) => r.noTotal != null)
-    .sort((a, b) => b.noTotal - a.noTotal);
-
-  const labelsComp = ordenComp.map((r) => r.nombre);
-  const capas = [
-    { key: 'nazarenos',    label: 'Nazarenos',     color: datos.colComp.nazarenos },
-    { key: 'penitentes',   label: 'Penitentes',    color: datos.colComp.penitentes },
-    { key: 'acolitos',     label: 'Acólitos',      color: datos.colComp.acolitos },
-    { key: 'monaguillos',  label: 'Monaguillos',   color: datos.colComp.monaguillos },
-    { key: 'acompCortejo', label: 'Acompañamiento',color: datos.colComp.acompCortejo },
-  ];
-
-  graficaDiferida(document.getElementById('an-composicion'), {
-    type: 'bar',
-    data: {
-      labels: labelsComp,
-      datasets: capas.map((c) => ({
-        label: c.label,
-        data: ordenComp.map((r) => r[c.key] ?? 0),
-        backgroundColor: c.color + 'dd',
-        borderColor: c.color,
-        borderWidth: 0,
-        stack: 'cortejo',
-      })),
-    },
-    options: {
-      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
-      interaction: { mode: 'index', intersect: false, axis: 'y' },
-      plugins: {
-        legend: { position: 'bottom', labels: { padding: 14 } },
-        tooltip: {
-          callbacks: {
-            title: (items) => items[0]?.label ?? '',
-            footer: (items) => `Total: ${items.reduce((s, i) => s + i.parsed.x, 0).toLocaleString('es-ES')}`,
-          },
-        },
-      },
-      scales: {
-        x: { stacked: true, title: { display: true, text: 'Participantes' } },
-        y: { stacked: true, ticks: { autoSkip: false, font: { size: 10 } } },
-      },
-    },
-  });
-
-  // ── §3 Nazarenos en calle por hora ──
-  const selDia = document.getElementById('sel-dia-calle');
-  const diaOrdenActual = () => datos.dias.find((d) => d.slug === selDia.value)?.orden ?? 1;
-  const colorCalle = () => COLORES_9[(diaOrdenActual() - 1) % 9];
-
-  const chartCalle = graficaDiferida(document.getElementById('an-encalle'), {
-    type: 'line',
-    data: { labels: [], datasets: [{ data: [], borderColor: COLORES_9[0], backgroundColor: COLORES_9[0] + '2e', fill: true, tension: 0.3, pointRadius: 0, pointHoverRadius: 4 }] },
-    options: {
-      responsive: true, maintainAspectRatio: false,
-      interaction: { mode: 'index', intersect: false },
-      plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => `${c.parsed.y.toLocaleString('es-ES')} nazarenos en la calle` } } },
-      scales: {
-        y: { beginAtZero: true, title: { display: true, text: 'Nazarenos' } },
-        x: { ticks: { maxTicksLimit: 12 } },
-      },
-    },
-  });
-
-  const parseMin = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
-  const fmtHHMM = (mins) => { const t = ((mins % 1440) + 1440) % 1440; return `${String(Math.floor(t / 60)).padStart(2,'0')}:${String(t % 60).padStart(2,'0')}`; };
-
-  function pintarCalle() {
-    const slug = selDia.value;
+  // ── Nazarenos en la calle ──
+  const calle = areaHoras('an-encalle', { etiqueta: (n) => `${ent(n)} nazarenos en la calle` });
+  alCambiarDia('sel-dia-calle', (slug) => {
     const serie = datos.porDia[slug];
-    if (!serie || !serie.serieTiempo.length) return;
-    const puntos = serie.serieTiempo;
-    const conPadding = [
-      { hhmm: fmtHHMM(parseMin(puntos[0].hhmm) - 60), nazarenos: 0 },
-      ...puntos,
-      { hhmm: fmtHHMM(parseMin(puntos[puntos.length - 1].hhmm) + 60), nazarenos: 0 },
-    ];
-    const col = colorCalle();
-    chartCalle.data.labels = conPadding.map((p) => p.hhmm);
-    chartCalle.data.datasets[0].data = conPadding.map((p) => p.nazarenos);
-    chartCalle.data.datasets[0].borderColor = col;
-    chartCalle.data.datasets[0].backgroundColor = col + '2e';
-    chartCalle.options.scales.y.max = serie.maxNazarenos + Math.ceil(serie.maxNazarenos * 0.05);
-    chartCalle.update();
-  }
-  selDia.addEventListener('change', pintarCalle);
-  pintarCalle();
-
-  // ── §4 Box plots: distribución por jornada ──
-  const diasConBox = datos.dias
-    .filter((d) => datos.registros.some((r) => r.diaSlug === d.slug))
-    .sort((a, b) => a.orden - b.orden);
-
-  const soloUnDia = diasConBox.length === 1;
-  const labelsBox = soloUnDia
-    ? diasConBox.map((d) => d.nombre)
-    : ['Total', ...diasConBox.map((d) => d.nombre)];
-  const coloresBox = soloUnDia
-    ? diasConBox.map((d) => COLORES_9[(d.orden - 1) % 9])
-    : ['#888888', ...diasConBox.map((d) => COLORES_9[(d.orden - 1) % 9])];
-
-  const dataNzBox = [
-    ...(soloUnDia ? [] : [datos.registros.filter((r) => r.noNaz != null).map((r) => r.noNaz)]),
-    ...diasConBox.map((d) =>
-      datos.registros.filter((r) => r.diaSlug === d.slug && r.noNaz != null).map((r) => r.noNaz)
-    ),
-  ];
-
-  const dataDurBox = [
-    ...(soloUnDia ? [] : [datos.registros.filter((r) => r.duracionMin != null).map((r) => r.duracionMin)]),
-    ...diasConBox.map((d) =>
-      datos.registros.filter((r) => r.diaSlug === d.slug && r.duracionMin != null).map((r) => r.duracionMin)
-    ),
-  ];
-
-  const mkBoxOpts = (titleY, fmtVal) => ({
-    responsive: true, maintainAspectRatio: false,
-    plugins: {
-      legend: { display: false },
-      tooltip: {
-        callbacks: {
-          title: (items) => items[0]?.label ?? '',
-          label: (ctx) => {
-            const raw = ctx.parsed?._custom ?? ctx.parsed ?? {};
-            const r = (n) => (n != null ? fmtVal(n) : '—');
-            return [
-              `Mediana: ${r(raw.median)}`,
-              `Q1–Q3: ${r(raw.q1)} – ${r(raw.q3)}`,
-              `Mín–Máx: ${r(raw.min)} – ${r(raw.max)}`,
-            ];
-          },
-        },
-      },
-    },
-    scales: {
-      x: { ticks: { font: { size: 10 }, maxRotation: 40, minRotation: 20 } },
-      y: { beginAtZero: true, title: { display: true, text: titleY } },
-    },
+    if (!serie) return;
+    const [h, m] = serie.ini.split(':').map(Number);
+    const ini = h * 60 + m;
+    const puntos = [{ x: ini - 5, y: 0 }, ...serie.naz.map((y, i) => ({ x: ini + i * 5, y })), { x: ini + serie.naz.length * 5, y: 0 }];
+    calle.pintar({ puntos, color: colorDia(datos.dias.find((d) => d.slug === slug).orden) });
+    document.getElementById('pico-calle').textContent = ` · máximo ${ent(Math.max(...serie.naz))}`;
   });
 
-  graficaDiferida(document.getElementById('an-box-naz'), {
-    type: 'boxplot',
-    data: {
-      labels: labelsBox,
-      datasets: [{
-        data: dataNzBox,
-        backgroundColor: coloresBox.map((c) => c + '55'),
-        borderColor: coloresBox,
-        borderWidth: 2,
-        outlierRadius: 3,
-      }],
-    },
-    options: mkBoxOpts('Nazarenos', (n) => Math.round(n).toLocaleString('es-ES')),
+  // ── Duración frente a tamaño ──
+  dispersion('an-dispersion', {
+    dias: datos.dias,
+    puntos: datos.registros.filter((r) => r.noTotal != null && r.duracionMin != null)
+      .map((r) => ({ x: r.noTotal, y: r.duracionMin / 60, min: r.duracionMin, nombre: r.nombre, orden: r.diaOrden })),
+    ejeX: 'Participantes', valorX: ent, valorY: horasDec,
+    tooltip: (p) => `${ent(p.x)} participantes · ${dur(p.min)}`,
   });
 
-  graficaDiferida(document.getElementById('an-box-dur'), {
-    type: 'boxplot',
-    data: {
-      labels: labelsBox,
-      datasets: [{
-        data: dataDurBox,
-        backgroundColor: coloresBox.map((c) => c + '55'),
-        borderColor: coloresBox,
-        borderWidth: 2,
-        outlierRadius: 3,
-      }],
-    },
-    options: mkBoxOpts('Minutos', (n) => dur(Math.round(n))),
+  // ── Reparto por jornada ──
+  const filas = (campo) => datos.dias
+    .map((dia) => ({ dia, puntos: datos.registros.filter((r) => r.diaSlug === dia.slug && r[campo] != null).map((r) => ({ v: r[campo], nombre: r.nombre })) }))
+    .filter((f) => f.puntos.length);
+  reparto('an-dist-naz', { filas: filas('noNaz'), valor: (n) => `${ent(n)} nazarenos`, valorEje: ent });
+  reparto('an-dist-dur', { filas: filas('duracionMin'), valor: dur, valorEje: horas, paso: 240 });
+
+  // ── Resto del cortejo ──
+  const resto = (r) => RESTO_CORTEJO.reduce((s, c) => s + (r[c.key] ?? 0), 0);
+  const orden = datos.registros.filter((r) => r.noTotal != null).sort((a, b) => resto(b) - resto(a));
+  barras('an-composicion', {
+    nombres: orden.map((r) => r.nombre), apilado: true, totales: orden.map(resto), valor: ent,
+    series: RESTO_CORTEJO.map((c) => ({ label: c.label, color: c.color, data: orden.map((r) => r[c.key] ?? 0) })),
+    pie: (i) => `Nazarenos de fila: ${ent(orden[i].nazarenos)}\nCortejo total: ${ent(orden[i].noTotal)}`,
   });
 </script>
 
 <style>
-  .tabla-comparativa { width:100%; border-collapse:collapse; font-size:.9rem; }
-  .tabla-comparativa caption { text-align:left; padding:.5rem .7rem .3rem; color:var(--gris); font-size:.83rem; caption-side:top; }
-  .tabla-comparativa th,
-  .tabla-comparativa td { padding:.45rem .7rem; border-bottom:1px solid var(--borde, #e0e0e0); text-align:left; }
-  .tabla-comparativa th { background:var(--fondo-alt, #f6f3fa); font-weight:600; }
-  .tabla-comparativa td.num { text-align:right; font-variant-numeric:tabular-nums; }
-  .tabla-comparativa tr:hover td { background:var(--fondo-alt, #f6f3fa) !important; }
-  .sube { color:var(--sube); }
-  .baja { color:var(--baja); }
-  .sin-datos { color:var(--gris-osc); font-style:italic; font-size:.85em; }
-  .boxplot-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
-  @media (max-width:700px) { .boxplot-grid { grid-template-columns:1fr; } }
+  .sin-datos { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; max-width: 72ch; }
+  .sin-datos li { padding-left: 0.7rem; }
 </style>

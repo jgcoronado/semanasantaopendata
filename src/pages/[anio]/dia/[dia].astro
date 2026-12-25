@@ -7,6 +7,8 @@ import HorariosGraficas from '../../../components/HorariosGraficas.astro';
 import GraficasAnalisis from '../../../components/GraficasAnalisis.astro';
 import CarreraOficialTabla from '../../../components/CarreraOficialTabla.astro';
 import CarreraOficialGraficas from '../../../components/CarreraOficialGraficas.astro';
+import RitmoPaso from '../../../components/RitmoPaso.astro';
+import BloquePlegable from '../../../components/BloquePlegable.astro';
 import IndiceSecciones from '../../../components/IndiceSecciones.astro';
 import FuentesResumen from '../../../components/FuentesResumen.astro';
 import {
@@ -105,7 +107,7 @@ const secciones = [
   { id: 'graficas-dia', label: 'Composición' },
   ...(tieneHorarios && horariosRegistros.length > 0 ? [{ id: 'horarios', label: 'Horarios' }] : []),
   ...(tieneHorarios && analisisRegistros.length > 0 ? [{ id: 'dispersion', label: 'Análisis' }] : []),
-  ...(tienePasoReal && pasoRealRegistros.length > 0 ? [{ id: 'carrera-oficial', label: 'Carrera Oficial' }] : []),
+  ...(tienePasoReal && pasoRealRegistros.length > 0 ? [{ id: 'carrera-oficial', label: 'Carrera Oficial' }, { id: 'ritmo', label: 'Ritmo de paso' }] : []),
   { id: 'fuentes', label: 'Fuentes y descargas' },
 ];
 
@@ -140,7 +142,7 @@ const jsonLd = {
         <h1 class="anio-cab__titulo">{diaInfo.nombre} <span class="h1-anio">{anio}</span></h1>
       </div>
       <div class="anio-cab__kpis">
-        <span class="kpi-mini"><strong>{fmt(totales.hermandades)}</strong> hermandades</span>
+        <span class="kpi-mini"><strong>{fmt(totales.hermandades)}</strong> {totales.hermandades === 1 ? 'hermandad' : 'hermandades'}</span>
         <span class="kpi-mini"><strong>{fmt(totales.noNaz)}</strong> nazarenos</span>
         <span class="kpi-mini"><strong>{fmt(totales.noTotal)}</strong> en el cortejo</span>
       </div>
@@ -165,37 +167,46 @@ const jsonLd = {
 
   <!-- Horarios del día -->
   {tieneHorarios && horariosRegistros.length > 0 && (
-    <>
+    <BloquePlegable titulo="Horarios" detalle="Salidas, entradas y cronograma">
       <section class="panel contenedor" id="horarios">
         <div class="panel__cab"><h2>Horarios oficiales</h2></div>
         <HorariosTabla registros={horariosRegistros} dias={[diaInfo]} anio={anio} conColumnaDia={false} conFiltroDia={false} />
       </section>
       <HorariosGraficas registros={horariosRegistros} dias={[diaInfo]} />
-    </>
+    </BloquePlegable>
   )}
 
   <!-- Análisis del día -->
   {tieneHorarios && analisisRegistros.length > 0 && (
-    <GraficasAnalisis
-      registros={analisisRegistros}
-      sinDatos={analisisSinDatos}
-      porDia={porDia}
-      dias={[diaInfo]}
-      comparativaRows={comparativaRows}
-      comparativaAnio={comparativaAnio}
-      anioActual={anioNum}
-    />
+    <BloquePlegable titulo="Análisis" detalle="Nazarenos en la calle, duración y cortejo">
+      <GraficasAnalisis
+        registros={analisisRegistros}
+        sinDatos={analisisSinDatos}
+        porDia={porDia}
+        dias={[diaInfo]}
+        comparativaRows={comparativaRows}
+        comparativaAnio={comparativaAnio}
+        anioActual={anioNum}
+      />
+    </BloquePlegable>
   )}
 
   <!-- Carrera oficial del día -->
   {tienePasoReal && pasoRealRegistros.length > 0 && (
-    <>
+    <BloquePlegable titulo="Carrera Oficial" detalle="Retrasos reales en Campana y Catedral">
       <section class="panel contenedor" id="carrera-oficial">
         <div class="panel__cab"><h2>Carrera oficial — tiempos reales</h2></div>
-        <CarreraOficialTabla registros={pasoRealRegistros} dias={[diaInfo]} anio={anio} />
+        <CarreraOficialTabla registros={pasoRealRegistros} dias={[diaInfo]} anio={anio} conFiltroDia={false} />
       </section>
       <CarreraOficialGraficas registros={pasoRealRegistros} dias={[diaInfo]} />
-    </>
+    </BloquePlegable>
+  )}
+
+  <!-- Ritmo de paso del día -->
+  {tienePasoReal && pasoRealRegistros.length > 0 && (
+    <BloquePlegable titulo="Ritmo de paso" detalle="Nazarenos por minuto, reparto del tiempo y longitud">
+      <RitmoPaso registros={pasoRealRegistros} dias={[diaInfo]} anio={anioNum} />
+    </BloquePlegable>
   )}
 
   <section class="panel contenedor">

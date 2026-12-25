@@ -1,5 +1,6 @@
 ---
 import { tieneFicha } from '../lib/datos.js';
+import { fondoDia } from '../lib/graficas-comun.js';
 const { registros, dias = [], anio, conColumnaDia = false, conFiltroDia = true } = Astro.props;
 
 const fmtMin = (n) => {
@@ -35,15 +36,14 @@ const columnas = [
         {dias.map((d) => <option value={d.slug}>{d.nombre}</option>)}
       </select>
     </label>
-    <p class="contador" id="contador-car" aria-live="polite">{registros.length} hermandades</p>
+    <p class="contador" id="contador-car" aria-live="polite">{registros.length} {registros.length === 1 ? 'hermandad' : 'hermandades'}</p>
   </div>
 )}
 
 <div class="tabla-wrap">
   <table class="datos" id="tabla-carrera">
     <caption>
-      «Retraso Campana/Catedral» = minutos que añadió (o recuperó) esa hermandad al acumulado del día en cada punto.
-      «Dur. real» = Dur. oficial + Retraso. Pulsa una cabecera para ordenar.
+      <strong>Retraso</strong>: minutos que cada hermandad añadió o recuperó en ese punto. Duración real = oficial + retraso.
     </caption>
     <thead>
       <tr>
@@ -66,6 +66,7 @@ const columnas = [
           data-tiempopasorealcampana={r.tiempoPasoRealCampana}
           data-retrasorealcatedral={r.retrasoRealCatedral}
           data-tiempopasorealcatedral={r.tiempoPasoRealCatedral}
+          style={`background-color:${fondoDia(r.diaOrden)};--fila-bg:${fondoDia(r.diaOrden)}`}
         >
           {conColumnaDia && <td class="txt"><span class="pildora-dia">{r.diaNombre}</span></td>}
           <td class="txt col-fija">{tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}</td>
