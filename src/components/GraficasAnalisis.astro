@@ -487,6 +487,6 @@ const datosCliente = {
   .sube { color:var(--sube); }
   .baja { color:var(--baja); }
   .sin-datos { color:var(--gris-osc); font-style:italic; font-size:.85em; }
-  .boxplot-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
-  @media (max-width:700px) { .boxplot-grid { grid-template-columns:1fr; } }
+  .boxplot-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:1.5rem; }
+  @media (max-width:700px) { .boxplot-grid { grid-template-columns:minmax(0, 1fr); } }
 </style>
