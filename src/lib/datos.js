@@ -538,57 +538,46 @@ export function getRitmoDias(anio) {
   });
 }
 
-// Mínimos cuadrados por ecuaciones normales (Gauss-Jordan). `X` incluye la columna de unos.
-function minimosCuadrados(X, y) {
-  const k = X[0].length;
-  const M = Array.from({ length: k }, (_, i) => [
-    ...Array.from({ length: k }, (_, j) => X.reduce((s, f) => s + f[i] * f[j], 0)),
-    X.reduce((s, f, n) => s + f[i] * y[n], 0),
-  ]);
-  for (let i = 0; i < k; i++) {
-    let piv = i;
-    for (let j = i + 1; j < k; j++) if (Math.abs(M[j][i]) > Math.abs(M[piv][i])) piv = j;
-    [M[i], M[piv]] = [M[piv], M[i]];
-    if (Math.abs(M[i][i]) < 1e-9) throw new Error('[datos] reparto de tiempo: datos insuficientes para el ajuste.');
-    for (let j = 0; j < k; j++) {
-      if (j === i) continue;
-      const f = M[j][i] / M[i][i];
-      for (let c = i; c <= k; c++) M[j][c] -= f * M[i][c];
-    }
-  }
-  return M.map((f, i) => f[k] / f[i]);
-}
-
 /**
- * Tiempo oficial de paso por La Campana frente al esperado por tamaño. El esperado sale de un
- * ajuste lineal sobre las hermandades de toda la semana: minutos ~ base + nazarenos + nº de pasos.
- * `diferencia` > 0: el horario le da más minutos que a una cofradía media de su tamaño.
+ * Reparto del tiempo de cada jornada en La Campana. El tiempo total de un día está cerrado, así que
+ * cada cofradía solo se compara con las de SU día: el esperado reparte los minutos oficiales de esa
+ * jornada en proporción al tamaño (nazarenos + pasos × equivalencia), y las diferencias de un día
+ * suman cero. `nazPorPaso` (cuántos nazarenos «ocupa» un paso) es lo único que se estima con todos
+ * los días: es el valor que menor error deja en los repartos internos de cada jornada.
+ * Los días con una sola cofradía no tienen reparto y se omiten.
  */
 export function getRepartoTiempo(anio) {
   const { registros, diasPresentes } = getPasoReal(anio);
-  const regs = registros.filter((r) => r.noNaz != null);
-  for (const r of regs) {
-    if (![1, 2, 3].includes(hdadPorId.get(r.idHdad).pasos)) throw new Error(`[datos] "${r.nombre}" no tiene un número de pasos válido en hermandades.json.`);
-  }
-  const X = regs.map((r) => [1, r.noNaz, hdadPorId.get(r.idHdad).pasos]);
-  const y = regs.map((r) => r.tiempoPasoOficial);
-  const [base, porNazareno, porPaso] = minimosCuadrados(X, y);
-  const media = y.reduce((s, v) => s + v, 0) / y.length;
+  const jornadas = diasPresentes
+    .map((d) => ({
+      ...d,
+      regs: registros.filter((r) => r.diaSlug === d.slug && r.noNaz != null).map((r) => {
+        const { pasos } = hdadPorId.get(r.idHdad);
+        if (![1, 2, 3].includes(pasos)) throw new Error(`[datos] "${r.nombre}" no tiene un número de pasos válido en hermandades.json.`);
+        return { nombre: r.nombre, slug: r.slug, diaSlug: r.diaSlug, diaOrden: r.diaOrden, noNaz: r.noNaz, pasos, oficial: r.tiempoPasoOficial };
+      }),
+    }))
+    .filter((d) => d.regs.length > 1);
 
-  const resultado = regs.map((r, i) => {
-    const esperado = base + porNazareno * X[i][1] + porPaso * X[i][2];
-    return {
-      nombre: r.nombre, slug: r.slug, diaSlug: r.diaSlug, diaOrden: r.diaOrden,
-      noNaz: r.noNaz, pasos: X[i][2], oficial: y[i], esperado, diferencia: y[i] - esperado,
-    };
-  });
-  const r2 = 1 - resultado.reduce((s, r) => s + r.diferencia ** 2, 0) / y.reduce((s, v) => s + (v - media) ** 2, 0);
+  const repartir = (regs, k) => {
+    const minutos = regs.reduce((s, r) => s + r.oficial, 0);
+    const tamano = regs.reduce((s, r) => s + r.noNaz + k * r.pasos, 0);
+    return regs.map((r) => (minutos * (r.noNaz + k * r.pasos)) / tamano);
+  };
+  const error = (k) => jornadas.reduce((s, d) => {
+    const esperados = repartir(d.regs, k);
+    return s + d.regs.reduce((e, r, n) => e + (r.oficial - esperados[n]) ** 2, 0);
+  }, 0);
+  let nazPorPaso = 0;
+  for (let k = 0; k <= 1000; k += 10) if (error(k) < error(nazPorPaso)) nazPorPaso = k;
+
   return {
-    base, porMilNazarenos: porNazareno * 1000, porPaso, r2,
-    registros: resultado,
-    dias: diasPresentes.map((d) => ({
-      ...d, diferencia: resultado.filter((r) => r.diaSlug === d.slug).reduce((s, r) => s + r.diferencia, 0),
-    })),
+    nazPorPaso,
+    dias: jornadas.map(({ regs, ...d }) => ({ ...d, minutos: regs.reduce((s, r) => s + r.oficial, 0) })),
+    registros: jornadas.flatMap((d) => {
+      const esperados = repartir(d.regs, nazPorPaso);
+      return d.regs.map((r, n) => ({ ...r, esperado: esperados[n], diferencia: r.oficial - esperados[n] }));
+    }),
   };
 }
 

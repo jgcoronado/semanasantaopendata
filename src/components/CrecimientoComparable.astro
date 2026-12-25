@@ -1,5 +1,5 @@
 ---
-// Crecimiento con las mismas hermandades y simulador de minutos (página /comparativa/).
+// Crecimiento con las mismas hermandades y simulador de ritmo (página /comparativa/).
 // Reacciona al selector de año base de la página (#selector-base).
 import { aniosConPasoReal, getCrecimientoComparable, getRitmoDias, fmt, fmtPct } from '../lib/datos.js';
 
@@ -8,9 +8,9 @@ const conSignoPct = (n) => (n == null ? '—' : (n > 0 ? '+' : '') + fmtPct(n));
 const clase = (n) => (n > 0 ? 'pos' : n < 0 ? 'neg' : '');
 
 const anioReal = aniosConPasoReal[0]?.anio ?? null;
-const jornadas = anioReal ? getRitmoDias(anioReal).map((d) => ({ nombre: d.nombre, minOficial: d.minOficial, minReal: d.minReal })) : [];
-const exceso = (d) => d.minReal - d.minOficial;
-const conSignoMin = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${fmt(Math.abs(n))} min`;
+const jornadas = anioReal ? getRitmoDias(anioReal).map((d) => ({ nombre: d.nombre, minutos: d.minOficial, exigido: d.nazMinOficial, real: d.nazMinReal })) : [];
+const fmtDec = (n) => n.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const acelerar = (d) => conSignoPct((d.exigido / d.real - 1) * 100);
 ---
 
 {comparaciones.length > 0 && (
@@ -55,9 +55,10 @@ const conSignoMin = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${fmt(Math.abs(
   <section class="panel contenedor" id="simulador">
     <div class="panel__cab"><h2>¿Y si siguen creciendo?</h2></div>
     <p class="panel__desc">
-      Minutos que sobrarían o faltarían en La Campana si aumentan los nazarenos y se mantienen el
-      horario y el ritmo real de {anioReal}. Con 0 % se ve lo que ocurrió ese año. Es una
-      <strong>estimación</strong> que tiende a exagerar, porque pasos y bandas ocupan un tiempo que no crece.
+      El tiempo de cada jornada no se puede ampliar sin límite, así que con más nazarenos hay que pasar más
+      rápido. La tabla mantiene los minutos oficiales de cada día en La Campana y calcula los nazarenos por
+      minuto que harían falta, frente al ritmo real de {anioReal}. Con 0 % se ve lo que ya exigía el horario ese año.
+      Es una <strong>estimación</strong>: reparte el crecimiento por igual entre las cofradías del día.
     </p>
     <div class="controles" style="margin-bottom:0.9rem">
       <label class="campo" for="sim-pct">
@@ -67,22 +68,23 @@ const conSignoMin = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${fmt(Math.abs(
     </div>
     <div class="tabla-wrap">
       <table class="datos">
-        <caption>Suma de los tiempos de paso de todas las hermandades de cada día.</caption>
-        <thead>
-          <tr>
-            <th class="txt col-fija" scope="col">Día</th><th scope="col">Desfase</th>
-            <th scope="col">Tiempo necesario</th><th scope="col">Tiempo oficial</th>
-          </tr>
-        </thead>
-        <tbody>
-          {jornadas.map((d) => (
-            <tr data-oficial={d.minOficial} data-real={d.minReal}>
-              <td class="txt col-fija">{d.nombre}</td>
-              <td data-sim="desfase" class="fuerte">{conSignoMin(exceso(d))}</td>
-              <td data-sim="necesario">{fmt(d.minReal)} min</td>
-              <td>{fmt(d.minOficial)} min</td>
+        <caption>Nazarenos por minuto en La Campana sin ampliar el tiempo de la jornada.</caption>
+          <thead>
+            <tr>
+              <th class="txt col-fija" scope="col">Día</th><th scope="col">Ritmo necesario</th>
+              <th scope="col">Ritmo real {anioReal}</th><th scope="col">Cambio de ritmo</th><th class="no-movil" scope="col">Tiempo del día</th>
             </tr>
-          ))}
+          </thead>
+          <tbody>
+            {jornadas.map((d) => (
+              <tr data-exigido={d.exigido} data-real={d.real}>
+                <td class="txt col-fija">{d.nombre}</td>
+                <td data-sim="necesario">{fmtDec(d.exigido)}</td>
+                <td>{fmtDec(d.real)}</td>
+                <td data-sim="cambio" class="fuerte">{acelerar(d)}</td>
+                <td class="no-movil">{fmt(d.minutos)} min</td>
+              </tr>
+            ))}
         </tbody>
       </table>
     </div>
@@ -103,14 +105,14 @@ const conSignoMin = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${fmt(Math.abs(
 
   const control = document.getElementById('sim-pct') as HTMLInputElement | null;
   if (control) {
-    const nf = new Intl.NumberFormat('es-ES', { useGrouping: 'always' } as Intl.NumberFormatOptions);
+    const dec = (n: number) => n.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     control.addEventListener('input', () => {
       document.getElementById('sim-valor')!.textContent = `${control.value} %`;
       for (const tr of document.querySelectorAll<HTMLElement>('#simulador tr[data-real]')) {
-        const necesario = Math.round(Number(tr.dataset.real) * (1 + Number(control.value) / 100));
-        const n = necesario - Number(tr.dataset.oficial);
-        tr.querySelector('[data-sim="necesario"]')!.textContent = `${nf.format(necesario)} min`;
-        tr.querySelector('[data-sim="desfase"]')!.textContent = `${n > 0 ? '+' : n < 0 ? '−' : ''}${nf.format(Math.abs(n))} min`;
+        const necesario = Number(tr.dataset.exigido) * (1 + Number(control.value) / 100);
+        const cambio = (necesario / Number(tr.dataset.real) - 1) * 100;
+        tr.querySelector('[data-sim="necesario"]')!.textContent = dec(necesario);
+        tr.querySelector('[data-sim="cambio"]')!.textContent = `${cambio > 0 ? '+' : ''}${dec(cambio)} %`;
       }
     });
   }

@@ -32,14 +32,13 @@ const aDecenas = (n) => Math.round(n / 10) * 10;
 
 const modelo = getRepartoTiempo(anio);
 const reparto = modelo.registros.filter((r) => slugs.has(r.diaSlug));
-const repartoOrden = [...reparto].sort((a, b) => b.diferencia - a.diferencia);
 const repartoDias = modelo.dias.filter((d) => slugs.has(d.slug));
+const primerDia = repartoDias[0]?.slug;
+const nPrimerDia = reparto.filter((r) => r.diaSlug === primerDia).length;
 const redondo = (n) => Math.round(n) || 0; // `|| 0` evita el −0
-const textoSigno = (n) => `${fmtSigno(redondo(n))} min`;
 
 const datosCliente = {
-  reparto: repartoOrden.map((r) => ({ nombre: r.nombre, orden: r.diaOrden, naz: r.noNaz, pasos: r.pasos, of: r.oficial, es: redondo(r.esperado), dif: redondo(r.diferencia) })),
-  repartoDias: semana ? repartoDias.map((d) => ({ nombre: d.nombre, orden: d.orden, dif: redondo(d.diferencia) })) : [],
+  reparto: reparto.map((r) => ({ nombre: r.nombre, dia: r.diaSlug, orden: r.diaOrden, naz: r.noNaz, pasos: r.pasos, of: r.oficial, es: redondo(r.esperado), dif: redondo(r.diferencia) })),
   dias: ritmoDias.map((d) => ({ nombre: d.nombre, orden: d.orden, of: d.nazMinOficial, re: d.nazMinReal })),
   ritmo: conRitmo.map((r) => ({ nombre: r.nombre, orden: r.diaOrden, of: r.nazMinOficial, re: r.nazMinReal })),
   balance: semana ? balance.map((r) => ({ nombre: r.nombre, min: r.retrasoRealCampana })) : [],
@@ -66,6 +65,7 @@ const datosCliente = {
     Cuántos nazarenos y penitentes pasan por <strong>La Campana</strong> cada minuto. El ritmo oficial es
     el que exige el horario; el real, el que resulta de sumar el retraso propio de cada hermandad.
     Si el real es menor, la cofradía pasó más despacio de lo previsto.
+    {semana && 'Entre días distintos hay que leerlo con cuidado: cada jornada reparte un tiempo limitado entre cofradías diferentes.'}
   </p>
 
   {semana && (
@@ -91,61 +91,51 @@ const datosCliente = {
   </figure>
 </section>
 
-<!-- ======================== TIEMPO ASIGNADO FRENTE AL ESPERADO ======================== -->
-<section class="panel contenedor" id="reparto">
-  <div class="panel__cab">
-    <h2>Tiempo asignado frente al esperado</h2>
-    <div class="panel__cab-meta">
-      {!semana && repartoDias[0] && <span class="kpi-mini">el día en conjunto: <strong>{textoSigno(repartoDias[0].diferencia)}</strong></span>}
-      {reparto.length > 1 && (
-        <>
-          <span class="kpi-mini">diferencia más alta: <strong>{repartoOrden[0].nombre}</strong> ({textoSigno(repartoOrden[0].diferencia)})</span>
-          <span class="kpi-mini">más baja: <strong>{repartoOrden.at(-1).nombre}</strong> ({textoSigno(repartoOrden.at(-1).diferencia)})</span>
-        </>
+<!-- ======================== REPARTO DEL TIEMPO DE LA JORNADA ======================== -->
+{repartoDias.length > 0 && (
+  <section class="panel contenedor" id="reparto">
+    <div class="panel__cab">
+      <h2>Reparto del tiempo de la jornada</h2>
+      {!semana && (
+        <div class="panel__cab-meta">
+          <span class="kpi-mini">tiempo total en La Campana: <strong>{repartoDias[0].minutos} min</strong></span>
+        </div>
       )}
     </div>
-  </div>
-  <p class="panel__desc">
-    Compara los minutos que el horario da a cada cofradía en La Campana con los que tendría una media de su
-    tamaño: unos <strong>{fmtDec(modelo.porMilNazarenos)} min por cada 1.000 nazarenos</strong> y
-    <strong>{fmtDec(modelo.porPaso)} min por paso</strong>, más {fmtDec(modelo.base)} min fijos. Un valor positivo
-    indica más tiempo del esperado; uno negativo, menos. Es una <strong>estimación</strong> calculada con las
-    hermandades de {anio}: no cuenta las bandas ni otras razones del reparto, y no dice cuánto le corresponde a nadie.
-    Diferencias de unos 6 min son habituales.
-  </p>
-  {semana && (
-    <figure class="grafica grafica--ancha" style="margin-bottom:1.2rem">
-      <figcaption>Diferencia de cada día en conjunto (minutos)</figcaption>
-      <div class="grafica__lienzo" style="height:280px"><canvas id="reparto-dias" aria-hidden="true"></canvas></div>
-      <p class="grafica__nota visualmente-oculto">{repartoDias.map((d) => `${d.nombre}: ${textoSigno(d.diferencia)}.`).join(' ')}</p>
+    <p class="panel__desc">
+      El tiempo de cada día es limitado: si una cofradía tiene más minutos, otras de su jornada tienen menos.
+      Aquí se reparte el tiempo oficial del día en La Campana según el tamaño de sus cofradías y se compara con
+      el que les da el horario. Positivo, más minutos de los que saldrían por tamaño; negativo, menos. Las
+      diferencias <strong>solo valen dentro del mismo día</strong> y suman cero, salvo redondeos.
+    </p>
+    <p class="panel__desc">
+      Es una <strong>estimación</strong>: el tamaño cuenta nazarenos y pasos (cada paso equivale a unos
+      {fmt(modelo.nazPorPaso)} nazarenos), pero no bandas ni otros criterios. No dice cuánto le corresponde a nadie.
+    </p>
+    {semana && (
+      <div class="controles" style="margin-bottom:0.9rem">
+        <label class="campo">Día <select id="sel-dia-reparto" autocomplete="off">
+          {repartoDias.map((d) => <option value={d.slug}>{d.nombre} ({d.minutos} min)</option>)}
+        </select></label>
+      </div>
+    )}
+    <figure class="grafica grafica--ancha">
+      <figcaption>Diferencia con el reparto por tamaño (minutos)</figcaption>
+      <div class="grafica__lienzo" style={`height:${nPrimerDia * 30 + 70}px`}><canvas id="reparto-hermandades" aria-hidden="true"></canvas></div>
+      <p class="grafica__nota visualmente-oculto">Barras horizontales con la diferencia entre el tiempo oficial y el que saldría por tamaño para cada hermandad del día. Los valores están en la tabla siguiente.</p>
     </figure>
-  )}
-  {semana && (
-    <ul class="leyenda-ritmo" aria-label="Color de cada día">
-      {ritmoDias.map((d) => <li><span style={`background:${COLORES_9[(d.orden - 1) % 9]}`}></span>{d.nombre}</li>)}
-    </ul>
-  )}
-  <figure class="grafica grafica--ancha">
-    <figcaption>Diferencia por hermandad (minutos)</figcaption>
-    <GraficaPlegable n={reparto.length}>
-      <div class="grafica__lienzo" style={`height:${reparto.length * 22 + 70}px`}><canvas id="reparto-hermandades" aria-hidden="true"></canvas></div>
-    </GraficaPlegable>
-    <p class="grafica__nota visualmente-oculto">Barras horizontales con la diferencia entre el tiempo oficial y el esperado de cada hermandad. Los valores están en la tabla siguiente.</p>
-  </figure>
-  <details class="plegable plegable--tabla" style="margin-top:1rem">
-    <summary>Ver tabla de tiempo asignado</summary>
-    <div class="tabla-wrap">
-      <table class="datos datos--densa">
-        <caption>Minutos en La Campana según el horario oficial y según el tamaño de la cofradía.</caption>
+    <div class="tabla-wrap" style="margin-top:1rem">
+      <table class="datos datos--densa" id="tabla-reparto">
+        <caption>Minutos de paso por La Campana: horario oficial y reparto del tiempo del día por tamaño.</caption>
         <thead>
           <tr>
             <th class="txt col-fija" scope="col">Hermandad</th><th class="no-movil" scope="col">Nazarenos</th><th scope="col">Pasos</th>
-            <th scope="col">Oficial (min)</th><th scope="col">Esperado (min)</th><th scope="col">Diferencia</th>
+            <th scope="col">Oficial (min)</th><th scope="col">Por tamaño (min)</th><th scope="col">Diferencia</th>
           </tr>
         </thead>
         <tbody>
           {reparto.map((r) => (
-            <tr style={`background-color:${fondoDia(r.diaOrden)};--fila-bg:${fondoDia(r.diaOrden)}`}>
+            <tr data-dia={r.diaSlug} style={`background-color:${fondoDia(r.diaOrden)};--fila-bg:${fondoDia(r.diaOrden)}`}>
               <td class="txt col-fija">{tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}</td>
               <td class="no-movil">{fmt(r.noNaz)}</td><td>{r.pasos}</td><td>{r.oficial}</td>
               <td>{redondo(r.esperado)}</td><td class="fuerte">{fmtSigno(redondo(r.diferencia))}</td>
@@ -154,8 +144,8 @@ const datosCliente = {
         </tbody>
       </table>
     </div>
-  </details>
-</section>
+  </section>
+)}
 
 <!-- ======================== BALANCE DE MINUTOS (solo semana) ======================== -->
 {semana && (
@@ -312,37 +302,37 @@ const datosCliente = {
     options: { ...opcionesHorizontales('Nazarenos/min'), plugins: { legend: leyendaTonos, tooltip: tooltipRitmo } },
   });
 
-  const seriesDif = (filas) => [{
-    data: filas.map((f) => f.dif), backgroundColor: filas.map((f) => color(f.orden) + 'bb'),
-    borderColor: filas.map((f) => color(f.orden)), borderWidth: 1,
-  }];
-  const lienzoRepartoDias = document.getElementById('reparto-dias');
-  if (lienzoRepartoDias) graficaDiferida(lienzoRepartoDias, {
-    type: 'bar',
-    data: { labels: datos.repartoDias.map((d) => nombreCorto(d.nombre)), datasets: seriesDif(datos.repartoDias) },
-    options: {
-      responsive: true, maintainAspectRatio: false,
-      plugins: { legend: { display: false }, tooltip: { callbacks: { title: (i) => datos.repartoDias[i[0].dataIndex].nombre, label: (c) => conSigno(c.raw) } } },
-      scales: {
-        x: { ticks: { maxRotation: 45, autoSkip: false, font: { size: 10 } } },
-        y: { ticks: { callback: (v) => conSigno(v) } },
-      },
-    },
-  });
-
+  // Reparto: siempre un solo día a la vez, porque las diferencias no son comparables entre jornadas.
   const lienzoReparto = document.getElementById('reparto-hermandades');
-  if (lienzoReparto) graficaDiferida(lienzoReparto, {
-    type: 'bar',
-    data: { labels: datos.reparto.map((r) => r.nombre), datasets: seriesDif(datos.reparto) },
-    options: {
-      ...opcionesHorizontales('Minutos de más o de menos', { ticks: { callback: (v) => conSigno(v) } }),
-      plugins: { legend: { display: false }, tooltip: { callbacks: {
-        title: (i) => i[0]?.label ?? '',
-        label: (c) => conSigno(c.raw),
-        afterLabel: (c) => { const r = datos.reparto[c.dataIndex]; return `Oficial: ${r.of} min · Esperado: ${r.es} min\n${ent(r.naz)} nazarenos · ${r.pasos} ${r.pasos === 1 ? 'paso' : 'pasos'}`; },
-      } } },
-    },
-  });
+  if (lienzoReparto) {
+    const selector = document.getElementById('sel-dia-reparto');
+    let filas = [];
+    const chartReparto = graficaDiferida(lienzoReparto, {
+      type: 'bar',
+      data: { labels: [], datasets: [{ data: [], backgroundColor: '', borderColor: '', borderWidth: 1 }] },
+      options: {
+        ...opcionesHorizontales('Minutos de más o de menos', { suggestedMin: -6, suggestedMax: 6, ticks: { callback: (v) => conSigno(v) } }),
+        plugins: { legend: { display: false }, tooltip: { callbacks: {
+          title: (i) => i[0]?.label ?? '',
+          label: (c) => conSigno(c.raw),
+          afterLabel: (c) => { const r = filas[c.dataIndex]; return `Oficial: ${r.of} min · Por tamaño: ${r.es} min\n${ent(r.naz)} nazarenos · ${r.pasos} ${r.pasos === 1 ? 'paso' : 'pasos'}`; },
+        } } },
+      },
+    });
+    const pintarReparto = () => {
+      const dia = selector ? selector.value : datos.reparto[0].dia;
+      filas = datos.reparto.filter((r) => r.dia === dia);
+      lienzoReparto.parentElement.style.height = `${filas.length * 30 + 70}px`;
+      chartReparto.data.labels = filas.map((r) => r.nombre);
+      Object.assign(chartReparto.data.datasets[0], {
+        data: filas.map((r) => r.dif), backgroundColor: color(filas[0].orden) + 'bb', borderColor: color(filas[0].orden),
+      });
+      chartReparto.update();
+      for (const tr of document.querySelectorAll('#tabla-reparto tr[data-dia]')) tr.hidden = tr.dataset.dia !== dia;
+    };
+    selector?.addEventListener('change', pintarReparto);
+    pintarReparto();
+  }
 
   const lienzoBalance = document.getElementById('balance-minutos');
   if (lienzoBalance) {
