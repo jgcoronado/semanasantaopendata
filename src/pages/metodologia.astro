@@ -101,6 +101,7 @@ if (sinDocumentar.length) throw new Error(`[metodologia] Campos sin documentar: 
     <ul>
       <li>El conteo de participantes y los horarios oficiales, del Consejo de Hermandades.</li>
       <li>El retraso acumulado en La Campana y en la Catedral.</li>
+      <li>El número de pasos de cada hermandad, de la nómina oficial del Consejo (igual en 2025 y 2026).</li>
       <li>La comparecencia (anunciados frente a los que salieron), de boletines y anuarios de cada hermandad.</li>
     </ul>
     <h3>Calculado por esta web</h3>
@@ -118,6 +119,7 @@ if (sinDocumentar.length) throw new Error(`[metodologia] Campos sin documentar: 
       <li><strong>Recorridos:</strong> trazados elaborados por esta web sobre el itinerario oficial. En 2026, algunos tramos nuevos están en línea recta, pendientes de ajuste.</li>
       <li><strong>Velocidades:</strong> distancia de esos trazados entre el tiempo del horario oficial. No son velocidades medidas en la calle.</li>
       <li><strong>Longitud del cortejo:</strong> velocidad media de la cruz de guía en Carrera Oficial por el tiempo oficial de paso. Supone que todo el cortejo avanza al mismo ritmo.</li>
+      <li><strong>Tiempo esperado de paso:</strong> ajuste lineal por mínimos cuadrados de los minutos oficiales en La Campana sobre los nazarenos y el número de pasos de todas las hermandades del año. No incluye bandas ni otros criterios del reparto: describe la media, no lo que debería tener cada una.</li>
       <li><strong>Simulador de crecimiento:</strong> aumenta en la misma proporción los nazarenos y los minutos reales de paso, y resta los minutos oficiales del año. No tiene en cuenta que pasos y bandas ocupan un tiempo fijo, así que tiende a exagerar el efecto.</li>
       <li><strong>Nazarenos en la calle:</strong> suma, cada 5 minutos, de las hermandades que según el horario están fuera. Cuenta el cortejo completo desde la salida hasta la entrada.</li>
     </ul>

@@ -51,7 +51,7 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
 
 - `/` — **hub**: presenta el proyecto, tarjetas por año y acceso a la comparativa.
 - `/2026/`, `/2025/` — portada de cada año (KPIs, días, tabla, gráficas, descargas).
-  En móvil, de Horarios a Velocidades van en bloques plegados (`BloquePlegable.astro`).
+  En móvil, de Horarios a Velocidades van en bloques plegados (`BloquePlegable.astro`), igual que en la página de día.
 - `/2026/dia/[dia]/` — un día concreto (p. ej. `/2026/dia/madruga/`).
 - `/2026/hermandad/[slug]/` — ficha de una hermandad: datos de **todos los años** (tabla
   resumen con incremento + matriz de desglose concepto×año), tartas con **% superpuesto** y
@@ -59,7 +59,8 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
 - Horarios, análisis y paso real ya no tienen página propia: sus tablas y gráficas están en
   la portada del año (`/2026/`) y en cada página de día.
 - **Ritmo de paso** (`RitmoPaso.astro`, en año y día con paso real): nazarenos por minuto
-  oficial/real, balance de minutos y longitud estimada del cortejo.
+  oficial/real, tiempo asignado frente al esperado (nazarenos + `pasos` de `hermandades.json`),
+  balance de minutos y longitud estimada del cortejo.
 - `/2025/datos/recorrido/[slug].geojson`, `recorridos.geojson`, `recorridos.zip` y
   `dia/[dia].zip` — trazados GeoJSON (fuente única: `public/geojson/AAAA/`).
 - `/2026/datos/conteo.csv` y `conteo.json` — descargas open data por año.
@@ -110,7 +111,6 @@ En `paso-real-2026.json` el último paso por La Campana figura a las 11:35 (40 m
 Contrastar con la fuente antes de corregir.
 
 ### Métricas propuestas sin hacer
-- Tiempo asignado frente al esperado por tamaño (requiere el número de pasos por hermandad).
 - Ocupación de calles por hora y cruces entre cofradías, con los itinerarios de 2027.
 
 ### Verificación visual
