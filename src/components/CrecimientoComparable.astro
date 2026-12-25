@@ -24,11 +24,11 @@ const conSignoMin = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${fmt(Math.abs(
           <strong>{conSignoPct(c.total.pct)}</strong>{c.actual - c.base > 1 && <> en {c.actual - c.base} años, una media del <strong>{conSignoPct(c.total.pctAnual)}</strong> anual</>}.
         </p>
         <div class="tabla-wrap">
-          <table class="datos">
+          <table class="datos datos--densa">
             <caption>Nazarenos de las hermandades contadas en {c.base} y en {c.actual}.</caption>
             <thead>
               <tr>
-                <th class="txt col-fija" scope="col">Día</th><th scope="col">Hermandades</th>
+                <th class="txt col-fija" scope="col">Día</th><th class="no-movil" scope="col">Hermandades</th>
                 <th scope="col">{c.base}</th><th scope="col">{c.actual}</th>
                 <th scope="col">Variación</th>
                 {c.actual - c.base > 1 && <th scope="col">Media anual</th>}
@@ -37,7 +37,7 @@ const conSignoMin = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${fmt(Math.abs(
             <tbody>
               {c.dias.map((d) => (
                 <tr>
-                  <td class="txt col-fija">{d.nombre}</td><td>{d.hermandades}</td>
+                  <td class="txt col-fija">{d.nombre}</td><td class="no-movil">{d.hermandades}</td>
                   <td>{fmt(d.previo)}</td><td>{fmt(d.nuevo)}</td>
                   <td class={clase(d.pct)}>{conSignoPct(d.pct)}</td>
                   {c.actual - c.base > 1 && <td class={clase(d.pctAnual)}>{conSignoPct(d.pctAnual)}</td>}
@@ -92,7 +92,7 @@ const conSignoMin = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${fmt(Math.abs(
 <style>
   .pos { color: var(--sube); }
   .neg { color: var(--baja); }
-  #sim-pct { width: min(320px, 80vw); min-height: 28px; accent-color: var(--morado); }
+  #sim-pct { width: min(320px, 80vw); min-height: 44px; accent-color: var(--morado); }
 </style>
 
 <script>

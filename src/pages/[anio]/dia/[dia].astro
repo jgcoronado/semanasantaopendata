@@ -193,7 +193,7 @@ const jsonLd = {
     <>
       <section class="panel contenedor" id="carrera-oficial">
         <div class="panel__cab"><h2>Carrera oficial — tiempos reales</h2></div>
-        <CarreraOficialTabla registros={pasoRealRegistros} dias={[diaInfo]} anio={anio} />
+        <CarreraOficialTabla registros={pasoRealRegistros} dias={[diaInfo]} anio={anio} conFiltroDia={false} />
       </section>
       <CarreraOficialGraficas registros={pasoRealRegistros} dias={[diaInfo]} />
       <RitmoPaso registros={pasoRealRegistros} dias={[diaInfo]} anio={anioNum} />

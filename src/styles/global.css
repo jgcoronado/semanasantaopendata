@@ -518,3 +518,28 @@ table.datos th.orden button:focus-visible {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Ajustes móviles ---------- */
+/* Selector de día con una sola opción (páginas de un día): no aporta nada. */
+.campo:has(> select > option:only-child) { display: none; }
+
+@media (pointer: coarse) {
+  /* iOS amplía la página al enfocar un control con letra menor de 16 px. */
+  .campo select, .tabla-controles input[type="search"] { font-size: 1rem; }
+  .migas a { display: inline-block; padding-block: 0.45rem; }
+}
+
+/* Tablas compactas: menos aire y cabeceras en varias líneas, para que quepan más columnas. */
+@media (max-width: 600px) {
+  table.datos { font-size: 0.86rem; }
+  table.datos thead th { padding: 0.45rem; font-size: 0.68rem; letter-spacing: 0; white-space: normal; vertical-align: bottom; }
+  table.datos th.orden button { text-align: inherit; }
+  table.datos:not(.datos--tramos) tbody td { padding-inline: 0.45rem; }
+  table.datos .col-fija { min-width: 6.2rem; }
+  table.datos .no-movil { display: none; }
+  /* Tablas de 5 columnas cortas que deben caber sin deslizar. */
+  table.datos--densa { font-size: 0.8rem; }
+  table.datos--densa thead th, table.datos--densa:not(.datos--tramos) tbody td { padding-inline: 0.3rem; }
+  table.datos--densa thead th { font-size: 0.62rem; }
+  table.datos--densa .col-fija { min-width: 4.4rem; }
+}

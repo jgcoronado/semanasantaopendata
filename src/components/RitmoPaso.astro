@@ -12,7 +12,7 @@ const fondoDia = (orden) => {
   return `rgba(${r},${g},${b},0.1)`;
 };
 const fmtDec = (n) => (n == null ? '—' : n.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
-const fmtSigno = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${Math.abs(n)} min`;
+const fmtSigno = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
 
 const semana = dias.length > 1;
 const slugs = new Set(dias.map((d) => d.slug));
@@ -141,24 +141,24 @@ const datosCliente = {
   <details class="plegable plegable--tabla">
     <summary>Ver tabla de ritmo de paso ({registros.length} {registros.length === 1 ? 'hermandad' : 'hermandades'})</summary>
     <div class="tabla-wrap">
-      <table class="datos">
+      <table class="datos datos--densa">
         <caption>Ritmo y retraso propio en La Campana, y longitud estimada del cortejo. En orden de paso.</caption>
         <thead>
           <tr>
-            <th class="txt col-fija" scope="col">Hermandad</th><th scope="col">Nazarenos</th>
+            <th class="txt col-fija" scope="col">Hermandad</th><th class="no-movil" scope="col">Nazarenos</th>
             <th scope="col">Naz./min oficial</th><th scope="col">Naz./min real</th>
-            <th scope="col">Retraso propio</th><th scope="col">Longitud est.</th>
+            <th scope="col">Retraso propio (min)</th><th scope="col">Longitud est. (m)</th>
           </tr>
         </thead>
         <tbody>
           {registros.map((r) => (
             <tr style={`background-color:${fondoDia(r.diaOrden)};--fila-bg:${fondoDia(r.diaOrden)}`}>
               <td class="txt col-fija">{tieneFicha(anio, r.slug) ? <a href={`/${anio}/hermandad/${r.slug}/`}>{r.nombre}</a> : r.nombre}</td>
-              <td>{r.noNaz != null ? fmt(r.noNaz) : 'sin datos'}</td>
+              <td class="no-movil">{r.noNaz != null ? fmt(r.noNaz) : 'sin datos'}</td>
               <td>{fmtDec(r.nazMinOficial)}</td>
               <td class="fuerte">{fmtDec(r.nazMinReal)}</td>
               <td>{fmtSigno(r.retrasoRealCampana)}</td>
-              <td>{r.longitudCortejoM != null ? `${fmt(aDecenas(r.longitudCortejoM))} m` : '—'}</td>
+              <td>{r.longitudCortejoM != null ? fmt(aDecenas(r.longitudCortejoM)) : '—'}</td>
             </tr>
           ))}
         </tbody>
@@ -178,7 +178,7 @@ const datosCliente = {
 <script type="application/json" id="datos-ritmo" set:html={JSON.stringify(datosCliente)}></script>
 <script>
   import { Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend } from 'chart.js';
-  import { graficaDiferida } from '../lib/grafica-diferida.js';
+  import { graficaDiferida, esEstrecho } from '../lib/grafica-diferida.js';
   Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
 
   const datos = JSON.parse(document.getElementById('datos-ritmo').textContent);
@@ -208,7 +208,7 @@ const datosCliente = {
   const lienzoDias = document.getElementById('ritmo-dias');
   if (lienzoDias) graficaDiferida(lienzoDias, {
     type: 'bar',
-    data: { labels: datos.dias.map((d) => d.nombre), datasets: seriesRitmo(datos.dias) },
+    data: { labels: datos.dias.map((d) => (esEstrecho() ? d.nombre.replace(' Santo', '').replace('Domingo de ', 'D. ') : d.nombre)), datasets: seriesRitmo(datos.dias) },
     options: {
       responsive: true, maintainAspectRatio: false,
       plugins: { legend: leyendaTonos, tooltip: tooltipRitmo },
