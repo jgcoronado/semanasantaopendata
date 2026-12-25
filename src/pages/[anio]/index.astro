@@ -7,6 +7,7 @@ import HorariosGraficas from '../../components/HorariosGraficas.astro';
 import GraficasAnalisis from '../../components/GraficasAnalisis.astro';
 import CarreraOficialTabla from '../../components/CarreraOficialTabla.astro';
 import CarreraOficialGraficas from '../../components/CarreraOficialGraficas.astro';
+import RitmoPaso from '../../components/RitmoPaso.astro';
 import IndiceSecciones from '../../components/IndiceSecciones.astro';
 import FuentesResumen from '../../components/FuentesResumen.astro';
 import ComparecenciaSeccion from '../../components/ComparecenciaSeccion.astro';
@@ -138,7 +139,7 @@ const secciones = [
   { id: 'tabla', label: 'Nazarenos' },
   { id: 'graficas', label: 'Por día' },
   ...(tieneHorarios ? [{ id: 'horarios', label: 'Horarios' }, { id: 'analisis', label: 'Análisis' }] : []),
-  ...(tienePasoReal ? [{ id: 'carrera-oficial', label: 'Carrera Oficial' }] : []),
+  ...(tienePasoReal ? [{ id: 'carrera-oficial', label: 'Carrera Oficial' }, { id: 'ritmo', label: 'Ritmo de paso' }] : []),
   ...(tieneComparecencia ? [{ id: 'comparecencia', label: 'Comparecencia' }] : []),
   ...(tieneRecorridos ? [{ id: 'recorridos', label: 'Recorridos' }] : []),
   ...(tieneVelocidades ? [{ id: 'velocidades', label: 'Velocidades' }] : []),
@@ -265,6 +266,7 @@ const jsonLd = {
         <CarreraOficialTabla registros={pasoRealRegistros} dias={pasoRealDias} anio={anio} />
       </section>
       <CarreraOficialGraficas registros={pasoRealRegistros} dias={pasoRealDias} />
+      <RitmoPaso registros={pasoRealRegistros} dias={pasoRealDias} anio={anioNum} />
     </>
   )}
 

@@ -1,0 +1,117 @@
+---
+// Crecimiento con las mismas hermandades y simulador de minutos (página /comparativa/).
+// Reacciona al selector de año base de la página (#selector-base).
+import { aniosConPasoReal, getCrecimientoComparable, getRitmoDias, fmt, fmtPct } from '../lib/datos.js';
+
+const comparaciones = getCrecimientoComparable();
+const conSignoPct = (n) => (n == null ? '—' : (n > 0 ? '+' : '') + fmtPct(n));
+const clase = (n) => (n > 0 ? 'pos' : n < 0 ? 'neg' : '');
+
+const anioReal = aniosConPasoReal[0]?.anio ?? null;
+const jornadas = anioReal ? getRitmoDias(anioReal).map((d) => ({ nombre: d.nombre, minOficial: d.minOficial, minReal: d.minReal })) : [];
+const exceso = (d) => d.minReal - d.minOficial;
+const conSignoMin = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${fmt(Math.abs(n))} min`;
+---
+
+{comparaciones.length > 0 && (
+  <section class="panel contenedor" id="crecimiento">
+    <div class="panel__cab"><h2>Crecimiento con las mismas hermandades</h2></div>
+    {comparaciones.map((c, i) => (
+      <div data-base={c.base} hidden={i !== 0}>
+        <p class="panel__desc">
+          Las <strong>{c.total.hermandades}</strong> hermandades contadas tanto en {c.base} como en {c.actual} pasaron de{' '}
+          <strong>{fmt(c.total.previo)}</strong> a <strong>{fmt(c.total.nuevo)}</strong> nazarenos:{' '}
+          <strong>{conSignoPct(c.total.pct)}</strong>{c.actual - c.base > 1 && <> en {c.actual - c.base} años, una media del <strong>{conSignoPct(c.total.pctAnual)}</strong> anual</>}.
+        </p>
+        <div class="tabla-wrap">
+          <table class="datos datos--densa">
+            <caption>Nazarenos de las hermandades contadas en {c.base} y en {c.actual}.</caption>
+            <thead>
+              <tr>
+                <th class="txt col-fija" scope="col">Día</th><th class="no-movil" scope="col">Hermandades</th>
+                <th scope="col">{c.base}</th><th scope="col">{c.actual}</th>
+                <th scope="col">Variación</th>
+                {c.actual - c.base > 1 && <th scope="col">Media anual</th>}
+              </tr>
+            </thead>
+            <tbody>
+              {c.dias.map((d) => (
+                <tr>
+                  <td class="txt col-fija">{d.nombre}</td><td class="no-movil">{d.hermandades}</td>
+                  <td>{fmt(d.previo)}</td><td>{fmt(d.nuevo)}</td>
+                  <td class={clase(d.pct)}>{conSignoPct(d.pct)}</td>
+                  {c.actual - c.base > 1 && <td class={clase(d.pctAnual)}>{conSignoPct(d.pctAnual)}</td>}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    ))}
+  </section>
+)}
+
+{jornadas.length > 0 && (
+  <section class="panel contenedor" id="simulador">
+    <div class="panel__cab"><h2>¿Y si siguen creciendo?</h2></div>
+    <p class="panel__desc">
+      Minutos que sobrarían o faltarían en La Campana si aumentan los nazarenos y se mantienen el
+      horario y el ritmo real de {anioReal}. Con 0 % se ve lo que ocurrió ese año. Es una
+      <strong>estimación</strong> que tiende a exagerar, porque pasos y bandas ocupan un tiempo que no crece.
+    </p>
+    <div class="controles" style="margin-bottom:0.9rem">
+      <label class="campo" for="sim-pct">
+        <span>Crecimiento de nazarenos: <strong><output id="sim-valor" for="sim-pct">0 %</output></strong></span>
+        <input type="range" id="sim-pct" min="0" max="30" step="1" value="0" autocomplete="off" />
+      </label>
+    </div>
+    <div class="tabla-wrap">
+      <table class="datos">
+        <caption>Suma de los tiempos de paso de todas las hermandades de cada día.</caption>
+        <thead>
+          <tr>
+            <th class="txt col-fija" scope="col">Día</th><th scope="col">Desfase</th>
+            <th scope="col">Tiempo necesario</th><th scope="col">Tiempo oficial</th>
+          </tr>
+        </thead>
+        <tbody>
+          {jornadas.map((d) => (
+            <tr data-oficial={d.minOficial} data-real={d.minReal}>
+              <td class="txt col-fija">{d.nombre}</td>
+              <td data-sim="desfase" class="fuerte">{conSignoMin(exceso(d))}</td>
+              <td data-sim="necesario">{fmt(d.minReal)} min</td>
+              <td>{fmt(d.minOficial)} min</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+)}
+
+<style>
+  .pos { color: var(--sube); }
+  .neg { color: var(--baja); }
+  #sim-pct { width: min(320px, 80vw); min-height: 44px; accent-color: var(--morado); }
+</style>
+
+<script>
+  const base = document.getElementById('selector-base') as HTMLSelectElement | null;
+  const bloques = [...document.querySelectorAll<HTMLElement>('#crecimiento [data-base]')];
+  const mostrarBase = () => { for (const b of bloques) b.hidden = b.dataset.base !== base!.value; };
+  if (base) { base.addEventListener('change', mostrarBase); mostrarBase(); }
+
+  const control = document.getElementById('sim-pct') as HTMLInputElement | null;
+  if (control) {
+    const nf = new Intl.NumberFormat('es-ES', { useGrouping: 'always' } as Intl.NumberFormatOptions);
+    control.addEventListener('input', () => {
+      document.getElementById('sim-valor')!.textContent = `${control.value} %`;
+      for (const tr of document.querySelectorAll<HTMLElement>('#simulador tr[data-real]')) {
+        const necesario = Math.round(Number(tr.dataset.real) * (1 + Number(control.value) / 100));
+        const n = necesario - Number(tr.dataset.oficial);
+        tr.querySelector('[data-sim="necesario"]')!.textContent = `${nf.format(necesario)} min`;
+        tr.querySelector('[data-sim="desfase"]')!.textContent = `${n > 0 ? '+' : n < 0 ? '−' : ''}${nf.format(Math.abs(n))} min`;
+      }
+    });
+  }
+</script>
