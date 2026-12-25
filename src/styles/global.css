@@ -519,7 +519,7 @@ table.datos th.orden button:focus-visible {
   }
 }
 
-/* ---------- Bloques plegables (página del año, ver BloquePlegable.astro) ---------- */
+/* ---------- Bloques plegables (páginas de año y de día, ver BloquePlegable.astro) ---------- */
 .bloque { margin-top: 0.8rem; }
 .bloque > summary { cursor: pointer; list-style: none; display: block; }
 .bloque > summary::-webkit-details-marker { display: none; }
