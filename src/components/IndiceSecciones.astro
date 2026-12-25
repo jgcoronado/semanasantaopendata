@@ -25,7 +25,9 @@ const { secciones = [] } = Astro.props;
       pendiente = false;
       const limite = indice.offsetHeight + 40;
       const alFinal = window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-      const pasadas = pares.filter((p) => p.sec && p.sec.getBoundingClientRect().top <= limite);
+      // Una sección dentro de un bloque plegado no tiene posición propia: cuenta la del bloque.
+      const visible = (sec: HTMLElement) => sec.closest('details.bloque:not([open])') ?? sec;
+      const pasadas = pares.filter((p) => p.sec && visible(p.sec).getBoundingClientRect().top <= limite);
       const nueva = (alFinal ? pares.at(-1)?.a : pasadas.at(-1)?.a) ?? null;
       if (nueva === actual) return;
       actual?.removeAttribute('aria-current');

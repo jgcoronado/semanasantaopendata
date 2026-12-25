@@ -91,6 +91,20 @@ const listaAnios = aniosAsc.length <= 1 ? String(aniosAsc[0] ?? '') : aniosAsc.s
       if (window.matchMedia('(min-width: 721px)').matches) {
         document.querySelectorAll('details[data-abrir-escritorio]').forEach((d) => { d.open = true; });
       }
+      // Enlaces a una sección plegada (índice, fichas): se abre antes de que el navegador salte a ella.
+      const abrirAncla = (hash) => {
+        const destino = hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1)));
+        if (!destino) return null;
+        let abierto = false;
+        for (let d = destino.closest('details.bloque:not([open])'); d; d = d.parentElement.closest('details.bloque:not([open])')) { d.open = true; abierto = true; }
+        return abierto ? destino : null;
+      };
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest?.('a[href^="#"]');
+        if (a) abrirAncla(a.hash);
+      });
+      window.addEventListener('hashchange', () => abrirAncla(location.hash)?.scrollIntoView());
+      abrirAncla(location.hash)?.scrollIntoView();
       // Tablas que se desplazan dentro de su caja: deben poder recorrerse con el teclado. Solo
       // entran en el orden de tabulación cuando de verdad desbordan.
       const ajustarTabla = (caja) => {

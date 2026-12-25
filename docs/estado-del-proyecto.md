@@ -51,6 +51,7 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
 
 - `/` — **hub**: presenta el proyecto, tarjetas por año y acceso a la comparativa.
 - `/2026/`, `/2025/` — portada de cada año (KPIs, días, tabla, gráficas, descargas).
+  En móvil, de Horarios a Velocidades van en bloques plegados (`BloquePlegable.astro`).
 - `/2026/dia/[dia]/` — un día concreto (p. ej. `/2026/dia/madruga/`).
 - `/2026/hermandad/[slug]/` — ficha de una hermandad: datos de **todos los años** (tabla
   resumen con incremento + matriz de desglose concepto×año), tartas con **% superpuesto** y
