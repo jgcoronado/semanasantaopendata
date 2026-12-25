@@ -223,16 +223,14 @@ const jsonLd = {
 
   <!-- Análisis -->
   {tieneHorarios && (
-    <BloquePlegable titulo="Análisis" detalle="Duración, composición y nazarenos en la calle">
-      <section class="panel contenedor" id="analisis">
-        <div class="panel__cab">
-          <h2>Análisis</h2>
-          {analisisSinDatos.length > 0 && (
-            <p class="nota-aviso" style="margin-top:0.5rem">
-              <strong>{analisisSinDatos.length} hermandad{analisisSinDatos.length > 1 ? 'es' : ''} sin datos</strong> ese año (posible lluvia o suspensión).
-            </p>
-          )}
-        </div>
+    <BloquePlegable titulo="Análisis" detalle="Nazarenos en la calle, duración y cortejo">
+      <section class="contenedor" id="analisis">
+        <h2 class="visualmente-oculto">Análisis</h2>
+        {analisisSinDatos.length > 0 && (
+          <p class="nota-aviso">
+            <strong>{analisisSinDatos.length} hermandad{analisisSinDatos.length > 1 ? 'es' : ''} sin datos</strong> ese año (posible lluvia o suspensión).
+          </p>
+        )}
       </section>
       <GraficasAnalisis
         registros={analisisRegistros}
@@ -294,7 +292,7 @@ const jsonLd = {
   <!-- Velocidades -->
   {tieneVelocidades && (
     <BloquePlegable titulo="Velocidades" detalle="Ida, Carrera Oficial y vuelta">
-      <VelocidadesGraficas registros={velocidadesRegistros} dias={diasPresentes} anio={anio} />
+      <VelocidadesGraficas registros={velocidadesRegistros} anio={anio} />
     </BloquePlegable>
   )}
 

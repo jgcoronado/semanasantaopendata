@@ -2,15 +2,11 @@
 // Ritmo de paso por La Campana: nazarenos por minuto, balance de minutos y longitud del cortejo.
 // Se usa en la página del año (toda la semana) y en la de cada día.
 import GraficaPlegable from './GraficaPlegable.astro';
+import Leyenda from './Leyenda.astro';
+import { fondoDia, altoFilas } from '../lib/graficas-comun.js';
 import { getRitmoDias, getRepartoTiempo, getMetrosCarreraOficial, tieneFicha, fmt } from '../lib/datos.js';
 const { registros, dias, anio } = Astro.props;
 
-const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-const fondoDia = (orden) => {
-  const hex = COLORES_9[(orden - 1) % 9];
-  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
-  return `rgba(${r},${g},${b},0.1)`;
-};
 const fmtDec = (n) => (n == null ? '—' : n.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
 const fmtSigno = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
 
@@ -68,26 +64,26 @@ const datosCliente = {
     {semana && 'Entre días distintos hay que leerlo con cuidado: cada jornada reparte un tiempo limitado entre cofradías diferentes.'}
   </p>
 
+  <Leyenda series={[
+    { label: 'Previsto en el horario', color: '#6b6776', forma: 'rect', hueco: true },
+    { label: 'Real (cifra)', color: '#4d4958', forma: 'circle' },
+  ]} />
   {semana && (
-    <figure class="grafica grafica--ancha" style="margin-bottom:1.2rem">
-      <figcaption>Nazarenos por minuto, media de cada día</figcaption>
-      <div class="grafica__lienzo" style="height:300px"><canvas id="ritmo-dias" aria-hidden="true"></canvas></div>
+    <figure class="grafica">
+      <figcaption>Media de cada día (nazarenos/min)</figcaption>
+      <div class="grafica__lienzo" style={`height:${altoFilas(ritmoDias.length, { eje: true })}px`}><canvas id="ritmo-dias" aria-hidden="true"></canvas></div>
       <p class="grafica__nota visualmente-oculto">
         {ritmoDias.map((d) => `${d.nombre}: ${fmtDec(d.nazMinOficial)} oficial y ${fmtDec(d.nazMinReal)} real.`).join(' ')}
       </p>
     </figure>
   )}
-  {semana && (
-    <ul class="leyenda-ritmo" aria-label="Color de cada día">
-      {ritmoDias.map((d) => <li><span style={`background:${COLORES_9[(d.orden - 1) % 9]}`}></span>{d.nombre}</li>)}
-    </ul>
-  )}
-  <figure class="grafica grafica--ancha">
-    <figcaption>Nazarenos por minuto por hermandad (ordenadas por ritmo real)</figcaption>
+  <Leyenda dias={ritmoDias} />
+  <figure class="grafica">
+    <figcaption>Por hermandad, según el ritmo real (nazarenos/min)</figcaption>
     <GraficaPlegable n={conRitmo.length}>
-      <div class="grafica__lienzo" style={`height:${conRitmo.length * 30 + 90}px`}><canvas id="ritmo-hermandades" aria-hidden="true"></canvas></div>
+      <div class="grafica__lienzo" style={`height:${altoFilas(conRitmo.length, { eje: true })}px`}><canvas id="ritmo-hermandades" aria-hidden="true"></canvas></div>
     </GraficaPlegable>
-    <p class="grafica__nota visualmente-oculto">Barras horizontales con los nazarenos por minuto, según el horario oficial y según el paso real. Los valores están en la tabla de ritmo de paso.</p>
+    <p class="grafica__nota visualmente-oculto">Nazarenos por minuto de cada hermandad, según el horario oficial y según el paso real. Los valores están en la tabla de ritmo de paso.</p>
   </figure>
 </section>
 
@@ -113,15 +109,15 @@ const datosCliente = {
       {fmt(modelo.nazPorPaso)} nazarenos), pero no bandas ni otros criterios. No dice cuánto le corresponde a nadie.
     </p>
     {semana && (
-      <div class="controles" style="margin-bottom:0.9rem">
-        <label class="campo">Día <select id="sel-dia-reparto" autocomplete="off">
+      <div class="controles">
+        <label class="campo">Día <select id="sel-dia-reparto" data-dia-comun autocomplete="off">
           {repartoDias.map((d) => <option value={d.slug}>{d.nombre} ({d.minutos} min)</option>)}
         </select></label>
       </div>
     )}
-    <figure class="grafica grafica--ancha">
+    <figure class="grafica">
       <figcaption>Diferencia con el reparto por tamaño (minutos)</figcaption>
-      <div class="grafica__lienzo" style={`height:${nPrimerDia * 30 + 70}px`}><canvas id="reparto-hermandades" aria-hidden="true"></canvas></div>
+      <div class="grafica__lienzo" style={`height:${altoFilas(nPrimerDia)}px`}><canvas id="reparto-hermandades" aria-hidden="true"></canvas></div>
       <p class="grafica__nota visualmente-oculto">Barras horizontales con la diferencia entre el tiempo oficial y el que saldría por tamaño para cada hermandad del día. Los valores están en la tabla siguiente.</p>
     </figure>
     <div class="tabla-wrap" style="margin-top:1rem">
@@ -162,10 +158,10 @@ const datosCliente = {
       Minutos que cada hermandad añadió o recuperó en La Campana, con toda la semana junta. El dato no
       explica la causa: incidencias ajenas a la cofradía, como un incendio o el paso de una ambulancia, también cuentan.
     </p>
-    <figure class="grafica grafica--ancha">
+    <figure class="grafica">
       <figcaption>Retraso propio en La Campana (minutos)</figcaption>
       <GraficaPlegable n={balance.length}>
-        <div class="grafica__lienzo" style={`height:${balance.length * 22 + 60}px`}><canvas id="balance-minutos" aria-hidden="true"></canvas></div>
+        <div class="grafica__lienzo" style={`height:${altoFilas(balance.length)}px`}><canvas id="balance-minutos" aria-hidden="true"></canvas></div>
       </GraficaPlegable>
       <p class="grafica__nota visualmente-oculto">Barras horizontales con los minutos añadidos (rojo) o recuperados (verde) por cada hermandad. Los valores están en la tabla de ritmo de paso.</p>
     </figure>
@@ -187,15 +183,11 @@ const datosCliente = {
       oficial en Carrera Oficial. Es una <strong>estimación</strong>, no una medida en la calle.
       La línea discontinua marca la longitud de la Carrera Oficial, de La Campana a la Catedral.
     </p>
-    {semana && (
-      <ul class="leyenda-ritmo" aria-label="Color de cada día">
-        {ritmoDias.map((d) => <li><span style={`background:${COLORES_9[(d.orden - 1) % 9]}`}></span>{d.nombre}</li>)}
-      </ul>
-    )}
-    <figure class="grafica grafica--ancha">
+    <Leyenda dias={ritmoDias} />
+    <figure class="grafica">
       <figcaption>Longitud estimada por hermandad (metros)</figcaption>
       <GraficaPlegable n={conLongitud.length}>
-        <div class="grafica__lienzo" style={`height:${conLongitud.length * 22 + 70}px`}><canvas id="longitud-cortejo" aria-hidden="true"></canvas></div>
+        <div class="grafica__lienzo" style={`height:${altoFilas(conLongitud.length)}px`}><canvas id="longitud-cortejo" aria-hidden="true"></canvas></div>
       </GraficaPlegable>
       <p class="grafica__nota visualmente-oculto">Barras horizontales con los metros estimados de cada cortejo y una línea en la longitud de la Carrera Oficial. Los valores están en la tabla de ritmo de paso.</p>
     </figure>
@@ -233,143 +225,51 @@ const datosCliente = {
 </section>
 
 <style>
-  .leyenda-ritmo { list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; margin: 0 0 0.8rem; padding: 0; font-size: 0.85rem; color: var(--gris); }
-  .leyenda-ritmo li { display: inline-flex; align-items: center; gap: 0.35rem; }
-  .leyenda-ritmo span { width: 0.75rem; height: 0.75rem; border-radius: 2px; }
   /* A diferencia de las gráficas, esta tabla también se puede volver a cerrar en escritorio. */
   .plegable--tabla[open] > summary { display: inline-flex; }
 </style>
 
 <script type="application/json" id="datos-ritmo" set:html={JSON.stringify(datosCliente)}></script>
 <script>
-  import { Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend } from 'chart.js';
-  import { graficaDiferida, esEstrecho } from '../lib/grafica-diferida.js';
-  Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
+  import { puntosPorFila, barras, conSigno, dec, ent, leerDatos, alCambiarDia, esEstrecho } from '../lib/graficas.js';
+  import { colorDia, diaCorto } from '../lib/graficas-comun.js';
 
-  const datos = JSON.parse(document.getElementById('datos-ritmo').textContent);
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) Chart.defaults.animation = false;
+  const datos = leerDatos('datos-ritmo');
+  const colores = (filas) => filas.map((f) => colorDia(f.orden));
 
-  const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-  const color = (orden) => COLORES_9[(orden - 1) % 9];
-  const dec = (n) => n.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  const ent = (n) => n.toLocaleString('es-ES', { useGrouping: 'always' });
-  const conSigno = (n) => (n > 0 ? '+' : n < 0 ? '−' : '') + `${Math.abs(n)} min`;
-
-  const nombreCorto = (n) => (esEstrecho() ? n.replace(' Santo', '').replace('Domingo de ', 'D. ') : n);
-
-  // Oficial = tono claro del día; real = tono pleno.
-  const seriesRitmo = (filas) => [
-    { label: 'Oficial', data: filas.map((f) => f.of), backgroundColor: filas.map((f) => color(f.orden) + '55'), borderColor: filas.map((f) => color(f.orden)), borderWidth: 1 },
-    { label: 'Real', data: filas.map((f) => f.re), backgroundColor: filas.map((f) => color(f.orden) + 'dd'), borderColor: filas.map((f) => color(f.orden)), borderWidth: 1 },
-  ];
-  const tooltipRitmo = { callbacks: { title: (i) => i[0]?.label ?? '', label: (c) => `${c.dataset.label}: ${dec(c.raw)} nazarenos/min` } };
-  // Las barras cambian de color según el día: la leyenda explica el tono, en gris neutro.
-  const leyendaTonos = {
-    position: 'top', onClick: () => {},
-    labels: { generateLabels: () => [
-      { text: 'Oficial (tono claro)', fillStyle: '#6b677655', strokeStyle: '#6b6776', lineWidth: 1 },
-      { text: 'Real (tono pleno)', fillStyle: '#6b6776dd', strokeStyle: '#6b6776', lineWidth: 1 },
-    ] },
-  };
-
-  const lienzoDias = document.getElementById('ritmo-dias');
-  if (lienzoDias) graficaDiferida(lienzoDias, {
-    type: 'bar',
-    data: { labels: datos.dias.map((d) => nombreCorto(d.nombre)), datasets: seriesRitmo(datos.dias) },
-    options: {
-      responsive: true, maintainAspectRatio: false,
-      plugins: { legend: leyendaTonos, tooltip: tooltipRitmo },
-      scales: {
-        x: { ticks: { maxRotation: 45, autoSkip: false, font: { size: 10 } } },
-        y: { beginAtZero: true, title: { display: true, text: 'Nazarenos/min' } },
-      },
-    },
+  const ritmo = (id, filas, nombre) => puntosPorFila(id, {
+    nombres: filas.map(nombre), textos: filas.map((f) => dec(f.re)), valor: (v) => `${dec(v)} nazarenos/min`, valorEje: ent, cero: true,
+    series: [
+      { label: 'Previsto', data: filas.map((f) => f.of), color: '#6b6776', forma: 'rect', hueco: 'transparente' },
+      { label: 'Real', data: filas.map((f) => f.re), color: colores(filas), forma: 'circle' },
+    ],
   });
-
-  const opcionesHorizontales = (titulo, extra = {}) => ({
-    indexAxis: 'y', responsive: true, maintainAspectRatio: false,
-    interaction: { mode: 'index', axis: 'y', intersect: false },
-    scales: {
-      x: { beginAtZero: true, title: { display: true, text: titulo }, ...extra },
-      y: { ticks: { autoSkip: false, font: { size: 10 } } },
-    },
-  });
-
-  const lienzoHdades = document.getElementById('ritmo-hermandades');
-  if (lienzoHdades) graficaDiferida(lienzoHdades, {
-    type: 'bar',
-    data: { labels: datos.ritmo.map((r) => r.nombre), datasets: seriesRitmo(datos.ritmo) },
-    options: { ...opcionesHorizontales('Nazarenos/min'), plugins: { legend: leyendaTonos, tooltip: tooltipRitmo } },
-  });
+  ritmo('ritmo-dias', datos.dias, (d) => (esEstrecho() ? diaCorto(d.nombre) : d.nombre));
+  ritmo('ritmo-hermandades', datos.ritmo, (r) => r.nombre);
 
   // Reparto: siempre un solo día a la vez, porque las diferencias no son comparables entre jornadas.
-  const lienzoReparto = document.getElementById('reparto-hermandades');
-  if (lienzoReparto) {
-    const selector = document.getElementById('sel-dia-reparto');
-    let filas = [];
-    const chartReparto = graficaDiferida(lienzoReparto, {
-      type: 'bar',
-      data: { labels: [], datasets: [{ data: [], backgroundColor: '', borderColor: '', borderWidth: 1 }] },
-      options: {
-        ...opcionesHorizontales('Minutos de más o de menos', { suggestedMin: -6, suggestedMax: 6, ticks: { callback: (v) => conSigno(v) } }),
-        plugins: { legend: { display: false }, tooltip: { callbacks: {
-          title: (i) => i[0]?.label ?? '',
-          label: (c) => conSigno(c.raw),
-          afterLabel: (c) => { const r = filas[c.dataIndex]; return `Oficial: ${r.of} min · Por tamaño: ${r.es} min\n${ent(r.naz)} nazarenos · ${r.pasos} ${r.pasos === 1 ? 'paso' : 'pasos'}`; },
-        } } },
-      },
-    });
-    const pintarReparto = () => {
-      const dia = selector ? selector.value : datos.reparto[0].dia;
-      filas = datos.reparto.filter((r) => r.dia === dia);
-      lienzoReparto.parentElement.style.height = `${filas.length * 30 + 70}px`;
-      chartReparto.data.labels = filas.map((r) => r.nombre);
-      Object.assign(chartReparto.data.datasets[0], {
-        data: filas.map((r) => r.dif), backgroundColor: color(filas[0].orden) + 'bb', borderColor: color(filas[0].orden),
-      });
-      chartReparto.update();
+  if (datos.reparto.length) {
+    let grafica;
+    const pintar = (dia) => {
+      const filas = datos.reparto.filter((r) => r.dia === dia);
+      const d = {
+        nombres: filas.map((r) => r.nombre), series: [{ data: filas.map((r) => r.dif), color: colorDia(filas[0].orden) }],
+        tooltip: (i) => { const r = filas[i]; return [conSigno(r.dif) || '0 min', `Oficial: ${r.of} min · Por tamaño: ${r.es} min`, `${ent(r.naz)} nazarenos · ${r.pasos} ${r.pasos === 1 ? 'paso' : 'pasos'}`]; },
+      };
+      if (grafica) grafica.pintar(d); else grafica = barras('reparto-hermandades', { ...d, valor: conSigno });
       for (const tr of document.querySelectorAll('#tabla-reparto tr[data-dia]')) tr.hidden = tr.dataset.dia !== dia;
     };
-    selector?.addEventListener('change', pintarReparto);
-    pintarReparto();
+    if (document.getElementById('sel-dia-reparto')) alCambiarDia('sel-dia-reparto', pintar);
+    else pintar(datos.reparto[0].dia);
   }
 
-  const lienzoBalance = document.getElementById('balance-minutos');
-  if (lienzoBalance) {
-    const tono = (v) => (v > 0 ? '#da1e28' : v < 0 ? '#198038' : '#6b6776');
-    graficaDiferida(lienzoBalance, {
-      type: 'bar',
-      data: {
-        labels: datos.balance.map((r) => r.nombre),
-        datasets: [{ data: datos.balance.map((r) => r.min), backgroundColor: datos.balance.map((r) => tono(r.min) + 'cc') }],
-      },
-      options: {
-        ...opcionesHorizontales('Minutos', { ticks: { callback: (v) => conSigno(v) } }),
-        plugins: { legend: { display: false }, tooltip: { callbacks: { title: (i) => i[0]?.label ?? '', label: (c) => conSigno(c.raw) } } },
-      },
-    });
-  }
+  barras('balance-minutos', {
+    nombres: datos.balance.map((r) => r.nombre), valor: conSigno,
+    series: [{ data: datos.balance.map((r) => r.min), color: datos.balance.map((r) => (r.min > 0 ? '#da1e28' : r.min < 0 ? '#198038' : '#6b6776')) }],
+  });
 
-  const lienzoLongitud = document.getElementById('longitud-cortejo');
-  if (lienzoLongitud) graficaDiferida(lienzoLongitud, {
-    type: 'bar',
-    data: {
-      labels: datos.longitud.map((r) => r.nombre),
-      datasets: [{ data: datos.longitud.map((r) => r.m), backgroundColor: datos.longitud.map((r) => color(r.orden) + 'bb'), borderColor: datos.longitud.map((r) => color(r.orden)), borderWidth: 1 }],
-    },
-    options: {
-      ...opcionesHorizontales('Metros', { suggestedMax: datos.metrosCO * 1.05, ticks: { callback: (v) => ent(v) } }),
-      plugins: { legend: { display: false }, tooltip: { callbacks: { title: (i) => i[0]?.label ?? '', label: (c) => `≈ ${ent(c.raw)} m` } } },
-    },
-    plugins: [{
-      id: 'lineaCarreraOficial',
-      afterDatasetsDraw({ ctx, chartArea, scales }) {
-        const x = scales.x.getPixelForValue(datos.metrosCO);
-        ctx.save();
-        ctx.strokeStyle = '#2b2440'; ctx.lineWidth = 1.5; ctx.setLineDash([6, 4]);
-        ctx.beginPath(); ctx.moveTo(x, chartArea.top); ctx.lineTo(x, chartArea.bottom); ctx.stroke();
-        ctx.restore();
-      },
-    }],
+  barras('longitud-cortejo', {
+    nombres: datos.longitud.map((r) => r.nombre), valor: (v) => `${ent(v)} m`, referencia: datos.metrosCO,
+    series: [{ data: datos.longitud.map((r) => r.m), color: colores(datos.longitud) }],
   });
 </script>

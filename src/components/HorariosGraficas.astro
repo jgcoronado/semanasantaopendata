@@ -1,10 +1,12 @@
 ---
 import GraficaPlegable from './GraficaPlegable.astro';
+import Leyenda from './Leyenda.astro';
+import { altoFilas } from '../lib/graficas-comun.js';
 const { registros, dias } = Astro.props;
 
 const diasOrd = [...dias].sort((a, b) => a.orden - b.orden);
 
-const altoBarras = Math.max(420, registros.length * 22);
+const nPrimerDia = registros.filter((r) => r.diaSlug === diasOrd[0]?.slug).length;
 
 const datosCliente = {
   dias: diasOrd.map((d) => ({ slug: d.slug, nombre: d.nombre, orden: d.orden })),
@@ -24,44 +26,38 @@ const datosCliente = {
 
 <!-- ======================== POR DÍA ======================== -->
 <section class="panel contenedor" id="cronograma">
-  <div class="panel__cab"><h2>Por día</h2></div>
+  <div class="panel__cab"><h2>Cofradías en la calle</h2></div>
   <div class="controles">
-    <label class="campo">
-      Día
-      <select id="sel-dia-crono">
+    <label class="campo">Día
+      <select id="sel-dia-crono" data-dia-comun>
         {diasOrd.map((d) => <option value={d.slug}>{d.nombre}</option>)}
       </select>
     </label>
   </div>
-
-  <div class="graficas-grid">
-    <figure class="grafica grafica--ancha">
-      <figcaption>Cronograma: tiempo de cada cofradía en la calle (salida → entrada)</figcaption>
-      <div class="grafica__lienzo" style="height:460px">
-        <canvas id="gantt" aria-hidden="true"></canvas>
-      </div>
-      <p class="grafica__nota visualmente-oculto">Diagrama de Gantt horizontal con el horario de salida y entrada de cada cofradía. Los horarios exactos están en la tabla de horarios oficiales de esta página.</p>
-    </figure>
-    <figure class="grafica grafica--ancha">
-      <figcaption>Cofradías a la vez en la Carrera Oficial</figcaption>
-      <div class="grafica__lienzo">
-        <canvas id="ocupacion" aria-hidden="true"></canvas>
-      </div>
-      <p class="grafica__nota visualmente-oculto">Gráfica de línea que muestra cuántas cofradías están simultáneamente en la Carrera Oficial a cada hora del día.</p>
-    </figure>
-  </div>
+  <Leyenda series={[
+    { label: 'Ida y vuelta', color: '#b9b4c4' },
+    { label: 'En Carrera Oficial', color: '#4d4958' },
+  ]} />
+  <figure class="grafica">
+    <figcaption>De la salida a la entrada</figcaption>
+    <div class="grafica__lienzo" style={`height:${altoFilas(nPrimerDia, { fila: 34, eje: true })}px`}><canvas id="gantt" aria-hidden="true"></canvas></div>
+    <p class="grafica__nota visualmente-oculto">Cronograma con el horario de salida y entrada de cada cofradía y su tiempo en la Carrera Oficial. Los horarios exactos están en la tabla de horarios oficiales de esta página.</p>
+  </figure>
+  <figure class="grafica">
+    <figcaption>Cofradías a la vez en la Carrera Oficial</figcaption>
+    <div class="grafica__lienzo" style="height:220px"><canvas id="ocupacion" aria-hidden="true"></canvas></div>
+    <p class="grafica__nota visualmente-oculto">Cuántas cofradías están simultáneamente en la Carrera Oficial a cada hora del día.</p>
+  </figure>
 </section>
 
 <!-- ======================== GLOBAL ======================== -->
 <section class="panel contenedor" id="global-horarios">
-  <div class="panel__cab"><h2>Comparativa global</h2></div>
-
-  <figure class="grafica grafica--ancha" style="margin-top:1rem">
-    <figcaption>Duración total por hermandad</figcaption>
+  <div class="panel__cab"><h2>Tiempo total en la calle</h2></div>
+  <Leyenda dias={diasOrd} />
+  <figure class="grafica">
+    <figcaption>De la más larga a la más corta</figcaption>
     <GraficaPlegable n={registros.length}>
-      <div class="grafica__lienzo" style={`height:${altoBarras}px`}>
-        <canvas id="dur-hdad" aria-hidden="true"></canvas>
-      </div>
+      <div class="grafica__lienzo" style={`height:${altoFilas(registros.length)}px`}><canvas id="dur-hdad" aria-hidden="true"></canvas></div>
     </GraficaPlegable>
     <p class="grafica__nota visualmente-oculto">Barras horizontales con la duración de la estación de penitencia de cada hermandad, ordenadas de mayor a menor. Los tiempos exactos están en la tabla de horarios.</p>
   </figure>
@@ -69,147 +65,41 @@ const datosCliente = {
 
 <script type="application/json" id="datos-horarios" set:html={JSON.stringify(datosCliente)}></script>
 <script>
-  import {
-    Chart, BarController, BarElement, LineController, LineElement,
-    PointElement, ScatterController, CategoryScale, LinearScale,
-    Tooltip, Legend, Filler,
-  } from 'chart.js';
-  import { graficaDiferida, esEstrecho } from '../lib/grafica-diferida.js';
-  Chart.register(BarController, BarElement, LineController, LineElement, PointElement,
-    ScatterController, CategoryScale, LinearScale, Tooltip, Legend, Filler);
+  import { cronograma, areaHoras, barras, dur, leerDatos, alCambiarDia } from '../lib/graficas.js';
+  import { colorDia } from '../lib/graficas-comun.js';
 
-  const datos = JSON.parse(document.getElementById('datos-horarios').textContent);
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    Chart.defaults.animation = false;
-  }
-
-  const reloj = (m) => `${String(Math.floor((((m%1440)+1440)%1440)/60)).padStart(2,'0')}:${String(((m%60)+60)%60).padStart(2,'0')}`;
-  const dur   = (m) => { const h = Math.floor(m/60); return h > 0 ? `${h} h ${String(m%60).padStart(2,'0')} min` : `${m} min`; };
-
-  // Paleta oficial (orden 1-9)
-  const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-  const SIMBOLOS_3 = ['circle','triangle','rect'];
-
-  const estiloDia = (orden) => ({
-    color:   COLORES_9[(orden - 1) % 9],
-    simbolo: SIMBOLOS_3[(orden - 1) % 3],
+  const datos = leerDatos('datos-horarios');
+  const gantt = cronograma('gantt');
+  const ocupacion = areaHoras('ocupacion', {
+    etiqueta: (n) => `${n} cofradía${n === 1 ? '' : 's'}`,
+    extra: (p) => p.nombres.map((n) => `• ${n}`),
   });
 
-  // ── Gantt ──
-  // Usamos un color neutro para el Gantt del día seleccionado (el título ya indica el día)
-  const chartGantt = graficaDiferida(document.getElementById('gantt'), {
-    type: 'bar',
-    data: { labels: [], datasets: [{ data: [], backgroundColor: [], borderColor: [], borderWidth: 1, borderSkipped: false }] },
-    options: {
-      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
-      plugins: {
-        legend: { display: false },
-        tooltip: {
-          callbacks: {
-            title: (items) => items[0]?.label ?? '',
-            label: (c) => `${reloj(c.raw[0])} – ${reloj(c.raw[1])} (${dur(c.raw[1]-c.raw[0])})`,
-          },
-        },
-      },
-      scales: {
-        x: { min:0, max:1440, ticks: { stepSize: esEstrecho() ? 120 : 60, maxRotation: 0, callback: (v) => reloj(v) }, title: { display:true, text:'Hora' } },
-        y: { ticks: { autoSkip:false } },
-      },
-    },
-  });
+  alCambiarDia('sel-dia-crono', (slug) => {
+    const regs = datos.registros.filter((r) => r.diaSlug === slug).sort((a, b) => a.salidaMin - b.salidaMin);
+    const col = colorDia(regs[0].diaOrden);
+    gantt.pintar({
+      nombres: regs.map((r) => r.nombre),
+      tramos: [
+        { label: 'Ida', data: regs.map((r) => [r.salidaMin, r.campanaMin]), color: col + '55' },
+        { label: 'Carrera Oficial', data: regs.map((r) => [r.campanaMin, r.ultimoPasoFueraMin]), color: col },
+        { label: 'Vuelta', data: regs.map((r) => [r.ultimoPasoFueraMin, r.entradaMin]), color: col + '55' },
+      ],
+    });
 
-  // ── Ocupación Carrera Oficial ──
-  let ocupNombres = [];
-  let diaOrdenActual = datos.dias[0]?.orden ?? 1;
-
-  const chartOcup = graficaDiferida(document.getElementById('ocupacion'), {
-    type: 'line',
-    data: { labels: [], datasets: [{ data: [], borderColor: COLORES_9[0], backgroundColor: COLORES_9[0]+'40', fill:true, tension:0.25, pointRadius:0, pointHoverRadius:4 }] },
-    options: {
-      responsive: true, maintainAspectRatio: false,
-      interaction: { mode:'index', intersect:false },
-      plugins: {
-        legend: { display:false },
-        tooltip: {
-          mode:'index', intersect:false,
-          callbacks: {
-            title:      (items) => items[0]?.label ?? '',
-            label:      (c) => `${c.parsed.y} cofradía${c.parsed.y===1?'':'s'} en Carrera Oficial`,
-            afterLabel: (c) => (ocupNombres[c.dataIndex] || []).join('\n'),
-          },
-        },
-      },
-      scales: { y: { beginAtZero:true, ticks: { precision:0 } }, x: { ticks: { maxTicksLimit: esEstrecho() ? 6 : 12, maxRotation: esEstrecho() ? 0 : 50 } } },
-    },
-  });
-
-  const selDia = document.getElementById('sel-dia-crono');
-
-  function pintarDia() {
-    const diaInfo = datos.dias.find(d => d.slug === selDia.value);
-    diaOrdenActual = diaInfo?.orden ?? 1;
-    const col = COLORES_9[(diaOrdenActual - 1) % 9];
-
-    const regs = datos.registros.filter(r => r.diaSlug === selDia.value).sort((a,b) => a.salidaMin - b.salidaMin);
-    chartGantt.data.labels = regs.map(r => r.nombre);
-    chartGantt.data.datasets[0].data = regs.map(r => [r.salidaMin, r.entradaMin]);
-    chartGantt.data.datasets[0].backgroundColor = col + 'cc';
-    chartGantt.data.datasets[0].borderColor = col;
-    chartGantt.options.scales.x.min = Math.min(...regs.map(r => r.salidaMin)) - 20;
-    chartGantt.options.scales.x.max = Math.max(...regs.map(r => r.entradaMin)) + 20;
-    chartGantt.update();
-
-    const paso = 5;
-    const margen = 15;
-    const ini = Math.floor(Math.min(...regs.map(r => r.campanaMin)) / paso) * paso - margen;
-    const fin = Math.max(...regs.map(r => r.ultimoPasoFueraMin)) + margen;
-    const labels=[], conteo=[], nombres=[];
-    for (let t=ini; t<=fin; t+=paso) {
-      const dentro = regs.filter(r => r.campanaMin <= t && t <= r.ultimoPasoFueraMin);
-      labels.push(reloj(t));
-      conteo.push(dentro.length);
-      nombres.push(dentro.map(r => '• '+r.nombre));
+    const puntos = [];
+    const fin = Math.max(...regs.map((r) => r.ultimoPasoFueraMin)) + 15;
+    for (let x = Math.floor(Math.min(...regs.map((r) => r.campanaMin)) / 5) * 5 - 15; x <= fin; x += 5) {
+      const dentro = regs.filter((r) => r.campanaMin <= x && x <= r.ultimoPasoFueraMin);
+      puntos.push({ x, y: dentro.length, nombres: dentro.map((r) => r.nombre) });
     }
-    chartOcup.data.labels = labels;
-    chartOcup.data.datasets[0].data = conteo;
-    chartOcup.data.datasets[0].borderColor = col;
-    chartOcup.data.datasets[0].backgroundColor = col + '40';
-    ocupNombres = nombres;
-    chartOcup.update();
-  }
-  selDia.addEventListener('change', pintarDia);
-  pintarDia();
+    ocupacion.pintar({ puntos, color: col });
+  });
 
-  // ── Barras de duración por hermandad ──
-  const ordenDur = [...datos.registros].sort((a,b) => b.duracionMin - a.duracionMin);
-
-  graficaDiferida(document.getElementById('dur-hdad'), {
-    type: 'bar',
-    data: {
-      labels: ordenDur.map(r => r.nombre),
-      datasets: [{
-        data: ordenDur.map(r => r.duracionMin),
-        backgroundColor: ordenDur.map(r => COLORES_9[(r.diaOrden-1)%9] + 'cc'),
-        borderColor:     ordenDur.map(r => COLORES_9[(r.diaOrden-1)%9]),
-        borderWidth: 1,
-      }],
-    },
-    options: {
-      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
-      interaction: { mode: 'index', intersect: false, axis: 'y' },
-      plugins: {
-        legend: { display:false },
-        tooltip: {
-          callbacks: {
-            title: (items) => items[0]?.label ?? '',
-            label: (c) => dur(c.raw),
-          },
-        },
-      },
-      scales: {
-        x: { beginAtZero:true, ticks: { callback: (v) => dur(v) } },
-        y: { ticks: { autoSkip:false, font: { size:10 } } },
-      },
-    },
+  const orden = [...datos.registros].sort((a, b) => b.duracionMin - a.duracionMin);
+  barras('dur-hdad', {
+    nombres: orden.map((r) => r.nombre),
+    series: [{ data: orden.map((r) => r.duracionMin), color: orden.map((r) => colorDia(r.diaOrden)) }],
+    valor: dur,
   });
 </script>

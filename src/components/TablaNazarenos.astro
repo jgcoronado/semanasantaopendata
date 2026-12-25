@@ -1,4 +1,5 @@
 ---
+import { fondoDia } from '../lib/graficas-comun.js';
 import { fmt, fmtPct, fmtKm } from '../lib/datos.js';
 
 const {
@@ -11,16 +12,6 @@ const {
   conRecorridos = false,
 } = Astro.props;
 
-// Colores oficiales por orden litúrgico (1 = Domingo de Ramos … 9 = Domingo de Resurrección)
-const COLORES_9 = ['#6929c4','#1192e8','#005d5d','#9f1853','#fa4d56','#198038','#b28600','#012749','#8a3800'];
-
-function diaBg(orden) {
-  const hex = COLORES_9[(orden - 1) % 9] ?? '#888888';
-  const r = parseInt(hex.slice(1, 3), 16);
-  const g = parseInt(hex.slice(3, 5), 16);
-  const b = parseInt(hex.slice(5, 7), 16);
-  return `rgba(${r},${g},${b},0.18)`;
-}
 
 // Orden por defecto: por día y, dentro del día, por el orden de la hermandad (id_hdad).
 const registrosOrdenados = [...registros].sort((a, b) => a.diaOrden - b.diaOrden || a.id_hdad - b.id_hdad);
@@ -55,16 +46,14 @@ const etiquetaColspan = conColumnaDia ? 2 : 1;
   )}
   <button type="button" class="btn-texto" id="limpiar-filtros" hidden>Quitar filtros</button>
   <button type="button" class="btn-texto solo-movil" id="ver-columnas" aria-pressed="false" aria-controls="tabla-nazarenos">Ver todas las columnas</button>
-  <p class="contador" id="contador" aria-live="polite">{registros.length} hermandades</p>
+  <p class="contador" id="contador" aria-live="polite">{registros.length} {registros.length === 1 ? 'hermandad' : 'hermandades'}</p>
 </div>
 
 <div class="tabla-wrap">
   <table class="datos datos--resumible" id="tabla-nazarenos">
     <caption>
-      Conteo oficial de la Semana Santa de Sevilla {anio}. <strong>Nazarenos</strong> = total de
-      nazarenos y penitentes; <strong>Total cortejo</strong> = todos los participantes (incluye
-      acólitos, monaguillos y acompañamiento); los <strong>%</strong> indican qué parte del total de
-      su día aporta cada hermandad. Pulsa una cabecera para ordenar.
+      <strong>Nazarenos</strong> incluye penitentes; el <strong>cortejo</strong> suma acólitos, monaguillos y
+      acompañamiento.
     </caption>
     <thead>
       <tr>
@@ -89,7 +78,7 @@ const etiquetaColspan = conColumnaDia ? 2 : 1;
           data-nototal={r.noTotal}
           data-pcttotal={r.pctTotal}
           data-metros={r.metros ?? ''}
-          style={`background-color:${diaBg(r.diaOrden)};--fila-bg:${diaBg(r.diaOrden)}`}
+          style={`background-color:${fondoDia(r.diaOrden)};--fila-bg:${fondoDia(r.diaOrden)}`}
         >
           {conColumnaDia && (
             <td class="txt"><a class="pildora-dia" href={`/${anio}/dia/${r.diaSlug}/`}>{r.diaNombre}</a></td>
@@ -108,7 +97,7 @@ const etiquetaColspan = conColumnaDia ? 2 : 1;
     </tbody>
     <tfoot>
       <tr>
-        <td class="txt" colspan={etiquetaColspan} id="pie-etiqueta">Total ({fmt(totalGeneral.hermandades)} hermandades)</td>
+        <td class="txt" colspan={etiquetaColspan} id="pie-etiqueta">Total ({fmt(totalGeneral.hermandades)} {totalGeneral.hermandades === 1 ? 'hermandad' : 'hermandades'})</td>
         <td class="fuerte" id="pie-nonaz">{fmt(totalGeneral.noNaz)}</td>
         <td class="col-extra"></td>
         <td class="fuerte" id="pie-nototal">{fmt(totalGeneral.noTotal)}</td>
