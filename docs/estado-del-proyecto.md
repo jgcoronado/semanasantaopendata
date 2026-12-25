@@ -59,7 +59,8 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
 - Horarios, análisis y paso real ya no tienen página propia: sus tablas y gráficas están en
   la portada del año (`/2026/`) y en cada página de día.
 - **Ritmo de paso** (`RitmoPaso.astro`, en año y día con paso real): nazarenos por minuto
-  oficial/real, tiempo asignado frente al esperado (nazarenos + `pasos` de `hermandades.json`),
+  oficial/real, reparto del tiempo dentro de cada jornada (nazarenos + `pasos` de `hermandades.json`;
+  nunca entre días: el tiempo de cada uno es limitado),
   balance de minutos y longitud estimada del cortejo.
 - `/2025/datos/recorrido/[slug].geojson`, `recorridos.geojson`, `recorridos.zip` y
   `dia/[dia].zip` — trazados GeoJSON (fuente única: `public/geojson/AAAA/`).
@@ -69,7 +70,7 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
   diccionario de campos (el build falla si la exportación gana un campo sin documentar).
 - `/comparativa/` — comparativa por día y por hermandad, con conmutador de métrica
   (nazarenos / cortejo) y **selector del año base** de la variación.
-  Incluye crecimiento con las mismas hermandades y simulador de minutos (`CrecimientoComparable.astro`).
+  Incluye crecimiento con las mismas hermandades y simulador de ritmo con el tiempo del día fijo (`CrecimientoComparable.astro`).
 
 La cabecera tiene **pestañas por año** + **Hermandades** + **Comparativa**. `public/_redirects`
 redirige las rutas antiguas (sitio de un solo año) a `/2026/...`.
@@ -105,10 +106,11 @@ npm run preview   # sirve dist/ para revisar
 
 ## Pendiente
 
-### Dato por revisar: La Resurrección 2026
-En `paso-real-2026.json` el último paso por La Campana figura a las 11:35 (40 min). Según
-`horarios-2026.json` saldrían 35 min (11:30), y las 11:35 coinciden con la hora de la Plaza.
-Contrastar con la fuente antes de corregir.
+### La Resurrección 2026: último paso por La Campana a las 11:35 (revisado, se mantiene)
+Coincide con la hora de la cruz de guía en la Plaza, pero no es un error de transcripción: de las
+11:35 a la salida de la Catedral (13:00) van 85 min, los mismos que en todas las demás salvo el Martes
+Santo (80). Los 5 min de diferencia con el cálculo desde la Catedral vienen de que su cruz de guía
+tarda 71 min de La Campana a la Catedral, no 66. No se ha localizado el cuadro oficial de 2026 con esa hora.
 
 ### Métricas propuestas sin hacer
 - Ocupación de calles por hora y cruces entre cofradías, con los itinerarios de 2027.
