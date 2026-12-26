@@ -68,11 +68,11 @@
     "paginas": "30-33",
     "papeletas": 2474,
     "simbolicas": null,
-    "nazarenos": { "nomina": null, "salida": 2187, "carreraOficial": null, "entrada": null },
+    "nazarenos": { "nomina": 2187, "salida": null, "carreraOficial": null, "entrada": null },
     "cortejo": null,
     "noRetomaron": 280,
     "recorrido": null,
     "cristoVirgen": null,
-    "nota": "Se refugió en la Universidad de Sevilla por lluvia; el Consejo no la contó en Carrera Oficial en 2025. De los ~2.100 nazarenos, unos 280 no retomaron la estación tras el frente."
+    "nota": "Los 2.187 nazarenos son los previstos a la salida; el boletín no da los que salieron. Se refugió en la Universidad de Sevilla por lluvia; el Consejo no la contó en Carrera Oficial en 2025. De los ~2.100 nazarenos, unos 280 no retomaron la estación tras el frente."
   }
 ]
