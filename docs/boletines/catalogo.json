@@ -1,0 +1,2640 @@
+[
+  {
+    "hermandad": "la-cena",
+    "fichero": "la-cena/informacion-prensa-de-salida-domingo-de-ramos-2025.pdf",
+    "url": "https://sagradacenadesevilla.org/wp-content/uploads/2025/04/INFORMACION-PRENSA-de-SALIDA-DOMINGO-DE-RAMOS-2025.pdf",
+    "paginas": 30,
+    "bytes": 4693112,
+    "sha256": "b5dde014d2a59677039d0f5a2b31e55edbb2d4fdb7999ebd45346cfc8df5f860",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "jesus-despojado",
+    "fichero": "jesus-despojado/2024-09-jesus-despojado-sept-24.pdf",
+    "url": "https://jesusdespojado.org/wp-content/uploads/2024/09/JESUS-DESPOJADO-SEPT-24.pdf",
+    "paginas": 36,
+    "bytes": 9808272,
+    "sha256": "8b28643f5dca80f1fc206ebdcce494a615f035ae735c2f5e2f73450b230ab7d2",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "21-23",
+        "tipo": "Artículo del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "jesus-despojado",
+    "fichero": "jesus-despojado/2025-01-jesus-depojado-enero-25.pdf",
+    "url": "https://jesusdespojado.org/wp-content/uploads/2025/01/JESUS-DEPOJADO-ENERO-25.pdf",
+    "paginas": 36,
+    "bytes": 6316317,
+    "sha256": "69b66696c689b756231f48f79494c4b33bc1c8d6737288c8767294f104c62bd2",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "jesus-despojado",
+    "fichero": "jesus-despojado/boletin-febrero-2024.pdf",
+    "url": "https://jesusdespojado.org/wp-content/uploads/2024/01/BOLETIN-FEBRERO-2024.pdf",
+    "paginas": 36,
+    "bytes": 8972591,
+    "sha256": "5afba0d01b7ad1cdd7b80cb452eb329f7fe73c4610f9111338d3d7d61a4a6f4f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "jesus-despojado",
+    "fichero": "jesus-despojado/boletin-sept-2025.pdf",
+    "url": "https://jesusdespojado.org/wp-content/uploads/2025/08/BOLETIN-SEPT-2025.pdf",
+    "paginas": 36,
+    "bytes": 4705671,
+    "sha256": "e9b3c08d9a8cc64a9f10667a0a9d80c22eb0f0f92f9ccf4b63a69375228adb23",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "20-23",
+        "tipo": "Artículo del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "jesus-despojado",
+    "fichero": "jesus-despojado/jesus-despojado-anuario-2025.pdf",
+    "url": "https://jesusdespojado.org/wp-content/uploads/2026/01/JESUS-DESPOJADO-ANUARIO-2025.pdf",
+    "paginas": 51,
+    "bytes": 19837037,
+    "sha256": "62eebd66113a72d0788757720c0a11c596ba6a0ff5c924a760bc09098442e927",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-hiniesta",
+    "fichero": "la-hiniesta/2025-03-cubierta-hiniesta-boletin-89.pdf",
+    "url": "https://www.hermandaddelahiniesta.es/wp-content/uploads/2025/03/CUBIERTA-HINIESTA-BOLETIN-89.pdf",
+    "paginas": 1,
+    "bytes": 299542,
+    "sha256": "495a5ade1b9366a82ea5000b435b8a179eeb6ca2b25ebf362ae870e78acd2b26",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "la-paz",
+    "fichero": "la-paz/2024-01-febrero-200501-boletin.pdf",
+    "url": "https://www.hermandaddelapaz.org/wp-content/uploads/2025/02/2024_01_Febrero_200501_Boletin.pdf",
+    "paginas": 64,
+    "bytes": 17710009,
+    "sha256": "e38689ccdaa5b3dc3dfa6aaa0e10a451f7b46b05f5e1371bcb6aecc913ae0603",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "47-48",
+        "tipo": "Informe con conteo por tramo"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-paz",
+    "fichero": "la-paz/boletin-paz-2026-2.pdf",
+    "url": "https://www.hermandaddelapaz.org/wp-content/uploads/2026/02/BOLETIN-PAZ-2026-2.pdf",
+    "paginas": 120,
+    "bytes": 31536295,
+    "sha256": "6ffdba3e4c38ab53cd5f4f5f3def665fad747f21464ad523b99a7fc0adf7c32e",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "62-65",
+        "tipo": "Informe con conteo por tramo y punto"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-paz",
+    "fichero": "la-paz/paz.-enero-2025-2.pdf",
+    "url": "https://www.hermandaddelapaz.org/wp-content/uploads/2025/03/PAZ.-ENERO-2025-2.pdf",
+    "paginas": 116,
+    "bytes": 30327182,
+    "sha256": "1428e29dde1e1cdc9c60fd0c21557ed813aa7ec2e205849e9bdc6b9fac34be82",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "60",
+        "tipo": "Informe con conteo por tramo"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-roque",
+    "fichero": "san-roque/2024-03-gracia-esperanza-95-1.pdf",
+    "url": "https://hermandadsanroque.com/wp-content/uploads/2024/03/Gracia_Esperanza_95-1.pdf",
+    "paginas": 76,
+    "bytes": 5734140,
+    "sha256": "11865b38959a1f8076f264987885296bc1e75005c2af7d83389aa72da3401257",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-roque",
+    "fichero": "san-roque/anuario-2025-web.pdf",
+    "url": "https://hermandadsanroque.com/wp-content/uploads/2025/03/ANUARIO-2025_web.pdf",
+    "paginas": 92,
+    "bytes": 9214141,
+    "sha256": "9d47f1a529a8ef61ee1d027ba4c53dbc80d60fa6341df1058fdcd04822ed1569",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-roque",
+    "fichero": "san-roque/anuario-san-roque-2026.pdf",
+    "url": "https://hermandadsanroque.com/wp-content/uploads/2026/03/Anuario_San_Roque_2026.pdf",
+    "paginas": 76,
+    "bytes": 10927147,
+    "sha256": "5981a8b69a58d3deb0ebd4ec20baf826b9989e6cca9fb5009f8478126a1b6c03",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-roque",
+    "fichero": "san-roque/memoria-anual-2024.pdf",
+    "url": "https://hermandadsanroque.com/wp-content/uploads/2025/11/Memoria-Anual-2024.pdf",
+    "paginas": 14,
+    "bytes": 381960,
+    "sha256": "1848475470ef09e4e96d110908760f051cb0bae166e06a7e020be8acf7125449",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-roque",
+    "fichero": "san-roque/memoria-anual-ejercicio-2025-1.pdf",
+    "url": "https://hermandadsanroque.com/wp-content/uploads/2026/01/MEMORIA-ANUAL-EJERCICIO-2025-1.pdf",
+    "paginas": 12,
+    "bytes": 292184,
+    "sha256": "0635c7b5818ca59d97190d784068a6db6ce626428a4976b3df7576dadcc3fcdb",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/2024-revista-estrella.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2024/03/2024-Revista-Estrella.pdf",
+    "paginas": 68,
+    "bytes": 19486616,
+    "sha256": "8a4f2f879a73f1069ffdab5c71684d900479c0e92f9e6bd947c3c3dd8156b77e",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/2025-06-hi-estrella-junio25.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2025/06/HI_Estrella_Junio25.pdf",
+    "paginas": 16,
+    "bytes": 61129724,
+    "sha256": "36b3d43288fa8819748f92b79aa7eb794b868dca834556f3624b453ea2c20d57",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/2025-07-memoria-ene-dic-24-.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2025/07/MEMORIA-ene-dic-24-_.pdf",
+    "paginas": 67,
+    "bytes": 5865662,
+    "sha256": "40d9d39b86c910fd47a0360cbbdc381e82ef89cad0dbc9fd988160cf76b90a17",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "17-18",
+        "tipo": "Memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/hi-estrella-enero2026.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2026/01/HI_Estrella_Enero2026.pdf",
+    "paginas": 16,
+    "bytes": 8985632,
+    "sha256": "38a8eb3483379b3d75c4edf7f5ebb4f99e40e776f21bd0b4b3c7f6ee53edde18",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/hoja-informativa-cuaresma2025.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2025/02/Hoja-Informativa_Cuaresma2025.pdf",
+    "paginas": 20,
+    "bytes": 15534874,
+    "sha256": "712d77116ea30da5b7eea9cedeb82eb2980492ac4b2f9a3fbac53e1b8d8f5b7d",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/hoja-informativa-enero-2024.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2024/01/Hoja-Informativa-_enero-2024.pdf",
+    "paginas": 24,
+    "bytes": 11352306,
+    "sha256": "ef0815459ce58c3f94ac57a40a3e34c5c02127c6860562b35840d492fe1adc3f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/memoria-hdadestrella-2025.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2026/07/MEMORIA_HDADESTRELLA_2025.pdf",
+    "paginas": 72,
+    "bytes": 10626510,
+    "sha256": "0f1d90e740c651273aa9762e22a64a9c60f8b50e76a7fa3572ed68dc9446700c",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/revista-estrella-2025.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2025/03/REVISTA-Estrella_2025.pdf",
+    "paginas": 64,
+    "bytes": 125034890,
+    "sha256": "ef334d91e26310c33c86b1e423647b03449e017b845b07ddbfae9a472b454d24",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-estrella",
+    "fichero": "la-estrella/revista-estrella-ano-2026.pdf",
+    "url": "https://hermandad-estrella.org/wp-content/uploads/2026/03/Revista-Estrella-ano-2026.pdf",
+    "paginas": 124,
+    "bytes": 24657281,
+    "sha256": "5fd657e6d82563b6f93649edaeb1eace123e0f190637f69e9bd8777e4c034d3a",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "redencion",
+    "fichero": "redencion/2024-03-anuario-2023.pdf",
+    "url": "https://hermandadredencion.com/wp-content/uploads/2024/03/Anuario-2023.pdf",
+    "paginas": 139,
+    "bytes": 7884317,
+    "sha256": "70d46914d66cb2a77d428fd7e94363f7315d2940a824726eac1adb9f48defbc0",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "redencion",
+    "fichero": "redencion/anuario-redencion-2024.pdf",
+    "url": "https://hermandadredencion.com/wp-content/uploads/2025/03/Anuario-Redencion-2024.pdf",
+    "paginas": 135,
+    "bytes": 13800414,
+    "sha256": "cbe2770f877e4cf44338326250c574111076ff6d77bd15dafece74b955fa9984",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "105-106",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "redencion",
+    "fichero": "redencion/anuario-rocio-del-cielo-2025.pdf",
+    "url": "https://hermandadredencion.com/wp-content/uploads/2026/03/Anuario-Rocio-del-Cielo-2025.pdf",
+    "paginas": 132,
+    "bytes": 7737816,
+    "sha256": "0125f78f0d925177edec65c0962490751792173033065e22cb7f0e62a8311090",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "95-96",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "santa-genoveva",
+    "fichero": "santa-genoveva/2025-09-para-web.pdf",
+    "url": "https://www.santagenoveva.com/wp-content/uploads/2025/09/PARA-WEB.pdf",
+    "paginas": 35,
+    "bytes": 10644560,
+    "sha256": "c5809afea54eba92fb13924db90859fe8b509a773b705a575592a0d5e3180e8e",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "15-16",
+        "tipo": "Crónica del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "santa-genoveva",
+    "fichero": "santa-genoveva/2026-02-para-web-septiembre-24.pdf",
+    "url": "https://www.santagenoveva.com/wp-content/uploads/2026/02/PARA-WEB-SEPTIEMBRE-24.pdf",
+    "paginas": 35,
+    "bytes": 23344974,
+    "sha256": "af9b426aaedba280e3422828bc4899fe4e7cabb39ad3f69b464f82c6077ff5f8",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-genoveva",
+    "fichero": "santa-genoveva/boletin-hdad-genoveva-septiembre-2026.pdf",
+    "url": "https://www.santagenoveva.com/wp-content/uploads/2026/08/Boletin_Hdad-Genoveva_Septiembre-2026.pdf",
+    "paginas": 68,
+    "bytes": 14992977,
+    "sha256": "20876ffa55aae6489383396a147dda2536e1660d546d6bf2a5bb494c87d5f63a",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "23-24",
+        "tipo": "Crónica, con adelanto en Campana"
+      }
+    ]
+  },
+  {
+    "hermandad": "santa-genoveva",
+    "fichero": "santa-genoveva/enero-2024-para-web.pdf",
+    "url": "https://www.santagenoveva.com/wp-content/uploads/2026/02/Enero-2024-para-web.pdf",
+    "paginas": 35,
+    "bytes": 10824665,
+    "sha256": "0061231968293160d04b6d7bf38161ba08b50f4f0febde959bacef9644ccf6f2",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-genoveva",
+    "fichero": "santa-genoveva/enero-2025-santa-genoveva-paginado.pdf",
+    "url": "https://www.santagenoveva.com/wp-content/uploads/2026/02/Enero-2025-santa-genoveva-PAGINADO.pdf",
+    "paginas": 35,
+    "bytes": 11769521,
+    "sha256": "1e0ef7a96dab662908cb3313d7c02a84b04c72285a59206c1b04055137a4cc2c",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-marta",
+    "fichero": "santa-marta/boletin-santamarta-julio2025.pdf",
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2025/07/Boletin_SantaMarta_julio2025.pdf",
+    "paginas": 19,
+    "bytes": 14392614,
+    "sha256": "deefbaa9bb7320ed8f20283b547a2d757a5d4720a55fcc9a708092b25d481b9d",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-marta",
+    "fichero": "santa-marta/boletin-santamarta-mayo2024.pdf",
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2024/04/Boletin_SantaMarta_mayo2024.pdf",
+    "paginas": 42,
+    "bytes": 19658853,
+    "sha256": "6b76eb3d369216fbda7cc539ff94047787f7b2087be0ec6f97be9e555a538cce",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "20",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "santa-marta",
+    "fichero": "santa-marta/boletin-santamarta-mayo2026.pdf",
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2026/05/Boletin_SantaMarta_mayo2026.pdf",
+    "paginas": 39,
+    "bytes": 11658544,
+    "sha256": "4b3bda8a255f62f0e0ff580a8dedc4ead0c9d05ef10d506e2210e306e5022a75",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "25",
+        "tipo": "Crónica, con tiempos"
+      }
+    ]
+  },
+  {
+    "hermandad": "santa-marta",
+    "fichero": "santa-marta/boletin-santamarta-octubre2026.pdf",
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2026/10/Boletin_SantaMarta_octubre2026.pdf",
+    "paginas": 48,
+    "bytes": 9410436,
+    "sha256": "ad06728e8a3eb43899832408ef5cf3459908d117665385abd73282b63c81133a",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "32-33",
+        "tipo": "Informe del Diputado Mayor, con horas"
+      }
+    ]
+  },
+  {
+    "hermandad": "santa-marta",
+    "fichero": "santa-marta/boletinsantamartafebrero2025.pdf",
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2025/02/BoletinSantaMartaFebrero2025.pdf",
+    "paginas": 72,
+    "bytes": 8235916,
+    "sha256": "0d4a8b00ac72bcd9cfcf1aae9cd3226bd352c158f4685ebefac44bb85d16b72a",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-marta",
+    "fichero": "santa-marta/boletinsantamartaoctubre2024.pdf",
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2024/10/BoletinSantaMartaOctubre2024.pdf",
+    "paginas": 52,
+    "bytes": 5214573,
+    "sha256": "43a866433de97d31abbb9d16227a59f5754a1de8bc4bc3a1509d62d9d8a53114",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "34",
+        "tipo": "Artículo del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-gonzalo",
+    "fichero": "san-gonzalo/agosto-2026.pdf",
+    "url": "https://www.hermandaddesangonzalo.es/wp-content/uploads/2026/07/Agosto-2026.pdf",
+    "paginas": 20,
+    "bytes": 2763130,
+    "sha256": "bd68f92c9d581b86594de93cef8693933ae0616441234d31fb62f35582f3c79c",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "12",
+        "tipo": "Crónica, con participación"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-gonzalo",
+    "fichero": "san-gonzalo/enero-2026-3-compressed-compressed.pdf",
+    "url": "https://www.hermandaddesangonzalo.es/wp-content/uploads/2026/01/Enero-2026-3_compressed_compressed.pdf",
+    "paginas": 24,
+    "bytes": 1155011,
+    "sha256": "b490158df3612ffa950ac9163d3722acdfcd49b3985616b509c3edd6fcf83307",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "16",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-gonzalo",
+    "fichero": "san-gonzalo/hoja-informativa-san-gonzalo-ene-2024-web.pdf",
+    "url": "https://www.hermandaddesangonzalo.es/wp-content/uploads/2024/01/Hoja-Informativa-San-Gonzalo-ene-2024-web.pdf",
+    "paginas": 28,
+    "bytes": 1567504,
+    "sha256": "9a7a34d58cb3343a1fee76711b9725eac09c3fc0f5054a87b0b4a203f87187cb",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-gonzalo",
+    "fichero": "san-gonzalo/hoja-informativa-san-gonzalo-feb-2025-web.pdf",
+    "url": "https://www.hermandaddesangonzalo.es/wp-content/uploads/2025/02/Hoja-Informativa-San-Gonzalo-feb-2025-web.pdf",
+    "paginas": 28,
+    "bytes": 1511061,
+    "sha256": "d596db681d05cba5c62590f48159eef7f0d678acc3f41a776e571879940b9298",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-gonzalo",
+    "fichero": "san-gonzalo/hoja-informativa-san-gonzalo-oct-2024-web.pdf",
+    "url": "https://www.hermandaddesangonzalo.es/wp-content/uploads/2024/10/Hoja-Informativa-San-Gonzalo-oct-2024-web.pdf",
+    "paginas": 20,
+    "bytes": 1456835,
+    "sha256": "8f01efb9b071abc41fc201793ae1b41a9af2972f55113d814798e70214dfe601",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "vera-cruz",
+    "fichero": "vera-cruz/anuario-2025.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1HHBaAEEkRxgm-9D80JRnOhnfWpaEsWuI&export=download&confirm=t",
+    "paginas": 59,
+    "bytes": 13339757,
+    "sha256": "252ce0061cd300e4348abb4e2856619724d9597f06bb6db34be40c5c9f21b2a7",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "vera-cruz",
+    "fichero": "vera-cruz/anuario-2026.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1JcZND0mr_O8es29A1bCVMn0_rQIeWAdc&export=download&confirm=t",
+    "paginas": 55,
+    "bytes": 10760857,
+    "sha256": "50159f71cc49df41bfd3bdf15ada41199a7f47772375814aa26dc5ddd3c45bd2",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "vera-cruz",
+    "fichero": "vera-cruz/vera-cruz-2024-web.pdf",
+    "url": "https://veracruzsevilla.org/wp-content/uploads/2024/02/Vera-Cruz-2024-web.pdf",
+    "paginas": 51,
+    "bytes": 11602725,
+    "sha256": "41632d63b0046a0a5ac4cf3660b931c48f5874a64088e92864270285942625ac",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "25",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "las-penas",
+    "fichero": "las-penas/2025-01-b-163.pdf",
+    "url": "https://www.hermandaddelaspenas.es/wp-content/uploads/2025/01/B_163.pdf",
+    "paginas": 44,
+    "bytes": 120633238,
+    "sha256": "5d5bd04b5dab37445eb5c2d999c8c01df5a1d64821a9a11adfba90ae68dd6fae",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "7-12",
+        "tipo": "Crónica, con papeletas por año"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-museo",
+    "fichero": "el-museo/2024-02-museo-web.pdf",
+    "url": "https://www.hermandaddelmuseo.org/wp-content/uploads/2024/02/museo-web.pdf",
+    "paginas": 56,
+    "bytes": 6228058,
+    "sha256": "2ee716a6b4acc6202c71a74dc2a49c0f7ebac5a51b4b12584d9c244350f06d04",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-museo",
+    "fichero": "el-museo/2024-12-museo-nov.-24.pdf",
+    "url": "https://www.hermandaddelmuseo.org/wp-content/uploads/2024/12/museo-nov.-24.pdf",
+    "paginas": 44,
+    "bytes": 6893886,
+    "sha256": "1ff6791d21ea7e50a2e8cc7428a3ae9d655d78574349533627853b883fe7faeb",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-museo",
+    "fichero": "el-museo/2026-02-boletin-dic25.pdf",
+    "url": "https://www.hermandaddelmuseo.org/wp-content/uploads/2026/02/BOLETIN-DIC25.pdf",
+    "paginas": 44,
+    "bytes": 5819478,
+    "sha256": "75873f668080412e597e70098d9af9ef39d1de44e6558a85e4ab0f97593b98b0",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-museo",
+    "fichero": "el-museo/2026-02-boletin-feb26.pdf",
+    "url": "https://www.hermandaddelmuseo.org/wp-content/uploads/2026/02/BOLETIN-FEB26.pdf",
+    "paginas": 52,
+    "bytes": 8151575,
+    "sha256": "707ab01b365a91193a4e8eb0de541c32c6d0653a7dfb1fc8bd74c28ae4027147",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-museo",
+    "fichero": "el-museo/2026-12-museo-nov.-26.pdf",
+    "url": "https://www.hermandaddelmuseo.org/wp-content/uploads/2026/12/MUSEO-NOV.-26.pdf",
+    "paginas": 44,
+    "bytes": 7693247,
+    "sha256": "9313c606648bc8b7204170f95cfb4d9e55543d7ddf2cfb0f754823e89921b544",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-museo",
+    "fichero": "el-museo/boletin-quinario-2025.pdf",
+    "url": "https://www.hermandaddelmuseo.org/wp-content/uploads/2025/03/boletin-quinario-2025.pdf",
+    "paginas": 60,
+    "bytes": 6085384,
+    "sha256": "3e1d7a3e0b998075805abf6dc3deb3986ec74850dda2c2c7d1b3ec0b068e3750",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-museo",
+    "fichero": "el-museo/hoja-mayo-2025-4.pdf",
+    "url": "https://www.hermandaddelmuseo.org/wp-content/uploads/2025/06/HOJA-MAYO-2025-4.pdf",
+    "paginas": 24,
+    "bytes": 2446299,
+    "sha256": "f46d5ec167a43b755acb249fd1dd10ab0bc9518b145a3da9feafd627db50f71e",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "16",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-museo",
+    "fichero": "el-museo/museo-junio-2026-1.pdf",
+    "url": "https://www.hermandaddelmuseo.org/wp-content/uploads/2026/06/MUSEO-JUNIO-2026-1.pdf",
+    "paginas": 32,
+    "bytes": 5381797,
+    "sha256": "70cb2b8c7b104f440af2395df6e6bd1d0a839f3b4e896a7101c76dc0c663ab72",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "20-23",
+        "tipo": "Informe del Diputado Mayor, con tiempos de paso"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-cerro",
+    "fichero": "el-cerro/2026-boletin-septiembre.pdf",
+    "url": "http://www.doloresdelcerro.com/boletines/2026_boletin_septiembre.pdf",
+    "paginas": 76,
+    "bytes": 12191123,
+    "sha256": "d34a7fad650e27e5cb39c8edc0c20782fb27f3aaf8b9ba1146a80fe64c68a5b2",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "12-13",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-cerro",
+    "fichero": "el-cerro/memoria-anual-2024.pdf",
+    "url": "https://www.doloresdelcerro.com/memorias/memoria_anual_2024.pdf",
+    "paginas": 31,
+    "bytes": 780737,
+    "sha256": "1735af97596008b77467c2d1073d4e06d249a0a12162308b3eef118dbf6fe0d3",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "5",
+        "tipo": "Crónica en la memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-cerro",
+    "fichero": "el-cerro/memoria-anual-2025.pdf",
+    "url": "https://www.doloresdelcerro.com/memorias/memoria_anual_2025.pdf",
+    "paginas": 33,
+    "bytes": 790583,
+    "sha256": "8ef55c4b449bf80fc30207d5808008c8bba148da6271a63c787963a2a8b4d469",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "7-9",
+        "tipo": "Crónica en la memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-candelaria",
+    "fichero": "la-candelaria/boletin-53-enero-2024.pdf",
+    "url": "https://www.hermandaddelacandelaria.com/boletines/BOLETIN%2053%20ENERO%202024.pdf",
+    "paginas": 44,
+    "bytes": 3786758,
+    "sha256": "c0206b2c2966156e18e5f69f7da5bbb0a86e9ded2bd76731417b157327e952e0",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-candelaria",
+    "fichero": "la-candelaria/boletin-candelaria-54-enero-2025.pdf",
+    "url": "https://www.hermandaddelacandelaria.com/boletines/BOLETIN%20CANDELARIA%2054%20_%20ENERO%202025.pdf",
+    "paginas": 29,
+    "bytes": 3342106,
+    "sha256": "ba5186941356967ae8a43f924a4da14d1ef260ed3706b6f0db8c7f3277863e68",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "20-21",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-candelaria",
+    "fichero": "la-candelaria/boletin-no-55-enero-2026.pdf",
+    "url": "https://www.hermandaddelacandelaria.com/boletines/Bolet%C3%ADn%20n%C2%BA%2055%20Enero%202026.pdf",
+    "paginas": 33,
+    "bytes": 3543505,
+    "sha256": "f18fb9c237fb0e22815901d4a1b72aeeca5924ed2fa168bfffc4e6c0af30656b",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-benito",
+    "fichero": "san-benito/sbenitoiii-87-01-2024-1.pdf",
+    "url": "https://hermandaddesanbenito.net/wp-content/uploads/2024/01/SBenitoIII-87-01-2024-1.pdf",
+    "paginas": 64,
+    "bytes": 9578837,
+    "sha256": "00a2dd6c852ef9d0bf44b1174aac2e51bfa8778cc6fa210b64e96d9462974a5b",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-benito",
+    "fichero": "san-benito/sbenitoiii-88-10-2024b.pdf",
+    "url": "https://hermandaddesanbenito.net/wp-content/uploads/2024/11/SBenitoIII-88-10-2024B.pdf",
+    "paginas": 64,
+    "bytes": 15661305,
+    "sha256": "b20a42f693f6302b15077a0365d75f61731cbba323df0479743096ec0430e000",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "16-17",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-benito",
+    "fichero": "san-benito/sbenitoiii-89-02-2025.pdf",
+    "url": "https://hermandaddesanbenito.net/wp-content/uploads/2025/02/SBenitoIII-89-02-2025.pdf",
+    "paginas": 64,
+    "bytes": 5890032,
+    "sha256": "bcad3754e38c41701c345be916ddbdfae404f8c1d547a7ff1922e85f1d0fb735",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-benito",
+    "fichero": "san-benito/sbenitoiii-90-10-2025.pdf",
+    "url": "https://hermandaddesanbenito.net/wp-content/uploads/2025/09/SBenitoIII-90-10-2025.pdf",
+    "paginas": 76,
+    "bytes": 8224960,
+    "sha256": "f75e99798d5e520e68777017cbb5df2d99f63859a73487e85214ec471f7b895d",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "16-20",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-benito",
+    "fichero": "san-benito/sbenitoiii-91-01-2026-1.pdf",
+    "url": "https://hermandaddesanbenito.net/wp-content/uploads/2026/01/SBenitoIII-91-01-2026-1.pdf",
+    "paginas": 64,
+    "bytes": 6198025,
+    "sha256": "431d1b00697b5cf87389a720f051655245d202837519d8472f4d711f05f0a72d",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-benito",
+    "fichero": "san-benito/sbenitoiii-92-10-2026-2.pdf",
+    "url": "https://hermandaddesanbenito.net/wp-content/uploads/2026/09/SBenitoIII-92-10-2026-2.pdf",
+    "paginas": 76,
+    "bytes": 9621752,
+    "sha256": "e8956b064c7c1d4baf2cfc60f3b0cad5cd0060817aa999f3ab523c36bd7016d0",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "12-13",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "dulce-nombre",
+    "fichero": "dulce-nombre/boletin-dn-sep-2025.pdf",
+    "url": "https://hermandaddeldulcenombre.org/wp-content/uploads/2025/08/Boletin-DN-Sep-2025.pdf",
+    "paginas": 44,
+    "bytes": 44327867,
+    "sha256": "dd1f9806ce3e937cd9c53af2d90fe261cd6bda8a443f2f6d2d82fae63e2d95c5",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "8-9",
+        "tipo": "Artículo del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "dulce-nombre",
+    "fichero": "dulce-nombre/boletindnsep2024.pdf",
+    "url": "https://hermandaddeldulcenombre.org/wp-content/uploads/2024/09/BoletinDNSep2024.pdf",
+    "paginas": 44,
+    "bytes": 49414074,
+    "sha256": "2b7fdebcec21b16f153597b81840ebad5da127663bb19f238586add83ef9b2c9",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "14-15",
+        "tipo": "Artículo, con conteo y retrasos"
+      }
+    ]
+  },
+  {
+    "hermandad": "dulce-nombre",
+    "fichero": "dulce-nombre/boletindnsep2026.pdf",
+    "url": "https://hermandaddeldulcenombre.org/wp-content/uploads/2026/08/BoletinDNSep2026.pdf",
+    "paginas": 48,
+    "bytes": 8573337,
+    "sha256": "609ed97ca11b8af704ad6f426d36890818b504e6a7e96e96045910fa9ddb195b",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "8-9",
+        "tipo": "Artículo, con tiempos"
+      }
+    ]
+  },
+  {
+    "hermandad": "dulce-nombre",
+    "fichero": "dulce-nombre/dn-cuaresma-2024.pdf",
+    "url": "https://hermandaddeldulcenombre.org/wp-content/uploads/2024/02/DN-Cuaresma-2024.pdf",
+    "paginas": 44,
+    "bytes": 54111776,
+    "sha256": "0a8c96ed66d7106c7d11711c77e807d347435b805da86d5f32a92514e1369ea3",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "dulce-nombre",
+    "fichero": "dulce-nombre/dn-cuaresma-2025.pdf",
+    "url": "https://hermandaddeldulcenombre.org/wp-content/uploads/2025/02/DN-Cuaresma-2025.pdf",
+    "paginas": 48,
+    "bytes": 9117620,
+    "sha256": "7ddde48ce2d9a3ca97aa0a6f53974726fb724467d8604334956b2fe36b000edf",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "dulce-nombre",
+    "fichero": "dulce-nombre/dn-cuaresma-2026.pdf",
+    "url": "https://hermandaddeldulcenombre.org/wp-content/uploads/2026/02/DN-Cuaresma-2026.pdf",
+    "paginas": 48,
+    "bytes": 44926753,
+    "sha256": "1e7bef9ec8ba7d041c39a130b4234da373b5131b3cfba158e75dc2a38c269f2f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-javieres",
+    "fichero": "los-javieres/anuario-javieres-2024-web-compressed-2.pdf",
+    "url": "https://javieres.com/wp-content/uploads/2026/09/Anuario-Javieres-2024-web_compressed-2.pdf",
+    "paginas": 63,
+    "bytes": 12754442,
+    "sha256": "1edd8cb910d67e14b0186276dcc649a721a79356583ac53fb020f78366a0b2e3",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-javieres",
+    "fichero": "los-javieres/anuario-javieres-2025-revision-2-compressed-1.pdf",
+    "url": "https://javieres.com/wp-content/uploads/2026/09/Anuario-Javieres-2025-revision-2_compressed-1.pdf",
+    "paginas": 63,
+    "bytes": 5628264,
+    "sha256": "de22edd20e5ad7bb80a723e0dbf4de01c31f7a59232443c9407e1d008d96efd0",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-javieres",
+    "fichero": "los-javieres/anuario-javieres-2026-revision-comprimido.pdf",
+    "url": "https://javieres.com/wp-content/uploads/2026/09/Anuario-Javieres-2026-Revision-comprimido.pdf",
+    "paginas": 69,
+    "bytes": 5648584,
+    "sha256": "ef41e0ff308b7dd48c0d3d6ccd5edee306b97f97e57662ddfa358df184dadd5f",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "27",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "los-estudiantes",
+    "fichero": "los-estudiantes/estudiantes-2024-final-redes-comprimido.pdf",
+    "url": "https://hermandaddelosestudiantes.es/wp-content/uploads/2024/06/Estudiantes-2024-FINAL-Redes-comprimido.pdf",
+    "paginas": 196,
+    "bytes": 9028905,
+    "sha256": "4ade589fc511b34a43c5bab1274366e511e1ecaef06eee12f2b1d56cebd9599b",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "125-128",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "los-estudiantes",
+    "fichero": "los-estudiantes/estudiantes-2025-definitivo-1.pdf",
+    "url": "https://hermandaddelosestudiantes.es/wp-content/uploads/2025/03/Estudiantes-2025-DEFINITIVO-1.pdf",
+    "paginas": 196,
+    "bytes": 13945998,
+    "sha256": "bbfc94f6d29e9a034879d481f25b5b292c1bb3f1243c54bdb8f3a357bf535e39",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "109-111",
+        "tipo": "Crónica del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "los-estudiantes",
+    "fichero": "los-estudiantes/hoja-informativa-los-estudiantes-enero-2026.pdf",
+    "url": "https://hermandaddelosestudiantes.es/wp-content/uploads/2026/01/HOJA-INFORMATIVA-LOS-ESTUDIANTES-ENERO-2026.pdf",
+    "paginas": 8,
+    "bytes": 5132401,
+    "sha256": "07bf1fdace12a37ab3a877277f32c8c7955943467d95e1bd3488c79d9aa4a06c",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2024-02-santa-cruz-boletin-106-separata.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2024/02/santa-cruz__boletin-106-separata.pdf",
+    "paginas": 1,
+    "bytes": 70271,
+    "sha256": "ea13da477af97396288166eb1f0bc406b3210d49a11afb8c462af90243db32a8",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2024-02-santa-cruz-boletin-106.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2024/02/santa-cruz__boletin-106.pdf",
+    "paginas": 40,
+    "bytes": 36349329,
+    "sha256": "089bbfde5754aef4d2b8e0dc8e95cf511beff1f938909310c9b39b85b2cb3b56",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2024-09-santa-cruz-boletin-107.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2024/09/santa-cruz__boletin-107.pdf",
+    "paginas": 40,
+    "bytes": 34506168,
+    "sha256": "8f7c0ea5004fcf504da2016c5930d68e65fd6eddc11eb69840a384549c5fa0b3",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2025-03-santa-cruz-boletin-108-separata.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2025/03/santa-cruz__boletin-108-separata.pdf",
+    "paginas": 1,
+    "bytes": 69594,
+    "sha256": "ebc5a9b802092c635034ee11139146380e471b61fbca346b2e29e779e7f01c39",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2025-03-santa-cruz-boletin-108.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2025/03/santa-cruz__boletin-108.pdf",
+    "paginas": 36,
+    "bytes": 22745919,
+    "sha256": "533bda826c700c11b3e329835bdec681267288ac706825b7c502af6682de58ef",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2025-09-santa-cruz-boletin-109.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2025/09/santa-cruz__boletin-109.pdf",
+    "paginas": 40,
+    "bytes": 21852775,
+    "sha256": "4eca8e9fe2b9f9d00765d4ab2c99ef4d80a44eb3ac2eb835fb71d186d2ad3e4b",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "24-26",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2026-02-santa-cruz-boletin-110-separata.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2026/02/santa-cruz__boletin-110-separata.pdf",
+    "paginas": 1,
+    "bytes": 114257,
+    "sha256": "6a16bcae666c73100f7b97be2c6f7c3467528eb5abea24daa9e71df3059a0223",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2026-02-santa-cruz-boletin-110.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2026/02/santa-cruz__boletin-110.pdf",
+    "paginas": 40,
+    "bytes": 18795019,
+    "sha256": "9dc4761fe9c6302e25fb044e246a457fc30aa6219d8a00567c040981755ecd62",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/2026-08-santa-cruz-boletin-111.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2026/08/santa-cruz__boletin-111.pdf",
+    "paginas": 40,
+    "bytes": 19354718,
+    "sha256": "520662a0732e3cadee4bb488378db7c0971849076a55cb70e2a958b310f64fdd",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "28-30",
+        "tipo": "Crónica, con horas"
+      }
+    ]
+  },
+  {
+    "hermandad": "santa-cruz",
+    "fichero": "santa-cruz/santa-cruz-primavera-2025.pdf",
+    "url": "https://www.hermandaddesantacruz.com/wp-content/uploads/2025/05/santa-cruz__primavera-2025.pdf",
+    "paginas": 2,
+    "bytes": 7474562,
+    "sha256": "f068a458274ea03ec5b468c9137390892e7c82ab0885d8112d372e549b286cbe",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-carmen-doloroso",
+    "fichero": "el-carmen-doloroso/memoria-2025.pdf",
+    "url": "https://www.hermandaddelcarmen.es/wp-content/uploads/2026/02/MEMORIA_2025.pdf",
+    "paginas": 17,
+    "bytes": 291405,
+    "sha256": "569e1f96b5f7fc465d675837cce8900a38a0a114b9c8586d5bde787abb01396c",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "7-8",
+        "tipo": "Crónica en la memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-carmen-doloroso",
+    "fichero": "el-carmen-doloroso/memoria2023.pdf",
+    "url": "https://www.hermandaddelcarmen.es/wp-content/uploads/2024/02/memoria2023.pdf",
+    "paginas": 19,
+    "bytes": 239641,
+    "sha256": "3b1cc1c2ccbf6ac65249dddc0e27616c2ab4bc9cb2e145ac763e8101f4e9a633",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "10-12",
+        "tipo": "Crónica en la memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-sed",
+    "fichero": "la-sed/2026-02-107951-revista-sed-teo-teo-v4-mio-teo.pdf",
+    "url": "https://hermandaddelased.org/wp-content/uploads/2026/02/107951-REVISTA-SED-TEO-TEO-V4-mio-TEO.pdf",
+    "paginas": 16,
+    "bytes": 8745528,
+    "sha256": "f0e4b59654af8375d36a1b8e9a0eb4e2082494b5bab6e9b6e295b19d20d18da4",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-sed",
+    "fichero": "la-sed/anuario-2025-online.pdf",
+    "url": "https://hermandaddelased.org/wp-content/uploads/2025/03/Anuario-2025-online.pdf",
+    "paginas": 68,
+    "bytes": 3596768,
+    "sha256": "144cd69bc33efa8a63648547430217030d019c90547a84b6c50ee080e8f3bbfc",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-sed",
+    "fichero": "la-sed/anuario2025-1.pdf",
+    "url": "https://hermandaddelased.org/wp-content/uploads/2026/03/ANUARIO2025-1.pdf",
+    "paginas": 45,
+    "bytes": 16935802,
+    "sha256": "ac8e3cd01d2d4b80d09bfa2531ec9bdaee9c22e12ed62f092ef32bab3fc6e116",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "8",
+        "tipo": "Memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/2024-06-17-hoja-junio-definitiva-ok.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/17_Hoja-junio-definitiva-ok.pdf",
+    "paginas": 4,
+    "bytes": 420045,
+    "sha256": "a3f74c6498c8a50ee324d931aaa2ad9c50ff136b0439c024c2596de1dbb140db",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/2025-03-anuario-paginas-sueltas-2.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/ANUARIO-PAGINAS-SUELTAS-2.pdf",
+    "paginas": 200,
+    "bytes": 19741416,
+    "sha256": "f109bdc4fade590eb8fe1839bbc41dd6016f723c4a38467b02d3b93db7d0b2c1",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/2026-06-no23-junio-26.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/No23-JUNIO-26.pdf",
+    "paginas": 4,
+    "bytes": 712526,
+    "sha256": "a5a6f1cca8df500c98a32b587f71a5304e137f49390b56e88316da33aab828c0",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/2026-11-hoja-informativa-para-web.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/HOJA-INFORMATIVA-PARA-WEB.pdf",
+    "paginas": 6,
+    "bytes": 983176,
+    "sha256": "fa3423bf2664f0409cdc0e44b7a598902084ebd80d41d30acb316a02cef2aa9c",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/anuario-2026.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/ANUARIO-2026.pdf",
+    "paginas": 212,
+    "bytes": 26393812,
+    "sha256": "7837c78fa358c47e68716cce0dc8859a2a7159c08e5e11bee9ff22a22e2484f5",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/hoja-informati-no21-navidad-2025.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/HOJA-INFORMATI-No21-NAVIDAD-2025.pdf",
+    "paginas": 6,
+    "bytes": 11994773,
+    "sha256": "beeec2ed6fde652df504b99d393d501288d4a9ef07a9be8a9923db79688c3216",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/hoja-informativa-cuaresma-2026.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/HOJA-INFORMATIVA-CUARESMA-2026.pdf",
+    "paginas": 8,
+    "bytes": 1116866,
+    "sha256": "1b31751a614e815422ca9c9bbbd33a94876f7fa968be235108870d772bee8db2",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/hoja-informativa-no-20-junio-2025.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/Hoja-informativa-no-20-Junio-2025.pdf",
+    "paginas": 4,
+    "bytes": 807116,
+    "sha256": "3e310f0560d64c44dc5de533eb89b8969b3576ef5150974578b4dcdc59e9fa6e",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-bernardo",
+    "fichero": "san-bernardo/hoja-informativa-no18-navidad-2024.pdf",
+    "url": "https://www.hermandaddesanbernardo.com/wp-content/uploads/HOJA-INFORMATIVA-No18-NAVIDAD-2024.pdf",
+    "paginas": 4,
+    "bytes": 793998,
+    "sha256": "d2e902cb0eb6b63deaf7e9e6cf52613a14372562ed722c14d90a334d1629e9f8",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-lanzada",
+    "fichero": "la-lanzada/2024-01-lanzada-enero.pdf",
+    "url": "https://lanzada.org/wp-content/uploads/2024/01/LANZADA-ENERO.pdf",
+    "paginas": 72,
+    "bytes": 9349641,
+    "sha256": "1efabef729d0bcdc46dfbb5483deaf0a0c23fbcebbcd9803e7722691ab85ea09",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-lanzada",
+    "fichero": "la-lanzada/2024-09-hoja-nformativa-sagrada-lanzada-sep24-4.pdf",
+    "url": "https://lanzada.org/wp-content/uploads/2024/09/Hoja-nformativa-SAGRADA-LANZADA-sep24-4.pdf",
+    "paginas": 13,
+    "bytes": 12401410,
+    "sha256": "b64b754332e62cd62c52ce4a5c0af2a5f254ebdad9b2e7c91db60dd2dfca668f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-lanzada",
+    "fichero": "la-lanzada/anuario-lanzada-2025.pdf",
+    "url": "https://lanzada.org/wp-content/uploads/2025/01/ANUARIO-LANZADA-2025.pdf",
+    "paginas": 68,
+    "bytes": 14824948,
+    "sha256": "e71d344ef951f8403a7a252878abb58105ce119877596b4f410549dfecf60bbd",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-lanzada",
+    "fichero": "la-lanzada/boletin-cuaresma-2026.pdf",
+    "url": "https://lanzada.org/wp-content/uploads/2026/02/Boletin-Cuaresma-2026.pdf",
+    "paginas": 92,
+    "bytes": 50159051,
+    "sha256": "87707ae7e55a2cf4035fa3101dfc8ea1e84a88cf0e0fff7c82a055d33398b788",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-lanzada",
+    "fichero": "la-lanzada/hoja-informativa-septiembre-2026-compressed.pdf",
+    "url": "https://lanzada.org/wp-content/uploads/2026/09/Hoja-informativa-septiembre-2026_compressed.pdf",
+    "paginas": 21,
+    "bytes": 6794321,
+    "sha256": "0e4db707019db3010f793851de7d8a92b4d839c02f90a8fd1dc1b0d7158013cd",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-baratillo",
+    "fichero": "el-baratillo/2024-11-hoja-baratillo-2.pdf",
+    "url": "https://hermandadelbaratillo.es/wp-content/uploads/2024/11/hoja-baratillo-2.pdf",
+    "paginas": 8,
+    "bytes": 5024422,
+    "sha256": "99beba37833aad6c9d0fb3fc696f2133b39b38e4c7f411bc98db0ceab8c9e038",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-baratillo",
+    "fichero": "el-baratillo/2025-04-baratillo-febrero-25.pdf",
+    "url": "https://hermandadelbaratillo.es/wp-content/uploads/2025/04/BARATILLO-FEBRERO-25.pdf",
+    "paginas": 64,
+    "bytes": 13337829,
+    "sha256": "8c617254c4fc5e723a62a9fc51351e91dffe2697f65cc33b7a1065ca79d0ad09",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-baratillo",
+    "fichero": "el-baratillo/2026-02-baratillo-coronacion-ok-c3.pdf",
+    "url": "https://hermandadelbaratillo.es/wp-content/uploads/2026/02/Baratillo-Coronacion-ok-c3.pdf",
+    "paginas": 108,
+    "bytes": 18887429,
+    "sha256": "b84d234b1ce5262d8faa0ecc64d861fddb34d4ada60a2bffcf0bc1dadf7abf68",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-baratillo",
+    "fichero": "el-baratillo/2026-02-hoja-baratillo-febrero-26.pdf",
+    "url": "https://hermandadelbaratillo.es/wp-content/uploads/2026/02/hoja-baratillo-febrero-26.pdf",
+    "paginas": 24,
+    "bytes": 6109782,
+    "sha256": "1a2393007820a1977f9c5795cad23a6b3f2f878c9c495020c377b58ec99c3242",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-baratillo",
+    "fichero": "el-baratillo/2026-03-hoja-informativa-baratillo-nov25.pdf",
+    "url": "https://hermandadelbaratillo.es/wp-content/uploads/2026/03/hoja-informativa-baratillo-nov25.pdf",
+    "paginas": 12,
+    "bytes": 7326251,
+    "sha256": "d1f91a1ee4f0498bb0fdffbdc8dfb8fc9453dcba8d1ca8770d3e87d884916720",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "10",
+        "tipo": "Artículo del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-baratillo",
+    "fichero": "el-baratillo/2026-11-hoja-baratillo-para-web.pdf",
+    "url": "https://hermandadelbaratillo.es/wp-content/uploads/2026/11/HOJA-BARATILLO-para-web.pdf",
+    "paginas": 16,
+    "bytes": 10672257,
+    "sha256": "1c9b1842fdc4104787185bff294aee3736d4c7ccbc02d1abaeb13202cf4aebdf",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "13",
+        "tipo": "Artículo del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "los-panaderos",
+    "fichero": "los-panaderos/2026-01-hoja-informativa-feb-26-web.pdf",
+    "url": "https://www.hdadpanaderos.es/wp-content/uploads/2026/01/HOJA-INFORMATIVA-FEB-26-WEB.pdf",
+    "paginas": 16,
+    "bytes": 4589905,
+    "sha256": "8e7ddd8bb1f63e49943bc162ce6a25e93dbef8fb921a1b46a6c4856b858a9f03",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "los-panaderos",
+    "fichero": "los-panaderos/2026-09-hoja-informativa-sept-26-hdad-panaderos-web.pdf",
+    "url": "https://www.hdadpanaderos.es/wp-content/uploads/2026/09/HOJA-INFORMATIVA-SEPT-26-HDAD-PANADEROS-WEB.pdf",
+    "paginas": 16,
+    "bytes": 4435777,
+    "sha256": "81b86315c556a467bcbd41f889e44b48f5b573fc8f7ee65e69fc0d02181499d5",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-panaderos",
+    "fichero": "los-panaderos/hoja-informativa-enero-2025.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1X9C6ZWGdX7PPE0sBC_de7c40jyuq_kRv&export=download&confirm=t",
+    "paginas": 12,
+    "bytes": 3163951,
+    "sha256": "7cc12416f9972dc7f5f7cc1c7c3d8d37ff41a53e5a6eba6f56dfe9cd0167f05d",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-panaderos",
+    "fichero": "los-panaderos/miercoles-santo-2024.pdf",
+    "url": "https://www.hdadpanaderos.es/wp-content/uploads/2024/03/MIERCOLES-SANTO-2024.pdf",
+    "paginas": 5,
+    "bytes": 332482,
+    "sha256": "f6b2d78f0bf321f7bdc0c783bf4a2a85a9abd2cc690f8bf017a16140bdf56c2b",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "siete-palabras",
+    "fichero": "siete-palabras/boletin-enero-2025.pdf",
+    "url": "https://siete-palabras.com/wp-content/uploads/2025/01/Boletin_Enero_2025.pdf",
+    "paginas": 36,
+    "bytes": 4815060,
+    "sha256": "c6d9292b48e307dc3b536441a4963b5dcee354752e841d70b72766050dd020e0",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "siete-palabras",
+    "fichero": "siete-palabras/boletin-septiembre2024.pdf",
+    "url": "https://siete-palabras.com/wp-content/uploads/2024/08/boletin-Septiembre2024.pdf",
+    "paginas": 36,
+    "bytes": 5647928,
+    "sha256": "7e52c3acc144233f475e5772a2a81856c2dc8c674054a2e8e30a77b21aa275e8",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "siete-palabras",
+    "fichero": "siete-palabras/septiembre-2025.pdf",
+    "url": "https://siete-palabras.com/wp-content/uploads/2025/09/Septiembre-2025.pdf",
+    "paginas": 36,
+    "bytes": 4163119,
+    "sha256": "5db86655fab26f50eb98f237c6459329fd86f586bd8c7071df581876adc4b7f6",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "8",
+        "tipo": "Noticia"
+      }
+    ]
+  },
+  {
+    "hermandad": "los-negritos",
+    "fichero": "los-negritos/2024-memoria-definitiva.pdf",
+    "url": "https://www.hermandadlosnegritos.org/wp-content/uploads/2025/04/2024-MEMORIA-DEFINITIVA.pdf",
+    "paginas": 64,
+    "bytes": 5107923,
+    "sha256": "1b857bb4054d2395a18cd0d5d01dee1cfcf9d12fafa93eaf0d190d5b205f94c4",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-negritos",
+    "fichero": "los-negritos/boletin-cuaresma-2024-web-1.pdf",
+    "url": "https://www.hermandadlosnegritos.org/wp-content/uploads/2024/02/Boleti%CC%81n-Cuaresma-2024-WEB-1.pdf",
+    "paginas": 19,
+    "bytes": 15385293,
+    "sha256": "8a60facfa920a0f3469a38254933ff47d72d95aa2471ecf0e1163d2347ee0ed6",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "los-negritos",
+    "fichero": "los-negritos/boletin-cuaresma-2026-lr-compressed.pdf",
+    "url": "https://www.hermandadlosnegritos.org/wp-content/uploads/2026/02/Boleti%CC%81n-Cuaresma-2026_LR_compressed.pdf",
+    "paginas": 48,
+    "bytes": 17300326,
+    "sha256": "e1bf4778b25e1cb07435eb963e35e21fbc616d3445a3406c373b07ca2d72cfef",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "la-exaltacion",
+    "fichero": "la-exaltacion/laexaltacion-memorias2025-1.pdf",
+    "url": "https://www.laexaltacion.org/wp-content/uploads/2026/02/LaExaltacion-MEMORIAS2025-1.pdf",
+    "paginas": 60,
+    "bytes": 655498,
+    "sha256": "eb2eef59dfa6848af2291416f0015dddf13240086693c00cb8974ec92c462cbf",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-exaltacion",
+    "fichero": "la-exaltacion/memorias-2023-definitivas.pdf",
+    "url": "https://www.laexaltacion.org/wp-content/uploads/2024/02/MEMORIAS-2023-DEFINITIVAS.pdf",
+    "paginas": 60,
+    "bytes": 608140,
+    "sha256": "8a0c90cdc0f17d5ade239c677a4f0d25fefa24d4687e0e8705f0119c79a97d48",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "18-19",
+        "tipo": "Memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "montesion",
+    "fichero": "montesion/2024-09-anuario24-25.pdf",
+    "url": "https://hermandaddemontesion.com/wp-content/uploads/2024/09/ANUARIO24-25.pdf",
+    "paginas": 64,
+    "bytes": 12247533,
+    "sha256": "7caf9dd91642e10be8365a4310118ec8569c461b25d03e5537af5091213d6b16",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montesion",
+    "fichero": "montesion/anuario-2025.pdf",
+    "url": "https://hermandaddemontesion.com/wp-content/uploads/2025/10/ANUARIO-2025.pdf",
+    "paginas": 56,
+    "bytes": 16563147,
+    "sha256": "a7e85c25e25be8b56c8e963c56a3c7f245af80b41b1864a9858fdc8b814cec07",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montesion",
+    "fichero": "montesion/anuario-monte-sion-2026-30-33.pdf",
+    "url": "https://hermandaddemontesion.com/wp-content/uploads/2026/10/Anuario-Monte-Sion-2026-30-33.pdf",
+    "paginas": 4,
+    "bytes": 1009668,
+    "sha256": "815a8da4cb421cbdbb775c8de213384e46424fb5f356a087d7dcb2a33050a6fe",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montesion",
+    "fichero": "montesion/anuario-monte-sion-2026.pdf",
+    "url": "https://hermandaddemontesion.com/wp-content/uploads/2026/09/Anuario-Monte-Sion-2026.pdf",
+    "paginas": 64,
+    "bytes": 7053094,
+    "sha256": "83149bb37572ef4e3d284f025546b42fea25c640635f6774cf8a05db75ffdf69",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montesion",
+    "fichero": "montesion/dosier-informacion-septiembre-2024.pdf",
+    "url": "https://hermandaddemontesion.com/wp-content/uploads/2024/09/Dosier-informacion-septiembre-2024.pdf",
+    "paginas": 75,
+    "bytes": 2969417,
+    "sha256": "11d961801a4a9d3a5727d687b46b3a77e7c8aa0531c14c79c490c1783997423f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-quinta-angustia",
+    "fichero": "la-quinta-angustia/2025-03-quinta.pdf",
+    "url": "https://laquintaangustia.org/wp-content/uploads/QUINTA.pdf",
+    "paginas": 136,
+    "bytes": 11663396,
+    "sha256": "3086bf5541ce55ba7b4b87772c3713476b1a5f467e5d553466711b44f97645eb",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-quinta-angustia",
+    "fichero": "la-quinta-angustia/boletin-2026.pdf",
+    "url": "https://laquintaangustia.org/wp-content/uploads/Boletin-2026.pdf",
+    "paginas": 136,
+    "bytes": 11995603,
+    "sha256": "835e65f887d846f737c160d85b49d4ee3e77c7d801b0a0fea33eeedd9e18882d",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-quinta-angustia",
+    "fichero": "la-quinta-angustia/boletin-quinta-angustia-2024.pdf",
+    "url": "https://laquintaangustia.org/wp-content/uploads/Boletin-Quinta-Angustia-2024.pdf",
+    "paginas": 136,
+    "bytes": 12940582,
+    "sha256": "5f6684094337fa7c9a1889aa93a83d3b31b957234f886405973bc6ff82643f0e",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/2023-memoria-hermandad.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2024/03/2023_MEMORIA_HERMANDAD.pdf",
+    "paginas": 18,
+    "bytes": 2706340,
+    "sha256": "e9b777cee495d66d631af83d0c8a2824816ba557a1fe8595e0c4db1322eb7be0",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/2024-02-coronacion-79.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2024/02/CORONACION_79.pdf",
+    "paginas": 23,
+    "bytes": 8899482,
+    "sha256": "efe7822ee4bc14a6afe03063070fa5b8302b45393766a7e34ab41a7d2ebee3bb",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/2024-02-general-ordinario-de-incidencias-24.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2024/02/GENERAL_ORDINARIO_DE_INCIDENCIAS_24.pdf",
+    "paginas": 1,
+    "bytes": 198306,
+    "sha256": "072e98ab50a4e7f8c4c8b2f97d50f31260e97efa97f6f95a0b955889f8b7c503",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/2024-02-general-ordinario-de-salida-24.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2024/02/GENERAL_ORDINARIO_DE_SALIDA_24.pdf",
+    "paginas": 1,
+    "bytes": 201109,
+    "sha256": "13aea33fe9b7382ebd07b30111feb18d153600d8997260aa4c66e41abc55b889",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/2024-11-coronacion-80-web-.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2024/11/CORONACION-80-WEB-.pdf",
+    "paginas": 23,
+    "bytes": 12282608,
+    "sha256": "92984e1efd90ee6b356281ee7105e04a6bdea6aa885daafeeb3316058eee9006",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "11",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/2024-memoria-hdad.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2025/04/2024-MEMORIA-HDAD.pdf",
+    "paginas": 24,
+    "bytes": 2549366,
+    "sha256": "1603daf808bfdc6483eecbbea758b056aaaf7978f7066fb4ecae861d3d9fb48c",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/2025-03-coronacion-81-web-.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2025/03/CORONACION-81-WEB-.pdf",
+    "paginas": 44,
+    "bytes": 15319128,
+    "sha256": "4f97905c44dcbbaf8f6b7765a8e25bf7324e1c5023b7fae2ce32d1b185a6d94e",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/2026-03-coronacion-83-web-.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2026/03/CORONACION-83-WEB-.pdf",
+    "paginas": 44,
+    "bytes": 11151958,
+    "sha256": "3859404785870a311d3029432db39e71806f9508f19bf14bff8069052bee34ca",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-valle",
+    "fichero": "el-valle/coronacion-82-noviembre-2025-web.pdf",
+    "url": "https://elvalle.org/wp-content/uploads/2025/12/CORONACION-82-Noviembre-2025-WEB.pdf",
+    "paginas": 44,
+    "bytes": 16678247,
+    "sha256": "bbc98a40d906c430b10836c727ee50b1429c2c80c3ea2c45907916df27952a09",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "18-19",
+        "tipo": "Crónica del Diputado Mayor, con retrasos"
+      }
+    ]
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/2025-01-boletin-51.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2025/01/Boletin-51.pdf",
+    "paginas": 84,
+    "bytes": 9581365,
+    "sha256": "fb39cd0919165133e55c7d8599f6d2419bf7fcb68bb511537fff2a3c0f369e39",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/2025-12-boletin-pasion-25b.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2025/12/Boletin-Pasion-25B.pdf",
+    "paginas": 84,
+    "bytes": 21306373,
+    "sha256": "ee1a9e12976fd8c82d8d9d9410dcda5ecc4a5d01e845afec4425002c54916ef7",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/cuaresma-2025-1.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2025/02/Cuaresma-2025-1.pdf",
+    "paginas": 3,
+    "bytes": 784218,
+    "sha256": "b66968ec663da8d1851aefd3b504d3d1e06c24711dd2c9c8d73b689ba5db18da",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/pasion-cuaresma-2024.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2024/02/Pasion-cuaresma-2024.pdf",
+    "paginas": 6,
+    "bytes": 505924,
+    "sha256": "80cf444c87abbeb1446d7a40a34051ec22088b3e9b3a8417204ca2cb5d0ddc23",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/pasion-cuaresma-2026.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2026/01/Pasion-cuaresma-2026.pdf",
+    "paginas": 4,
+    "bytes": 485964,
+    "sha256": "a9ec4c9210a1e62a143ff72e242dbd66bcf90eda48acb52abede0db27b2fd3b1",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/pasion-septiembre-2024.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2024/08/Pasion-septiembre-2024.pdf",
+    "paginas": 8,
+    "bytes": 1094620,
+    "sha256": "5e53f3a8f9a579af07aa37a6facd37ec342ec78c73a5a6ee71f633648bca0eec",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/pasion-septiembre-2025.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2025/09/Pasion-septiembre-2025.pdf",
+    "paginas": 9,
+    "bytes": 1922059,
+    "sha256": "f0857f67dca33520c390271353907bf1e2205a0dbffa928badf8cf3d0e5ba95f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/pasion-septiembre-2026.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2026/09/Pasion-septiembre-2026.pdf",
+    "paginas": 10,
+    "bytes": 1803876,
+    "sha256": "986a00b1a0219ece885b753158aed1e842be1b19976666daf91b699e0591b12e",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "pasion",
+    "fichero": "pasion/plano-cofradia-2024.pdf",
+    "url": "https://www.hermandaddepasion.org/wp-content/uploads/2024/03/PLANO-COFRADIA-2024.pdf",
+    "paginas": 1,
+    "bytes": 153026,
+    "sha256": "89525f10b6efa773d8c0cf05cb60481ec0ad75cbba0caee95f38c83086f45a1e",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/2024-02-silencio-164-web-indep.-.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2024/02/SILENCIO-164-WEB-INDEP.-.pdf",
+    "paginas": 56,
+    "bytes": 7849234,
+    "sha256": "aa6c49c0755e908ce683b5e40b700eb335f15e4d005579defe8fb8d13529e84c",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/2024-09-silencio-165-web-.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2024/09/SILENCIO-165-WEB-.pdf",
+    "paginas": 52,
+    "bytes": 14680162,
+    "sha256": "fd39685a1d5243ea84cd26d32e83efdc34ddd4365c379d3d6016adde19f6de67",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "28",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/2024-11-silencio-166-web-.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2024/11/SILENCIO-166-WEB-.pdf",
+    "paginas": 48,
+    "bytes": 16864010,
+    "sha256": "3298ad7b4fe9f3d2ce388616ee2c6efaec202975a6e8de8508d24d1900a7dda5",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/2025-02-silencio-167-web-.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2025/02/SILENCIO-167-WEB-.pdf",
+    "paginas": 60,
+    "bytes": 17034908,
+    "sha256": "504496dbda16955259f80cb0747fd7b010eb71de9c511274aaed76f542975a02",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/2025-09-silencio-168-web-.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2025/09/SILENCIO-168-WEB-.pdf",
+    "paginas": 60,
+    "bytes": 26974127,
+    "sha256": "e53f81ab36078dd2c99b9bb37e3163df4b9a6b2dad2912f5e2f71ccbcceefe11",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "33-35",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/2025-11-silencio-169-web-.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2025/11/SILENCIO-169-WEB-.pdf",
+    "paginas": 60,
+    "bytes": 17997092,
+    "sha256": "ff645426fe6a8642691607da2f46816eeefdf98c039180980dd7cd62bb467ec1",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/2026-02-silencio-170-web-.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2026/02/SILENCIO-170-WEB-.pdf",
+    "paginas": 72,
+    "bytes": 19315995,
+    "sha256": "af4ea64ac006f77d3b76e81e3b703c57693e83cbfd6fd486774284e753256934",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/2026-09-silencio-171-web-.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2026/09/SILENCIO-171-WEB-.pdf",
+    "paginas": 80,
+    "bytes": 24112941,
+    "sha256": "b3a3414690790f2e9fb6f8ed8a12550f8a00ca6cf2c3d4b6f5815ba0742197b0",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "49-52",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-silencio",
+    "fichero": "el-silencio/memoria-ejercicio-2024-publicar-1.pdf",
+    "url": "https://www.hermandaddeelsilencio.org/wp-content/uploads/2025/02/MEMORIA-EJERCICIO-2024-Publicar-1.pdf",
+    "paginas": 17,
+    "bytes": 626280,
+    "sha256": "eae332a1c5f2975510d47514d0f439ab8cf8e27fe56b6cb4676a70a0db4666fd",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/2024-02-hoja-100-febrero24-web.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2024/02/Hoja-100_febrero24_web.pdf",
+    "paginas": 21,
+    "bytes": 8875612,
+    "sha256": "e85138662f7170a26f0f6f180a206f345dbc2c4d88463f59e1d20dbc6d65cebb",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/2024-10-gp-hoja-101-oct24-def.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2024/10/GP_Hoja_101_oct24_DEF.pdf",
+    "paginas": 15,
+    "bytes": 11305747,
+    "sha256": "9541c4cd83f7edcba2e3aca4e23c51c9e2a46835903a3fc06228d6c47feaab42",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/2025-02-web-hoja-102-feb25.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2025/02/web_Hoja_102_feb25.pdf",
+    "paginas": 13,
+    "bytes": 5720579,
+    "sha256": "d0fffc2ee0e8c4393514a03918ce96ca82e2aed416c7076a5f877ccd01bfc6e6",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/2025-10-web-gp-hoja-103-oct25.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2025/10/web_GP_Hoja_103_oct25.pdf",
+    "paginas": 28,
+    "bytes": 14042414,
+    "sha256": "9a7307fb4902140be7f4144816809ada009c42fa5be03d1b292209e2ac78a607",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/2026-02-gp-hoja-104-feb26-web-1.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2026/02/GP_Hoja_104_feb26_web-1.pdf",
+    "paginas": 15,
+    "bytes": 5414387,
+    "sha256": "4aaed9d4d17c5f208a9c2a27f70a5107ead599f0b550c01bbc7b0ae5fa2f7e5c",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/2026-10-gp-hoja-105-oct26-edit1.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2026/10/GP_Hoja_105_oct26_edit1.pdf",
+    "paginas": 28,
+    "bytes": 21624700,
+    "sha256": "fabbc0097ae0f1717ee48ea24c34dbd9b6ed3d85dc4b4772a41702907f9ebc02",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/gpanuario2023-web-1.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2024/05/GPAnuario2023_web-1.pdf",
+    "paginas": 152,
+    "bytes": 57576614,
+    "sha256": "5346ac34cee289e67f7675c237d04abb63db2a418d121ff41ebb0db740e01448",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "25-28",
+        "tipo": "Informe del Diputado Mayor, con papeletas"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/horario-semana-santa-2026-1-1-pdf-1.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2026/03/HORARIO-SEMANA-SANTA-2026-1-1-PDF-1.pdf",
+    "paginas": 1,
+    "bytes": 213997,
+    "sha256": "5221a96a34055a0afab3890298e2d31dfdfeb75f800a1dec90edbdc88adfb33f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/providencias-semana-santa-2026.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2026/01/PROVIDENCIAS-SEMANA-SANTA-2026.pdf",
+    "paginas": 5,
+    "bytes": 156144,
+    "sha256": "ed8fc7019f81f47ec9c6d23352cd962ac6eef665ff58d3054fa37f95f4de1a0a",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/providenciasgp2024-1.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2024/02/ProvidenciasGP2024-1.pdf",
+    "paginas": 2,
+    "bytes": 503369,
+    "sha256": "2b1048c0dcbb068579973d8afd0ebf05d0dcce80e81cd02e7f2a287a508802f9",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-gran-poder",
+    "fichero": "el-gran-poder/web-providencias-2025.pdf",
+    "url": "https://www.gran-poder.es/wp-content/uploads/2025/02/web_Providencias-2025.pdf",
+    "paginas": 3,
+    "bytes": 159825,
+    "sha256": "cd0a611ebc4ddef5aab24fc74750556d41a7b6173bf687081b7062984c0b47b0",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-macarena",
+    "fichero": "la-macarena/2024-en-2024-af.pdf",
+    "url": "https://www.hermandaddelamacarena.es/wp-content/uploads/2026/09/2024-EN-2024-AF.pdf",
+    "paginas": 194,
+    "bytes": 58338393,
+    "sha256": "2da3ae0291f4a1eb95d9e1cf84755555ade588fd007d8924585a7a00e55db0a8",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-macarena",
+    "fichero": "la-macarena/2025-en-2025-af.pdf",
+    "url": "https://www.hermandaddelamacarena.es/wp-content/uploads/2026/09/2025-EN-2025-AF.pdf",
+    "paginas": 186,
+    "bytes": 54502363,
+    "sha256": "f6572b741043b883be40dd0ffc513d63702532bc8f4c3a29d4d46976c0a30817",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-macarena",
+    "fichero": "la-macarena/en-2026-web-2-1.pdf",
+    "url": "https://www.hermandaddelamacarena.es/wp-content/uploads/2026/12/EN-2026-WEB-2-1.pdf",
+    "paginas": 103,
+    "bytes": 53419805,
+    "sha256": "3d4e8548c72ec362608ddf8f5ee7dcd7b6593a70c97f8d8007542e52571759bb",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "37",
+        "tipo": "Memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "esperanza-de-triana",
+    "fichero": "esperanza-de-triana/anuario-2025-esp.-triana-.pdf",
+    "url": "https://esperanzadetriana.es/wp-content/uploads/2026/01/Anuario-2025-Esp.-Triana-.pdf",
+    "paginas": 322,
+    "bytes": 72510383,
+    "sha256": "94fd0f94b3c22f023900adc471589ac9874242c3a64f70626137c9369b1fd21a",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "esperanza-de-triana",
+    "fichero": "esperanza-de-triana/memoria-2025.pdf",
+    "url": "https://esperanzadetriana.es/wp-content/uploads/2026/01/Memoria-2025.pdf",
+    "paginas": 40,
+    "bytes": 22949857,
+    "sha256": "a01ebe3db9a915e8bed14c383b01ebb7b2a8fd2aa07c45296f28bbe3ee849b53",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-carreteria",
+    "fichero": "la-carreteria/2024-boletin-169.pdf",
+    "url": "https://hermandaddelacarreteria.org/boletin/169/169.pdf",
+    "paginas": 80,
+    "bytes": 40815367,
+    "sha256": "6a044c07e6cb841376aa6dfc2adcc0409caab36d4d7043efd17a31e3b972b822",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-carreteria",
+    "fichero": "la-carreteria/2025-boletin-170.pdf",
+    "url": "https://hermandaddelacarreteria.org/boletin/170/170.pdf",
+    "paginas": 92,
+    "bytes": 9459185,
+    "sha256": "b8de9d1c1e33d28b553bc841292c33ac5e69a2f8d753bb2e850568a63d1d9a54",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "la-carreteria",
+    "fichero": "la-carreteria/2026-boletin-171.pdf",
+    "url": "https://hermandaddelacarreteria.org/boletin/171/171.pdf",
+    "paginas": 92,
+    "bytes": 32030613,
+    "sha256": "32de1276b64e4914077e189ca14d91d7b867978a6cd20c0fa2964a39a9501bef",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "soledad-de-san-buenaventura",
+    "fichero": "soledad-de-san-buenaventura/2025-11-2024.pdf",
+    "url": "https://soledadsanbuenaventura.com/wp-content/uploads/2025/11/2024.pdf",
+    "paginas": 92,
+    "bytes": 10507702,
+    "sha256": "d9ac500c86fc353b86eb7ecf52a8e5b33849826c5ab20b3d396b4ada33cfa610",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "59",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-cachorro",
+    "fichero": "el-cachorro/2026-04-no-65-hermandad-del-cachorro.pdf",
+    "url": "https://hermandaddelcachorro.org/wp-content/uploads/2026/04/no-65-Hermandad-del-Cachorro.pdf",
+    "paginas": 28,
+    "bytes": 3477672,
+    "sha256": "f8ae8bcf4d478dc85cf007e52cd5fe8e7b09ff94feac1cae83a32a70b0eb3a96",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-o",
+    "fichero": "la-o/nazareno-124-adviento-2026.pdf",
+    "url": "https://www.hermandaddelao.es/sede-virtual/publicaciones/boletin-actual/pdf/boletin.pdf",
+    "paginas": 43,
+    "bytes": 10965649,
+    "sha256": "f6aff418bb4ad8d05f2d5a9383d150148548d25288a5b44249c02f7da41cbcc4",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/boletin-tres-caidas-100.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1ecVrovKZyx84cuz00eXDwlMBmoVgSh_T&export=download&confirm=t",
+    "paginas": 124,
+    "bytes": 13096315,
+    "sha256": "8c4f5ad1cb319055c436b56ba34d429113fa2e7d22719f288becda305babb248",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "46",
+        "tipo": "Memoria, con papeletas"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/boletin-tres-caidas-101.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1N8YkciYoOquPqoKFOkymeeOyOjWDgdIh&export=download&confirm=t",
+    "paginas": 72,
+    "bytes": 5859128,
+    "sha256": "cdd8a48e088a20be94b1b307ca3c4583b3aaf80fc5858dd2484a2533e4960296",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "32",
+        "tipo": "Memoria, con desglose del cortejo"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/boletin-tres-caidas-102.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1hMRPydavos8mFjcCZ6FgmF0t6kGqVcG3&export=download&confirm=t",
+    "paginas": 76,
+    "bytes": 7953645,
+    "sha256": "aa2b98f78fad1763963baa96deb5927bf640e11af1bbe988241cc512a61f363a",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "31-32",
+        "tipo": "Memoria, con desglose del cortejo"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-diciembre-2024.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2024/12/Hoja-Informativa-diciembre-2024.pdf",
+    "paginas": 14,
+    "bytes": 1438008,
+    "sha256": "1b8b02782c17b3c9d9f51f2b28f09022922575cfea27a3dc0dc4f1c8019c8ca7",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-diciembre-2025.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2025/12/Hoja-Informativa-diciembre-2025.pdf",
+    "paginas": 12,
+    "bytes": 1761982,
+    "sha256": "6d50e79e8d1eeb3e4d7e659be5a89723917f9051b1e4c15545daf1f6e1e10f78",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-diciembre-2026-1.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2026/12/Hoja-Informativa-diciembre-2026-1.pdf",
+    "paginas": 10,
+    "bytes": 3535610,
+    "sha256": "45d5767260c0c66ffe47f0185d506804f8fbb82b4a35100c9f06f33ce5491fa3",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-febrero-2024.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2024/01/Hoja-Informativa-febrero-2024.pdf",
+    "paginas": 14,
+    "bytes": 1882856,
+    "sha256": "e263582d2db76666b49c92c253aad5be2c611aa594fad6a60858f941cfaeae63",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-febrero-2025.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2025/02/Hoja-Informativa-febrero-2025.pdf",
+    "paginas": 16,
+    "bytes": 1962560,
+    "sha256": "1b6b78d28b72be4318a743d4ff75b7be285b5cc14ac55b5db83c0666453ff004",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-febrero-2026.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2026/01/Hoja-Informativa-febrero-2026.pdf",
+    "paginas": 14,
+    "bytes": 2072468,
+    "sha256": "640d3cbe8422f9fb4e74f4a552345a695f2b5ee2081d1fd33ca42f2e097fae9d",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-junio-2025.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2025/06/Hoja-Informativa-junio-2025.pdf",
+    "paginas": 12,
+    "bytes": 1284342,
+    "sha256": "71d06ce544fbd8ee6f8b4c432b02822e4f9f319917aaa9d5e5757a651dc814ca",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-mayo-2024.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2024/05/Hoja-Informativa-mayo-2024.pdf",
+    "paginas": 12,
+    "bytes": 1419762,
+    "sha256": "2c5d693890e3e3f938236ac494198714505e13c79af596b33b3dfdb54e1d7b02",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "san-isidoro",
+    "fichero": "san-isidoro/hoja-informativa-mayo-2026.pdf",
+    "url": "https://trescaidas.org/wp-content/uploads/2026/05/Hoja-Informativa-mayo-2026.pdf",
+    "paginas": 10,
+    "bytes": 1272835,
+    "sha256": "833a5f1b53a00927e5e4bf8228f8f5a28cfb5e24f004b65406c21eaa808e15ca",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montserrat",
+    "fichero": "montserrat/2024-02-anuario-2023.pdf",
+    "url": "https://www.montserratsevilla.com/wp-content/uploads/2024/02/Anuario-2023.pdf",
+    "paginas": 51,
+    "bytes": 7515039,
+    "sha256": "93f837035871093e9452de36fbde70de664299048bc8b9a5d7ca01d1b410163a",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montserrat",
+    "fichero": "montserrat/anuario-2024.pdf",
+    "url": "https://www.montserratsevilla.com/wp-content/uploads/2024/04/Anuario-2024.pdf",
+    "paginas": 53,
+    "bytes": 13123913,
+    "sha256": "eb8a07cdab7e06297d94ea277cadecf2caa2dd5d793d2e1b8dc89954881fbcaa",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montserrat",
+    "fichero": "montserrat/boletin-informativo-febrero-2026-hdad-montserrat.pdf",
+    "url": "https://www.montserratsevilla.com/wp-content/uploads/2026/01/Boletin-informativo-febrero-2026-hdad-montserrat.pdf",
+    "paginas": 12,
+    "bytes": 7107061,
+    "sha256": "07a056c7bb9dbd47335e2c9f312eb303863efb9912cb9bf6b7c45bcaa1fe1ecf",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montserrat",
+    "fichero": "montserrat/hoja-informativa-febrero-2025.pdf",
+    "url": "https://www.montserratsevilla.com/wp-content/uploads/2025/02/Hoja-informativa-febrero-2025.pdf",
+    "paginas": 12,
+    "bytes": 12921826,
+    "sha256": "f2760ecbbd92f07bd649daa7dfc1b469c7d05106d2cae1458d9d23a4205ccb55",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montserrat",
+    "fichero": "montserrat/hoja-informativa-montserrat-octubre-2025.pdf",
+    "url": "https://www.montserratsevilla.com/wp-content/uploads/2025/09/Hoja-informativa-montserrat-octubre-2025.pdf",
+    "paginas": 2,
+    "bytes": 4917802,
+    "sha256": "f71f5edf1c4aade6eabdf68322bed3067eb00aa90000791b3ef0bff1c8245efc",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montserrat",
+    "fichero": "montserrat/hoja-informativa-septiembre-2026.pdf",
+    "url": "https://www.montserratsevilla.com/wp-content/uploads/2026/09/HOJA-INFORMATIVA-SEPTIEMBRE-2026.pdf",
+    "paginas": 8,
+    "bytes": 4052592,
+    "sha256": "da8185feaaf202ec38791b361bc974f76778e3e2504b7cf4044514ee510ba8de",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "montserrat",
+    "fichero": "montserrat/montserrat-2025.indd-.pdf",
+    "url": "https://www.montserratsevilla.com/wp-content/uploads/2025/04/MONTSERRAT-2025.indd_.pdf",
+    "paginas": 80,
+    "bytes": 6574773,
+    "sha256": "13b18fcab5e32a0d8dd273e25438d93158beaf7263633f6591eb7aa786814909",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-sol",
+    "fichero": "el-sol/boletin-2025-final.pdf",
+    "url": "https://hermandaddelsol.org/wp-content/uploads/BOLETIN-2025-FINAL.pdf",
+    "paginas": 40,
+    "bytes": 32697458,
+    "sha256": "070892f7ebc9be4835e6af483a737ef0547b9a8c8d04cf03a5caf7cb071e90a2",
+    "texto_extraible": false,
+    "informes": []
+  },
+  {
+    "hermandad": "los-servitas",
+    "fichero": "los-servitas/2026-02-2026.pdf",
+    "url": "https://realhermandadservita.com/wp-content/uploads/2026/02/2026.pdf",
+    "paginas": 42,
+    "bytes": 3782985,
+    "sha256": "3765b9e9900b6607373d767a01a418a3eea7821d02a69ba915963eae083403e3",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-servitas",
+    "fichero": "los-servitas/boletin-cuaresma-2024.pdf",
+    "url": "https://realhermandadservita.com/wp-content/uploads/2024/02/Boletin-Cuaresma-2024.pdf",
+    "paginas": 47,
+    "bytes": 3450974,
+    "sha256": "7b5dc9b24648f1b037d49aee5fb88cf606f859bb57e21bd2b3f2976e30b4a6a4",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-servitas",
+    "fichero": "los-servitas/boletin-cuaresma-2025-oficial.pdf-compressed.pdf",
+    "url": "https://realhermandadservita.com/wp-content/uploads/2025/03/Boletin-cuaresma-2025-oficial.pdf_compressed.pdf",
+    "paginas": 60,
+    "bytes": 15667081,
+    "sha256": "94659de78bdbd8663e843f559144ec0a24b434bb84006bbd4b7b4cfbd761a4b2",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-servitas",
+    "fichero": "los-servitas/boletin-cuaresma-rhs-2025.pdf",
+    "url": "https://realhermandadservita.com/wp-content/uploads/2025/09/boletin-cuaresma-rhs-2025.pdf",
+    "paginas": 54,
+    "bytes": 5220909,
+    "sha256": "83114736edd8ac5ac08c0a57a69b3b7bc1a9e2ef5c66470b57f241a553360515",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-servitas",
+    "fichero": "los-servitas/boletin-septiembre-servita-2026.pdf",
+    "url": "https://realhermandadservita.com/wp-content/uploads/2026/09/boletin-septiembre-servita-2026.pdf",
+    "paginas": 51,
+    "bytes": 2739845,
+    "sha256": "632c4a09cdeb51fa7bc4cc6f20c9ea293a277a8062622054a626f790312a4b44",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "28",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "los-servitas",
+    "fichero": "los-servitas/boletin-servita-septiembre-2024-compressed.pdf",
+    "url": "https://realhermandadservita.com/wp-content/uploads/2024/09/Boletin-Servita-SEPTIEMBRE-2024_compressed.pdf",
+    "paginas": 57,
+    "bytes": 5483420,
+    "sha256": "64ef370b5006279f22dc43266f0e4438bebe87250d4a7f30c0d66916c4625503",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "25",
+        "tipo": "Crónica"
+      }
+    ]
+  },
+  {
+    "hermandad": "santo-entierro",
+    "fichero": "santo-entierro/anuario-2024.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1WMALiV8Pz_UeiTtMiA_7wCePvcPdAcoV&export=download&confirm=t",
+    "paginas": 136,
+    "bytes": 11943574,
+    "sha256": "0ef541d6d70c3ae72f9c76806ec549bd6c00d13292ed0d4b0973665db71c6c53",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santo-entierro",
+    "fichero": "santo-entierro/anuario-2025.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1pBddM-bk0_a2omLRJNYEB5DrkFQEpO_R&export=download&confirm=t",
+    "paginas": 134,
+    "bytes": 15616293,
+    "sha256": "085e39f3465cf115a0faded2623c5691066188136a631a57ffa00cf14dec8b8d",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santo-entierro",
+    "fichero": "santo-entierro/anuario-2026.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1aJR3d_r3eg9zIsTH0a_sVGX9bjzbTfAw&export=download&confirm=t",
+    "paginas": 122,
+    "bytes": 12609013,
+    "sha256": "da055c96f4f58c760c3642c1566097ae2c06a2d197458bb18802515690972c5f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santo-entierro",
+    "fichero": "santo-entierro/hoja-informativa-2025.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1g9qZ7bLEDMYa77GPes1orUHyKGXa_Is9&export=download&confirm=t",
+    "paginas": 4,
+    "bytes": 2305103,
+    "sha256": "b2cf36797eddea1ee0c34a1a9fb643acaba6042a869746ea610fb7c0d895a614",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "santo-entierro",
+    "fichero": "santo-entierro/hoja-informativa-2026.pdf",
+    "url": "https://drive.usercontent.google.com/download?id=1_hovvH7SaKk1XcxKBwSrgxnfyAbbGKbg&export=download&confirm=t",
+    "paginas": 4,
+    "bytes": 5194818,
+    "sha256": "c417467ca54f4b93f37676f4bfe61f707e3ccc48fecca8d2cd2813da9c1cd8e8",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "soledad-de-san-lorenzo",
+    "fichero": "soledad-de-san-lorenzo/2025-02-boletin-132-definitivo.pdf",
+    "url": "https://www.hermandaddelasoledad.org/wp-content/uploads/2025/02/BOLETIN-132-definitivo.pdf",
+    "paginas": 19,
+    "bytes": 7283456,
+    "sha256": "b709e477f4661d2557282a6e9750a849afe480d95c3b9a20c1d8b27fb4703d35",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "soledad-de-san-lorenzo",
+    "fichero": "soledad-de-san-lorenzo/2025-04-soledad.pdf",
+    "url": "https://www.hermandaddelasoledad.org/wp-content/uploads/2025/04/Soledad.pdf",
+    "paginas": 8,
+    "bytes": 496831,
+    "sha256": "282defe1ca08f9fefa702356c1c351a9976da8e08f5c3239ca32c027e4cce598",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "soledad-de-san-lorenzo",
+    "fichero": "soledad-de-san-lorenzo/2026-03-boletin-134-def.pdf",
+    "url": "https://www.hermandaddelasoledad.org/wp-content/uploads/2026/03/BOLETIN-134-DEF.pdf",
+    "paginas": 17,
+    "bytes": 9139605,
+    "sha256": "3cc47d5fd852e1d96071e274ab6a7a65616432c681e97fb59419f3c853045245",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/2024-01-boletin-informativo23.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2024/01/Boletin-Informativo23.pdf",
+    "paginas": 16,
+    "bytes": 13459747,
+    "sha256": "2f6a487c86fd782937ccf10533ae3105238886a06778f52a75daca4adfe581b2",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/2024-08-boletin-informativo-no24.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2024/08/Boletin-Informativo-no24.pdf",
+    "paginas": 7,
+    "bytes": 3463761,
+    "sha256": "189b026826715768e577443f62d3f39b8b49aec5d858e0b832d2ddae89b50f4a",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/2025-01-boletin-informativo25.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2025/01/Boletin-Informativo25.pdf",
+    "paginas": 9,
+    "bytes": 3456552,
+    "sha256": "350e14bd9d0b30c3df4b528c71f6483cc50e5a7d9484e584e60e5ce92ee2c75f",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/2025-08-boletin-informativo-no26.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2025/08/Boletin-Informativo-no26.pdf",
+    "paginas": 8,
+    "bytes": 11162915,
+    "sha256": "5ec68604a470e882ee8b0408862e825de23e8860ad3bba9057bf9c515e3d4a3c",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/2026-01-boletin-informativo-27.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2026/01/Boletin-Informativo-27.pdf",
+    "paginas": 9,
+    "bytes": 2269717,
+    "sha256": "c6e913023e3fc156b97a15a9c0c766a2c8323357f9f4fe706432d2153b5fcc8e",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/anuario-2023-1.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2024/02/Anuario-2023-1.pdf",
+    "paginas": 101,
+    "bytes": 19134956,
+    "sha256": "a535f15d5e4aa10202d3a8057153e2174f72e977d726fef08ccb7cabfa98e035",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "52-54",
+        "tipo": "Balance del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/anuario-2024-2.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2025/03/Anuario%202024-2.pdf",
+    "paginas": 101,
+    "bytes": 25407358,
+    "sha256": "04e134ce1ceb8c907fcbd4c9a829213252548e05f8a13854ff24953cba97b1c9",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "47-48",
+        "tipo": "Balance del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/anuario-2025-2.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2026/02/Anuario%202025-2.pdf",
+    "paginas": 101,
+    "bytes": 29351847,
+    "sha256": "a43d5c7fec519ec2123028372536ee44c3f062bf6fe5b92072eee84cb0d7deaf",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "39-40",
+        "tipo": "Balance del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/ficha-de-la-cofradia-2024.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2024/03/FICHA-DE-LA-COFRADIA-2024.pdf",
+    "paginas": 2,
+    "bytes": 296669,
+    "sha256": "3fd7387df2b9af8b128d2313b2ed775d40a210ff87702e6d1f94abfde401065c",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/ficha-de-la-cofradia-2025-resurreccion-.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2025/04/FICHA-DE-LA-COFRADIA-2025-Resurreccion-.pdf",
+    "paginas": 2,
+    "bytes": 295661,
+    "sha256": "394dc6218d9a32c4ff28683c62243f67caa0468f024cc3cfda756dbcf3854933",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/ficha-de-la-cofradia-2026-1.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2026/03/FICHA-DE-LA-COFRADIA-2026-1.pdf",
+    "paginas": 2,
+    "bytes": 320347,
+    "sha256": "0d136178f7d3cbd69bb0a8fdf927d0db7498129184e6e310e4a837c79e322750",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "la-resurreccion",
+    "fichero": "la-resurreccion/np-agradecimiento-estacion-de-penitencia-2024.pdf",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2024/03/NP-AGRADECIMIENTO-ESTACION-DE-PENITENCIA-2024.pdf",
+    "paginas": 2,
+    "bytes": 295156,
+    "sha256": "9a7b3dfe031697689ca2f4443a36cef9ae26d838a31fc1737848b504e0215344",
+    "texto_extraible": true,
+    "informes": []
+  }
+]
