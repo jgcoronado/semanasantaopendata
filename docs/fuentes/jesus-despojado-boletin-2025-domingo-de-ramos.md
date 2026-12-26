@@ -18,8 +18,8 @@ calculadas aquí.
 | Puerta de San Miguel | 17:37 | 17:24 | -13 | 17:51 | 17:47 | -4 | 18:06 | 17:58 | -8 |
 | Puerta de Palos | 17:59 | 17:40 | -19 | 18:10 | 17:58 | -12 | 18:25 | 18:28 | +3 |
 
-> Las horas oficiales de la Cruz de Guía y la del palio en Palos coinciden con `horarios-2025.json`. El texto dice que el
-> palio acumuló 7 minutos de retraso en Campana y Sierpes, pero su tabla da 9 en Campana y 7 en Sierpes.
+> Coinciden con `horarios-2025.json` las horas oficiales de la Cruz de Guía hasta San Miguel y la del palio en Palos; las
+> demás no están en el repositorio. El texto dice que el palio acumuló 7 minutos de retraso en Campana y Sierpes, pero su tabla da 9 en Campana y 7 en Sierpes.
 
 ## Salida y entrada (p. 20-21 y 23)
 
