@@ -32,6 +32,7 @@ No incorporado a `src/data/`: el boletín da papeletas y nómina, pero **no cuá
 2. El boletín no dice qué suma. No sale de cirios más penitentes (1.063 y 1.120).
 3. **No es un conteo real.** Coincide con papeletas menos simbólicas (1740 − 149 y 1788 − 143), así que
    no descuenta ausencias. El Consejo contó 1.257 personas en 2026 (1.132 nazarenos y penitentes).
+   En 2025, además, la cofradía **no salió** por la lluvia (boletín de mayo de 2025, p. 16-18).
 
 ## Tiempos reales (p. 22-23)
 
