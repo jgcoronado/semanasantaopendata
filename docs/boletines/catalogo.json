@@ -108,8 +108,9 @@
     "informes": [
       {
         "semana_santa": 2025,
-        "paginas_pdf": "62-65",
-        "tipo": "Informe con conteo por tramo y punto"
+        "paginas_pdf": "62-67",
+        "tipo": "Informe con conteo por tramo y punto",
+        "transcrito_en": "docs/fuentes/paz-boletin-2025-estacion-penitencia.md"
       }
     ]
   },
@@ -328,8 +329,9 @@
     "informes": [
       {
         "semana_santa": 2025,
-        "paginas_pdf": "15-16",
-        "tipo": "Crónica del Diputado Mayor"
+        "paginas_pdf": "16-17",
+        "tipo": "Crónica del Diputado Mayor",
+        "transcrito_en": "docs/fuentes/santa-genoveva-boletin-2025-cronica-lunes-santo.md"
       }
     ]
   },
@@ -417,7 +419,8 @@
       {
         "semana_santa": 2026,
         "paginas_pdf": "25",
-        "tipo": "Crónica, con tiempos"
+        "tipo": "Crónica, con tiempos",
+        "nota": "Mismo informe que santa-marta/boletin-santamarta-octubre2026.pdf"
       }
     ]
   },
@@ -2592,8 +2595,10 @@
     "informes": [
       {
         "semana_santa": 2025,
-        "paginas_pdf": "39-40",
-        "tipo": "Balance del Diputado Mayor"
+        "paginas_pdf": "39-42",
+        "tipo": "Balance del Diputado Mayor",
+        "transcrito_en": "docs/fuentes/resurreccion-anuario-2025-estacion-penitencia.md",
+        "nota": "Solo las cifras (pág. 42); el balance (págs. 39-41) está sin transcribir"
       }
     ]
   },

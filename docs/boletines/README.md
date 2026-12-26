@@ -22,13 +22,28 @@ Páginas **del PDF**, no las impresas. Localizados por búsqueda de texto y comp
 leídos enteros ni transcritos. El boletín de un año suele contar la Semana Santa del anterior. Puede haber más en los PDF sin texto
 extraíble (`texto_extraible: false`) o con títulos poco habituales.
 
+### Qué está ya incorporado
+
+Para no extraer dos veces lo mismo (revisado el 26 de diciembre de 2026):
+
+| Semana Santa | Hermandad | Transcripción | En `comparecencia-2025.json` |
+| --- | --- | --- | --- |
+| 2025 | La Paz | `docs/fuentes/paz-boletin-2025-estacion-penitencia.md` | Sí |
+| 2025 | Santa Genoveva | `docs/fuentes/santa-genoveva-boletin-2025-cronica-lunes-santo.md` | Sí |
+| 2025 | La Resurrección | `docs/fuentes/resurreccion-anuario-2025-estacion-penitencia.md` (solo cifras) | Sí |
+| 2025 | El Calvario | `docs/fuentes/calvario-boletin-2025-estacion-penitencia.md` (del boletín en papel) | Sí |
+
+Tampoco hay que volver a extraer lo que ya viene del Consejo: conteo de 2023, 2025 y 2026, horarios e itinerarios
+oficiales de 2025 y 2026, y paso real por Campana y Catedral de 2026. De esos años interesa lo que solo da la hermandad:
+papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidencias. De 2024 no hay nada en el repositorio.
+
 ### Semana Santa 2026 (12 hermandades)
 
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
 | Santa Genoveva | `santa-genoveva/boletin-hdad-genoveva-septiembre-2026.pdf` | 23-24 | Crónica, con adelanto en Campana |
 | Santa Marta | `santa-marta/boletin-santamarta-octubre2026.pdf` | 32-33 | Informe del Diputado Mayor, con horas |
-| Santa Marta | `santa-marta/boletin-santamarta-mayo2026.pdf` | 25 | Crónica, con tiempos |
+| Santa Marta | `santa-marta/boletin-santamarta-mayo2026.pdf` | 25 | Mismo informe que el de octubre |
 | San Gonzalo | `san-gonzalo/agosto-2026.pdf` | 12 | Crónica, con participación |
 | El Museo | `el-museo/museo-junio-2026-1.pdf` | 20-23 | Informe del Diputado Mayor, con tiempos de paso |
 | El Cerro | `el-cerro/2026-boletin-septiembre.pdf` | 12-13 | Crónica |
@@ -45,9 +60,9 @@ extraíble (`texto_extraible: false`) o con títulos poco habituales.
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
 | Jesús Despojado | `jesus-despojado/boletin-sept-2025.pdf` | 20-23 | Artículo del Diputado Mayor |
-| La Paz | `la-paz/boletin-paz-2026-2.pdf` | 62-65 | Informe con conteo por tramo y punto |
+| La Paz | `la-paz/boletin-paz-2026-2.pdf` | 62-67 | **Ya transcrito.** Informe con conteo por tramo y punto |
 | Redención | `redencion/anuario-rocio-del-cielo-2025.pdf` | 95-96 | Crónica |
-| Santa Genoveva | `santa-genoveva/2025-09-para-web.pdf` | 15-16 | Crónica del Diputado Mayor |
+| Santa Genoveva | `santa-genoveva/2025-09-para-web.pdf` | 16-17 | **Ya transcrito.** Crónica del Diputado Mayor |
 | San Gonzalo | `san-gonzalo/enero-2026-3-compressed-compressed.pdf` | 16 | Crónica |
 | El Museo | `el-museo/hoja-mayo-2025-4.pdf` | 16 | Informe del Diputado Mayor |
 | El Cerro | `el-cerro/memoria-anual-2025.pdf` | 7-9 | Crónica en la memoria anual |
@@ -62,7 +77,7 @@ extraíble (`texto_extraible: false`) o con títulos poco habituales.
 | El Valle | `el-valle/coronacion-82-noviembre-2025-web.pdf` | 18-19 | Crónica del Diputado Mayor, con retrasos |
 | El Silencio | `el-silencio/2025-09-silencio-168-web-.pdf` | 33-35 | Informe del Diputado Mayor |
 | San Isidoro | `san-isidoro/boletin-tres-caidas-102.pdf` | 31-32 | Memoria, con desglose del cortejo |
-| La Resurrección | `la-resurreccion/anuario-2025-2.pdf` | 39-40 | Balance del Diputado Mayor |
+| La Resurrección | `la-resurreccion/anuario-2025-2.pdf` | 39-42 | Balance del Diputado Mayor (39-41); cifras (42), **ya transcritas** |
 
 ### Semana Santa 2024 (16 hermandades)
 
