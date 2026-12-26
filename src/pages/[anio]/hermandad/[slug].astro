@@ -360,13 +360,17 @@ const jsonLd = {
     <section class="panel contenedor" id="comparecencia">
       <div class="panel__cab"><h2>De lo anunciado a lo real {anio}</h2></div>
       <p class="descargas-intro">
-        Cuántos cofrades salieron realmente frente a los anunciados, según {etiquetaBaseComp}.
+        {comparecencia.baseNaz != null
+          ? `Cuántos cofrades salieron realmente frente a los anunciados, según ${etiquetaBaseComp}.`
+          : 'Cuántos cofrades salieron, según la hermandad. Su boletín no da los anunciados.'}
       </p>
       <div class="kpis">
-        <div class="kpi">
-          <div class="kpi__num">{comparecencia.baseNaz != null ? fmt(comparecencia.baseNaz) : '—'}</div>
-          <div class="kpi__lbl">Nazarenos anunciados</div>
-        </div>
+        {comparecencia.baseNaz != null && (
+          <div class="kpi">
+            <div class="kpi__num">{fmt(comparecencia.baseNaz)}</div>
+            <div class="kpi__lbl">Nazarenos anunciados</div>
+          </div>
+        )}
         <div class="kpi">
           <div class="kpi__num">{comparecencia.nazarenos.salida != null ? fmt(comparecencia.nazarenos.salida) : '—'}</div>
           <div class="kpi__lbl">Salieron de verdad</div>
@@ -387,7 +391,7 @@ const jsonLd = {
       {(comparecencia.mermaRecorridoNaz != null || comparecencia.pctCompletaron != null || (comparecencia.cortejo && comparecencia.cortejo.salida != null)) && (
         <p class="descargas-intro" style="margin-top:1rem">
           {comparecencia.cortejo && comparecencia.cortejo.salida != null && (
-            <>Cortejo completo: <strong>{fmt(comparecencia.cortejo.salida)}</strong> de {fmt(comparecencia.baseCortejo)} de nómina ({fmtPct(comparecencia.comparecenciaCortejo)}). </>
+            <>Cortejo completo: <strong>{fmt(comparecencia.cortejo.salida)}</strong>{comparecencia.baseCortejo != null && ` de ${fmt(comparecencia.baseCortejo)} de nómina (${fmtPct(comparecencia.comparecenciaCortejo)})`}. </>
           )}
           {comparecencia.mermaRecorridoNaz != null && (
             <>Entre la salida y la entrada al templo <strong class="var neg">se retiró un {fmtPct(Math.abs(comparecencia.mermaRecorridoNaz))}</strong> de los nazarenos. </>

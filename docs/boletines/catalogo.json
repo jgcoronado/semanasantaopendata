@@ -480,7 +480,8 @@
       {
         "semana_santa": 2026,
         "paginas_pdf": "12",
-        "tipo": "Crónica, con participación"
+        "tipo": "Crónica, con participación",
+        "transcrito_en": "docs/fuentes/san-gonzalo-boletin-2026-lunes-santo.md"
       }
     ]
   },
@@ -496,7 +497,8 @@
       {
         "semana_santa": 2025,
         "paginas_pdf": "16",
-        "tipo": "Crónica"
+        "tipo": "Crónica",
+        "transcrito_en": "docs/fuentes/san-gonzalo-boletin-2025-lunes-santo.md"
       }
     ]
   },
@@ -806,8 +808,9 @@
     "informes": [
       {
         "semana_santa": 2025,
-        "paginas_pdf": "16-20",
-        "tipo": "Informe del Diputado Mayor"
+        "paginas_pdf": "16-21",
+        "tipo": "Informe del Diputado Mayor",
+        "transcrito_en": "docs/fuentes/san-benito-boletin-2025-martes-santo.md"
       }
     ]
   },
@@ -832,8 +835,9 @@
     "informes": [
       {
         "semana_santa": 2026,
-        "paginas_pdf": "12-13",
-        "tipo": "Informe del Diputado Mayor"
+        "paginas_pdf": "12-17",
+        "tipo": "Informe del Diputado Mayor",
+        "transcrito_en": "docs/fuentes/san-benito-boletin-2026-martes-santo.md"
       }
     ]
   },
@@ -2110,8 +2114,9 @@
     "informes": [
       {
         "semana_santa": 2023,
-        "paginas_pdf": "59",
-        "tipo": "Informe del Diputado Mayor"
+        "paginas_pdf": "59-61",
+        "tipo": "Informe del Diputado Mayor",
+        "transcrito_en": "docs/fuentes/soledad-san-buenaventura-boletin-2023-viernes-santo.md"
       }
     ]
   },
@@ -2146,8 +2151,9 @@
     "informes": [
       {
         "semana_santa": 2023,
-        "paginas_pdf": "46",
-        "tipo": "Memoria, con papeletas"
+        "paginas_pdf": "44-46",
+        "tipo": "Memoria, con papeletas",
+        "transcrito_en": "docs/fuentes/san-isidoro-boletin-2023-viernes-santo.md"
       }
     ]
   },
@@ -2178,8 +2184,9 @@
     "informes": [
       {
         "semana_santa": 2025,
-        "paginas_pdf": "31-32",
-        "tipo": "Memoria, con desglose del cortejo"
+        "paginas_pdf": "31-33",
+        "tipo": "Memoria, con desglose del cortejo",
+        "transcrito_en": "docs/fuentes/san-isidoro-boletin-2025-viernes-santo.md"
       }
     ]
   },
@@ -2566,8 +2573,9 @@
     "informes": [
       {
         "semana_santa": 2023,
-        "paginas_pdf": "52-54",
-        "tipo": "Balance del Diputado Mayor"
+        "paginas_pdf": "52-55",
+        "tipo": "Balance del Diputado Mayor",
+        "transcrito_en": "docs/fuentes/resurreccion-anuario-2023-estacion-penitencia.md"
       }
     ]
   },

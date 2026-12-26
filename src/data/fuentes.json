@@ -63,6 +63,78 @@
     "descripcion": "Crónica del Lunes Santo 2025 del Diputado Mayor de Gobierno (D. José María Carmona Márquez): papeletas, cuerpo de nazarenos y refugio por lluvia en la Universidad. Páginas 30-33."
   },
   {
+    "id": "boletin-san-gonzalo-2026",
+    "nombre": "Hermandad de San Gonzalo — Hoja informativa (agosto 2026)",
+    "nombre_corto": "Boletín de San Gonzalo",
+    "tipo": "hermandad",
+    "url": "https://www.hermandaddesangonzalo.es/wp-content/uploads/2026/07/Agosto-2026.pdf",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Crónica del Lunes Santo 2026 del Diputado Mayor de Gobierno (D. Raúl Delgado Torres): participación y horas de entrada. Página 12."
+  },
+  {
+    "id": "boletin-san-benito-2026",
+    "nombre": "Hermandad de San Benito — Boletín n.º 92 (octubre 2026)",
+    "nombre_corto": "Boletín de San Benito",
+    "tipo": "hermandad",
+    "url": "https://hermandaddesanbenito.net/wp-content/uploads/2026/09/SBenitoIII-92-10-2026-2.pdf",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Informe de la Estación de Penitencia 2026 del Diputado Mayor de Gobierno (D. Luis Miguel Lara Heredia): composición del cortejo y retrasos. Páginas 10-15."
+  },
+  {
+    "id": "boletin-san-gonzalo-2025",
+    "nombre": "Hermandad de San Gonzalo — Hoja informativa (enero 2026)",
+    "nombre_corto": "Boletín de San Gonzalo",
+    "tipo": "hermandad",
+    "url": "https://www.hermandaddesangonzalo.es/wp-content/uploads/2026/01/Enero-2026-3_compressed_compressed.pdf",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Crónica del Lunes Santo 2025 del Diputado Mayor de Gobierno (D. Raúl Delgado Torres): participación, horas de salida y refugio en la Catedral. Página 16."
+  },
+  {
+    "id": "boletin-san-benito-2025",
+    "nombre": "Hermandad de San Benito — Boletín n.º 90 (octubre 2025)",
+    "nombre_corto": "Boletín de San Benito",
+    "tipo": "hermandad",
+    "url": "https://hermandaddesanbenito.net/wp-content/uploads/2025/09/SBenitoIII-90-10-2025.pdf",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Informe de la Estación de Penitencia 2025 del Diputado Mayor de Gobierno (D. Luis Miguel Lara Heredia): composición del cortejo y adelantos. Páginas 14-19."
+  },
+  {
+    "id": "boletin-san-isidoro-2025",
+    "nombre": "Hermandad de San Isidoro — Boletín 'Tres Caídas' n.º 102 (Cuaresma 2026)",
+    "nombre_corto": "Boletín de San Isidoro",
+    "tipo": "hermandad",
+    "url": "https://drive.usercontent.google.com/download?id=1hMRPydavos8mFjcCZ6FgmF0t6kGqVcG3&export=download&confirm=t",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Memoria del Viernes Santo 2025: papeletas por puesto, bajas contadas en el templo y nazarenos que salieron. Páginas 31-33."
+  },
+  {
+    "id": "boletin-san-isidoro-2023",
+    "nombre": "Hermandad de San Isidoro — Boletín 'Tres Caídas' n.º 100 (Cuaresma 2024)",
+    "nombre_corto": "Boletín de San Isidoro",
+    "tipo": "hermandad",
+    "url": "https://drive.usercontent.google.com/download?id=1ecVrovKZyx84cuz00eXDwlMBmoVgSh_T&export=download&confirm=t",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Memoria del Viernes Santo 2023: papeletas por puesto, bajas contadas en el templo y nazarenos que salieron. Páginas 44-46."
+  },
+  {
+    "id": "boletin-soledad-san-buenaventura-2023",
+    "nombre": "Hermandad de la Soledad de San Buenaventura — Boletín n.º 153 (Cuaresma 2024)",
+    "nombre_corto": "Boletín de la Soledad de San Buenaventura",
+    "tipo": "hermandad",
+    "url": "https://soledadsanbuenaventura.com/wp-content/uploads/2025/11/2024.pdf",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Informe del Viernes Santo 2023 del Diputado Mayor de Gobierno (D. Álvaro Rodríguez Dobarganes): composición del cortejo y puntualidad. Páginas 59-61."
+  },
+  {
+    "id": "anuario-resurreccion-2023",
+    "nombre": "Hermandad de la Resurrección — Anuario 2023",
+    "nombre_corto": "Anuario de la Resurrección",
+    "tipo": "hermandad",
+    "url": "https://www.hermandaddelaresurreccion.com/wp-content/uploads/2024/02/Anuario-2023-1.pdf",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Balance y cifras de la Estación de Penitencia 2023 del Diputado Mayor de Gobierno (D. Mario Daza Olaya): papeletas, presentados y ausencias por tramo. Páginas 102-109."
+  },
+  {
     "id": "consejo-nazarenos-2026",
     "nombre": "Consejo General de Hermandades y Cofradías de Sevilla",
     "nombre_corto": "Consejo de Hermandades",

@@ -30,10 +30,18 @@ Para no extraer dos veces lo mismo (revisado el 26 de diciembre de 2026):
 | --- | --- | --- | --- |
 | 2026 | El Museo | `docs/fuentes/museo-boletin-2026-lunes-santo.md` | No: no da los que salieron |
 | 2026 | Santa Marta | `docs/fuentes/santa-marta-boletin-2026-lunes-santo.md` | No: no separa los nazarenos |
+| 2026 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2026-lunes-santo.md` | Sí |
+| 2026 | San Benito | `docs/fuentes/san-benito-boletin-2026-martes-santo.md` | Sí |
+| 2025 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2025-lunes-santo.md` | Sí |
+| 2025 | San Benito | `docs/fuentes/san-benito-boletin-2025-martes-santo.md` | Sí |
+| 2025 | San Isidoro | `docs/fuentes/san-isidoro-boletin-2025-viernes-santo.md` | Sí |
 | 2025 | La Paz | `docs/fuentes/paz-boletin-2025-estacion-penitencia.md` | Sí |
 | 2025 | Santa Genoveva | `docs/fuentes/santa-genoveva-boletin-2025-cronica-lunes-santo.md` | Sí |
 | 2025 | La Resurrección | `docs/fuentes/resurreccion-anuario-2025-estacion-penitencia.md` (solo cifras) | Sí |
 | 2025 | El Calvario | `docs/fuentes/calvario-boletin-2025-estacion-penitencia.md` (del boletín en papel) | Sí |
+| 2023 | San Isidoro | `docs/fuentes/san-isidoro-boletin-2023-viernes-santo.md` | Sí |
+| 2023 | Soledad de San Buenaventura | `docs/fuentes/soledad-san-buenaventura-boletin-2023-viernes-santo.md` | Sí |
+| 2023 | La Resurrección | `docs/fuentes/resurreccion-anuario-2023-estacion-penitencia.md` | Sí |
 | 2023 | La Paz | `docs/fuentes/paz-boletin-2023-estacion-penitencia.md` | Sí |
 
 Tampoco hay que volver a extraer lo que ya viene del Consejo: conteo de 2023, 2025 y 2026, horarios e itinerarios
@@ -47,10 +55,10 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | Santa Genoveva | `santa-genoveva/boletin-hdad-genoveva-septiembre-2026.pdf` | 23-24 | Crónica, con adelanto en Campana |
 | Santa Marta | `santa-marta/boletin-santamarta-octubre2026.pdf` | 32-33 | **Ya transcrito.** Informe del Diputado Mayor, con horas |
 | Santa Marta | `santa-marta/boletin-santamarta-mayo2026.pdf` | 24-25 | Mismo informe que el de octubre |
-| San Gonzalo | `san-gonzalo/agosto-2026.pdf` | 12 | Crónica, con participación |
+| San Gonzalo | `san-gonzalo/agosto-2026.pdf` | 12 | **Ya transcrito.** Crónica, con participación |
 | El Museo | `el-museo/museo-junio-2026-1.pdf` | 19-24 | **Ya transcrito.** Informe del Diputado Mayor, con tiempos de paso |
 | El Cerro | `el-cerro/2026-boletin-septiembre.pdf` | 12-13 | Crónica |
-| San Benito | `san-benito/sbenitoiii-92-10-2026-2.pdf` | 12-13 | Informe del Diputado Mayor |
+| San Benito | `san-benito/sbenitoiii-92-10-2026-2.pdf` | 12-17 | **Ya transcrito.** Informe del Diputado Mayor |
 | Dulce Nombre | `dulce-nombre/boletindnsep2026.pdf` | 8-9 | Artículo, con tiempos |
 | Santa Cruz | `santa-cruz/2026-08-santa-cruz-boletin-111.pdf` | 28-30 | Crónica, con horas |
 | El Baratillo | `el-baratillo/2026-11-hoja-baratillo-para-web.pdf` | 13 | Artículo del Diputado Mayor |
@@ -66,10 +74,10 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | La Paz | `la-paz/boletin-paz-2026-2.pdf` | 62-67 | **Ya transcrito.** Informe con conteo por tramo y punto |
 | Redención | `redencion/anuario-rocio-del-cielo-2025.pdf` | 95-96 | Crónica |
 | Santa Genoveva | `santa-genoveva/2025-09-para-web.pdf` | 16-17 | **Ya transcrito.** Crónica del Diputado Mayor |
-| San Gonzalo | `san-gonzalo/enero-2026-3-compressed-compressed.pdf` | 16 | Crónica |
+| San Gonzalo | `san-gonzalo/enero-2026-3-compressed-compressed.pdf` | 16 | **Ya transcrito.** Crónica |
 | El Museo | `el-museo/hoja-mayo-2025-4.pdf` | 16 | Informe del Diputado Mayor |
 | El Cerro | `el-cerro/memoria-anual-2025.pdf` | 7-9 | Crónica en la memoria anual |
-| San Benito | `san-benito/sbenitoiii-90-10-2025.pdf` | 16-20 | Informe del Diputado Mayor |
+| San Benito | `san-benito/sbenitoiii-90-10-2025.pdf` | 16-21 | **Ya transcrito.** Informe del Diputado Mayor |
 | Dulce Nombre | `dulce-nombre/boletin-dn-sep-2025.pdf` | 8-9 | Artículo del Diputado Mayor |
 | Los Javieres | `los-javieres/anuario-javieres-2026-revision-comprimido.pdf` | 27 | Crónica |
 | Santa Cruz | `santa-cruz/2025-09-santa-cruz-boletin-109.pdf` | 24-26 | Crónica |
@@ -79,7 +87,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | Siete Palabras | `siete-palabras/septiembre-2025.pdf` | 8 | Noticia |
 | El Valle | `el-valle/coronacion-82-noviembre-2025-web.pdf` | 18-19 | Crónica del Diputado Mayor, con retrasos |
 | El Silencio | `el-silencio/2025-09-silencio-168-web-.pdf` | 33-35 | Informe del Diputado Mayor |
-| San Isidoro | `san-isidoro/boletin-tres-caidas-102.pdf` | 31-32 | Memoria, con desglose del cortejo |
+| San Isidoro | `san-isidoro/boletin-tres-caidas-102.pdf` | 31-33 | **Ya transcrito.** Memoria, con desglose del cortejo |
 | La Resurrección | `la-resurreccion/anuario-2025-2.pdf` | 39-42 | Balance del Diputado Mayor (39-41); cifras (42), **ya transcritas** |
 
 ### Semana Santa 2024 (16 hermandades)
@@ -114,9 +122,9 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | El Carmen Doloroso | `el-carmen-doloroso/memoria2023.pdf` | 10-12 | Crónica en la memoria anual |
 | La Exaltación | `la-exaltacion/memorias-2023-definitivas.pdf` | 18-19 | Memoria anual |
 | El Gran Poder | `el-gran-poder/gpanuario2023-web-1.pdf` | 25-28 | Informe del Diputado Mayor, con papeletas |
-| Soledad de San Buenaventura | `soledad-de-san-buenaventura/2025-11-2024.pdf` | 59 | Informe del Diputado Mayor |
-| San Isidoro | `san-isidoro/boletin-tres-caidas-100.pdf` | 46 | Memoria, con papeletas |
-| La Resurrección | `la-resurreccion/anuario-2023-1.pdf` | 52-54 | Balance del Diputado Mayor |
+| Soledad de San Buenaventura | `soledad-de-san-buenaventura/2025-11-2024.pdf` | 59-61 | **Ya transcrito.** Informe del Diputado Mayor |
+| San Isidoro | `san-isidoro/boletin-tres-caidas-100.pdf` | 44-46 | **Ya transcrito.** Memoria, con papeletas |
+| La Resurrección | `la-resurreccion/anuario-2023-1.pdf` | 52-55 | **Ya transcrito.** Balance del Diputado Mayor |
 
 ## Directorio y cobertura
 
