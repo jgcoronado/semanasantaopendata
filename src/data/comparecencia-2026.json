@@ -1,0 +1,28 @@
+[
+  {
+    "idHdad": 14,
+    "fuente_id": "boletin-san-gonzalo-2026",
+    "paginas": "12",
+    "papeletas": null,
+    "simbolicas": null,
+    "nazarenos": { "nomina": null, "salida": 2968, "carreraOficial": null, "entrada": null },
+    "cortejo": { "nomina": null, "salida": 3321, "entrada": null },
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "Hermanos que vistieron la túnica nazarena. El boletín no da papeletas ni nómina, ni aclara si la cifra es un recuento o la lista de la cofradía."
+  },
+  {
+    "idHdad": 22,
+    "fuente_id": "boletin-san-benito-2026",
+    "paginas": "10-15",
+    "papeletas": null,
+    "simbolicas": null,
+    "nazarenos": { "nomina": null, "salida": 2302, "carreraOficial": null, "entrada": null },
+    "cortejo": { "nomina": null, "salida": 3327, "entrada": null },
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "Hermanos vestidos de nazareno, incluidas 303 varitas infantiles. El boletín no da papeletas ni nómina, ni aclara si la cifra es un recuento o la lista de la cofradía."
+  }
+]
