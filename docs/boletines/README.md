@@ -26,12 +26,15 @@ extraíble (`texto_extraible: false`) o con títulos poco habituales.
 
 Para no extraer dos veces lo mismo (revisado el 26 de diciembre de 2026):
 
-| Semana Santa | Hermandad | Transcripción | En `comparecencia-2025.json` |
+| Semana Santa | Hermandad | Transcripción | En `comparecencia-AAAA.json` |
 | --- | --- | --- | --- |
+| 2026 | El Museo | `docs/fuentes/museo-boletin-2026-lunes-santo.md` | No: no da los que salieron |
+| 2026 | Santa Marta | `docs/fuentes/santa-marta-boletin-2026-lunes-santo.md` | No: no separa los nazarenos |
 | 2025 | La Paz | `docs/fuentes/paz-boletin-2025-estacion-penitencia.md` | Sí |
 | 2025 | Santa Genoveva | `docs/fuentes/santa-genoveva-boletin-2025-cronica-lunes-santo.md` | Sí |
 | 2025 | La Resurrección | `docs/fuentes/resurreccion-anuario-2025-estacion-penitencia.md` (solo cifras) | Sí |
 | 2025 | El Calvario | `docs/fuentes/calvario-boletin-2025-estacion-penitencia.md` (del boletín en papel) | Sí |
+| 2023 | La Paz | `docs/fuentes/paz-boletin-2023-estacion-penitencia.md` | Sí |
 
 Tampoco hay que volver a extraer lo que ya viene del Consejo: conteo de 2023, 2025 y 2026, horarios e itinerarios
 oficiales de 2025 y 2026, y paso real por Campana y Catedral de 2026. De esos años interesa lo que solo da la hermandad:
@@ -42,10 +45,10 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
 | Santa Genoveva | `santa-genoveva/boletin-hdad-genoveva-septiembre-2026.pdf` | 23-24 | Crónica, con adelanto en Campana |
-| Santa Marta | `santa-marta/boletin-santamarta-octubre2026.pdf` | 32-33 | Informe del Diputado Mayor, con horas |
-| Santa Marta | `santa-marta/boletin-santamarta-mayo2026.pdf` | 25 | Mismo informe que el de octubre |
+| Santa Marta | `santa-marta/boletin-santamarta-octubre2026.pdf` | 32-33 | **Ya transcrito.** Informe del Diputado Mayor, con horas |
+| Santa Marta | `santa-marta/boletin-santamarta-mayo2026.pdf` | 24-25 | Mismo informe que el de octubre |
 | San Gonzalo | `san-gonzalo/agosto-2026.pdf` | 12 | Crónica, con participación |
-| El Museo | `el-museo/museo-junio-2026-1.pdf` | 20-23 | Informe del Diputado Mayor, con tiempos de paso |
+| El Museo | `el-museo/museo-junio-2026-1.pdf` | 19-24 | **Ya transcrito.** Informe del Diputado Mayor, con tiempos de paso |
 | El Cerro | `el-cerro/2026-boletin-septiembre.pdf` | 12-13 | Crónica |
 | San Benito | `san-benito/sbenitoiii-92-10-2026-2.pdf` | 12-13 | Informe del Diputado Mayor |
 | Dulce Nombre | `dulce-nombre/boletindnsep2026.pdf` | 8-9 | Artículo, con tiempos |
@@ -105,7 +108,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
-| La Paz | `la-paz/2024-01-febrero-200501-boletin.pdf` | 47-48 | Informe con conteo por tramo |
+| La Paz | `la-paz/2024-01-febrero-200501-boletin.pdf` | 47-49 | **Ya transcrito.** Informe con conteo por tramo |
 | Vera-Cruz | `vera-cruz/vera-cruz-2024-web.pdf` | 25 | Crónica |
 | Los Estudiantes | `los-estudiantes/estudiantes-2024-final-redes-comprimido.pdf` | 125-128 | Crónica |
 | El Carmen Doloroso | `el-carmen-doloroso/memoria2023.pdf` | 10-12 | Crónica en la memoria anual |

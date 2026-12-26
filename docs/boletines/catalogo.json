@@ -92,8 +92,9 @@
     "informes": [
       {
         "semana_santa": 2023,
-        "paginas_pdf": "47-48",
-        "tipo": "Informe con conteo por tramo"
+        "paginas_pdf": "47-49",
+        "tipo": "Informe con conteo por tramo",
+        "transcrito_en": "docs/fuentes/paz-boletin-2023-estacion-penitencia.md"
       }
     ]
   },
@@ -418,7 +419,7 @@
     "informes": [
       {
         "semana_santa": 2026,
-        "paginas_pdf": "25",
+        "paginas_pdf": "24-25",
         "tipo": "Crónica, con tiempos",
         "nota": "Mismo informe que santa-marta/boletin-santamarta-octubre2026.pdf"
       }
@@ -436,7 +437,8 @@
       {
         "semana_santa": 2026,
         "paginas_pdf": "32-33",
-        "tipo": "Informe del Diputado Mayor, con horas"
+        "tipo": "Informe del Diputado Mayor, con horas",
+        "transcrito_en": "docs/fuentes/santa-marta-boletin-2026-lunes-santo.md"
       }
     ]
   },
@@ -667,8 +669,9 @@
     "informes": [
       {
         "semana_santa": 2026,
-        "paginas_pdf": "20-23",
-        "tipo": "Informe del Diputado Mayor, con tiempos de paso"
+        "paginas_pdf": "19-24",
+        "tipo": "Informe del Diputado Mayor, con tiempos de paso",
+        "transcrito_en": "docs/fuentes/museo-boletin-2026-lunes-santo.md"
       }
     ]
   },

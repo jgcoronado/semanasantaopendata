@@ -1,0 +1,37 @@
+[
+  {
+    "idHdad": 5,
+    "fuente_id": "boletin-paz-2023",
+    "paginas": "47-49",
+    "papeletas": 2359,
+    "simbolicas": null,
+    "nazarenos": { "nomina": 2359, "salida": 2107, "carreraOficial": 1939, "entrada": 1749 },
+    "cortejo": null,
+    "noRetomaron": null,
+    "recorrido": [
+      { "punto": "papeletas", "etiqueta": "Papeletas", "n": 2359 },
+      { "punto": "salida",    "etiqueta": "Salida",    "n": 2107 },
+      { "punto": "campana",   "etiqueta": "Campana",   "n": 1939 },
+      { "punto": "plaza",     "etiqueta": "Plaza S. Francisco", "n": 1916 },
+      { "punto": "catedral",  "etiqueta": "Catedral",  "n": 1911 },
+      { "punto": "entrada",   "etiqueta": "Entrada",   "n": 1749 }
+    ],
+    "cristoVirgen": {
+      "cristo": [
+        { "punto": "salida",    "etiqueta": "Salida",    "n": 907 },
+        { "punto": "campana",   "etiqueta": "Campana",   "n": 839 },
+        { "punto": "plaza",     "etiqueta": "Plaza S. Francisco", "n": 825 },
+        { "punto": "catedral",  "etiqueta": "Catedral",  "n": 824 },
+        { "punto": "entrada",   "etiqueta": "Entrada",   "n": 780 }
+      ],
+      "virgen": [
+        { "punto": "salida",    "etiqueta": "Salida",    "n": 1200 },
+        { "punto": "campana",   "etiqueta": "Campana",   "n": 1100 },
+        { "punto": "plaza",     "etiqueta": "Plaza S. Francisco", "n": 1091 },
+        { "punto": "catedral",  "etiqueta": "Catedral",  "n": 1087 },
+        { "punto": "entrada",   "etiqueta": "Entrada",   "n": 969 }
+      ]
+    },
+    "nota": "El boletín toma las papeletas (2.359) como 100 % de la lista de la cofradía. La hermandad contó 1.939 nazarenos en Campana, más que el Consejo; el boletín no explica la diferencia."
+  }
+]

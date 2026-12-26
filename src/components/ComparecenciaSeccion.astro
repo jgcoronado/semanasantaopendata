@@ -8,9 +8,9 @@ import { colorDia, altoFilas } from '../lib/graficas-comun.js';
 const { registros, anio } = Astro.props;
 
 
-// Comparecencia media (solo hermandades con el dato)
+// Comparecencia media (solo hermandades con el dato; con una sola no hay media que dar)
 const conComparecencia = registros.filter((r) => r.comparecenciaNaz != null);
-const comparecenciaMedia = conComparecencia.length
+const comparecenciaMedia = conComparecencia.length > 1
   ? conComparecencia.reduce((s, r) => s + r.comparecenciaNaz, 0) / conComparecencia.length
   : null;
 
@@ -34,7 +34,7 @@ const datosCliente = {
   <div class="panel__cab">
     <h2>De lo anunciado a lo real</h2>
     <div class="panel__cab-meta">
-      <span class="kpi-mini"><strong>{fmt(registros.length)}</strong> hermandades con dato</span>
+      <span class="kpi-mini"><strong>{fmt(registros.length)}</strong> {registros.length === 1 ? 'hermandad' : 'hermandades'} con dato</span>
       {comparecenciaMedia != null && (
         <span class="kpi-mini">comparecencia media <strong>{fmtPct(comparecenciaMedia)}</strong></span>
       )}

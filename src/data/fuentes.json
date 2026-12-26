@@ -27,6 +27,15 @@
     "descripcion": "Informe del Domingo de Ramos 2025 del Diputado Mayor de Gobierno (D. Daniel Laffitte Puch), con el conteo de nazarenos a la salida, Carrera Oficial y entrada. Páginas 62-67."
   },
   {
+    "id": "boletin-paz-2023",
+    "nombre": "Hermandad de la Paz — Boletín informativo (febrero 2024)",
+    "nombre_corto": "Boletín de la Paz",
+    "tipo": "hermandad",
+    "url": "https://www.hermandaddelapaz.org/wp-content/uploads/2025/02/2024_01_Febrero_200501_Boletin.pdf",
+    "fecha_consulta": "2026-12-26",
+    "descripcion": "Informe del Domingo de Ramos 2023 del Diputado Mayor de Gobierno (D. Daniel Laffitte Puch), con el conteo de nazarenos a la salida, Carrera Oficial y entrada. Páginas 47-49."
+  },
+  {
     "id": "boletin-calvario-2025",
     "nombre": "Hermandad del Calvario — Boletín 'Calvario' (noviembre 2025)",
     "nombre_corto": "Boletín del Calvario",
