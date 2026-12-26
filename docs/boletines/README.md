@@ -30,8 +30,10 @@ Para no extraer dos veces lo mismo (revisado el 26 de diciembre de 2026):
 | --- | --- | --- | --- |
 | 2026 | El Museo | `docs/fuentes/museo-boletin-2026-lunes-santo.md` | No: no da los que salieron |
 | 2026 | Santa Marta | `docs/fuentes/santa-marta-boletin-2026-lunes-santo.md` | No: no separa los nazarenos |
+| 2026 | El Cerro | `docs/fuentes/cerro-boletin-2026-martes-santo.md` | No: no da los que salieron |
 | 2026 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2026-lunes-santo.md` | Sí |
 | 2026 | San Benito | `docs/fuentes/san-benito-boletin-2026-martes-santo.md` | Sí |
+| 2025 | Jesús Despojado | `docs/fuentes/jesus-despojado-boletin-2025-domingo-de-ramos.md` | No: no da los que salieron |
 | 2025 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2025-lunes-santo.md` | Sí |
 | 2025 | San Benito | `docs/fuentes/san-benito-boletin-2025-martes-santo.md` | Sí |
 | 2025 | San Isidoro | `docs/fuentes/san-isidoro-boletin-2025-viernes-santo.md` | Sí |
@@ -39,6 +41,7 @@ Para no extraer dos veces lo mismo (revisado el 26 de diciembre de 2026):
 | 2025 | Santa Genoveva | `docs/fuentes/santa-genoveva-boletin-2025-cronica-lunes-santo.md` | Sí |
 | 2025 | La Resurrección | `docs/fuentes/resurreccion-anuario-2025-estacion-penitencia.md` (solo cifras) | Sí |
 | 2025 | El Calvario | `docs/fuentes/calvario-boletin-2025-estacion-penitencia.md` (del boletín en papel) | Sí |
+| 2023 | El Carmen Doloroso | `docs/fuentes/carmen-doloroso-memoria-2023-miercoles-santo.md` | No: no da los que salieron |
 | 2023 | San Isidoro | `docs/fuentes/san-isidoro-boletin-2023-viernes-santo.md` | Sí |
 | 2023 | Soledad de San Buenaventura | `docs/fuentes/soledad-san-buenaventura-boletin-2023-viernes-santo.md` | Sí |
 | 2023 | La Resurrección | `docs/fuentes/resurreccion-anuario-2023-estacion-penitencia.md` | Sí |
@@ -57,7 +60,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | Santa Marta | `santa-marta/boletin-santamarta-mayo2026.pdf` | 24-25 | Mismo informe que el de octubre |
 | San Gonzalo | `san-gonzalo/agosto-2026.pdf` | 12 | **Ya transcrito.** Crónica, con participación |
 | El Museo | `el-museo/museo-junio-2026-1.pdf` | 19-24 | **Ya transcrito.** Informe del Diputado Mayor, con tiempos de paso |
-| El Cerro | `el-cerro/2026-boletin-septiembre.pdf` | 12-13 | Crónica |
+| El Cerro | `el-cerro/2026-boletin-septiembre.pdf` | 12-15 | **Ya transcrito.** Crónica |
 | San Benito | `san-benito/sbenitoiii-92-10-2026-2.pdf` | 12-17 | **Ya transcrito.** Informe del Diputado Mayor |
 | Dulce Nombre | `dulce-nombre/boletindnsep2026.pdf` | 8-9 | Artículo, con tiempos |
 | Santa Cruz | `santa-cruz/2026-08-santa-cruz-boletin-111.pdf` | 28-30 | Crónica, con horas |
@@ -70,7 +73,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
-| Jesús Despojado | `jesus-despojado/boletin-sept-2025.pdf` | 20-23 | Artículo del Diputado Mayor |
+| Jesús Despojado | `jesus-despojado/boletin-sept-2025.pdf` | 20-25 | **Ya transcrito.** Artículo del Diputado Mayor |
 | La Paz | `la-paz/boletin-paz-2026-2.pdf` | 62-67 | **Ya transcrito.** Informe con conteo por tramo y punto |
 | Redención | `redencion/anuario-rocio-del-cielo-2025.pdf` | 95-96 | Crónica |
 | Santa Genoveva | `santa-genoveva/2025-09-para-web.pdf` | 16-17 | **Ya transcrito.** Crónica del Diputado Mayor |
@@ -119,7 +122,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | La Paz | `la-paz/2024-01-febrero-200501-boletin.pdf` | 47-49 | **Ya transcrito.** Informe con conteo por tramo |
 | Vera-Cruz | `vera-cruz/vera-cruz-2024-web.pdf` | 25 | Crónica |
 | Los Estudiantes | `los-estudiantes/estudiantes-2024-final-redes-comprimido.pdf` | 125-128 | Crónica |
-| El Carmen Doloroso | `el-carmen-doloroso/memoria2023.pdf` | 10-12 | Crónica en la memoria anual |
+| El Carmen Doloroso | `el-carmen-doloroso/memoria2023.pdf` | 8-13 | **Ya transcrito.** Crónica en la memoria anual |
 | La Exaltación | `la-exaltacion/memorias-2023-definitivas.pdf` | 18-19 | Memoria anual |
 | El Gran Poder | `el-gran-poder/gpanuario2023-web-1.pdf` | 25-28 | Informe del Diputado Mayor, con papeletas |
 | Soledad de San Buenaventura | `soledad-de-san-buenaventura/2025-11-2024.pdf` | 59-61 | **Ya transcrito.** Informe del Diputado Mayor |

@@ -56,8 +56,9 @@
     "informes": [
       {
         "semana_santa": 2025,
-        "paginas_pdf": "20-23",
-        "tipo": "Artículo del Diputado Mayor"
+        "paginas_pdf": "20-25",
+        "tipo": "Artículo del Diputado Mayor",
+        "transcrito_en": "docs/fuentes/jesus-despojado-boletin-2025-domingo-de-ramos.md"
       }
     ]
   },
@@ -688,8 +689,9 @@
     "informes": [
       {
         "semana_santa": 2026,
-        "paginas_pdf": "12-13",
-        "tipo": "Crónica"
+        "paginas_pdf": "12-15",
+        "tipo": "Crónica",
+        "transcrito_en": "docs/fuentes/cerro-boletin-2026-martes-santo.md"
       }
     ]
   },
@@ -1136,8 +1138,9 @@
     "informes": [
       {
         "semana_santa": 2023,
-        "paginas_pdf": "10-12",
-        "tipo": "Crónica en la memoria anual"
+        "paginas_pdf": "8-13",
+        "tipo": "Crónica en la memoria anual",
+        "transcrito_en": "docs/fuentes/carmen-doloroso-memoria-2023-miercoles-santo.md"
       }
     ]
   },
