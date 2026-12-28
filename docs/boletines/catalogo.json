@@ -2197,7 +2197,8 @@
         "semana_santa": 2023,
         "paginas_pdf": "34-37",
         "tipo": "Informe del Celador General, con nómina y horas",
-        "nota": "Sigue el informe del Santo Entierro Grande 2023 (págs. 37-39)"
+        "nota": "Sigue el informe del Santo Entierro Grande 2023 (págs. 37-39)",
+        "transcrito_en": "docs/fuentes/calvario-boletin-2023-madruga.md"
       }
     ]
   },
@@ -2266,7 +2267,8 @@
       {
         "semana_santa": 2026,
         "paginas_pdf": "32-36",
-        "tipo": "Informe del Celador General, con nómina y horas"
+        "tipo": "Informe del Celador General, con nómina y horas",
+        "transcrito_en": "docs/fuentes/calvario-boletin-2026-madruga.md"
       }
     ]
   },

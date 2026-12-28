@@ -25,7 +25,7 @@ extraíble (`texto_extraible: false`) o con títulos poco habituales.
 
 ### Qué está ya incorporado
 
-Para no extraer dos veces lo mismo (revisado el 26 de diciembre de 2026):
+Para no extraer dos veces lo mismo (revisado el 28 de diciembre de 2026):
 
 | Semana Santa | Hermandad | Transcripción | En `comparecencia-AAAA.json` |
 | --- | --- | --- | --- |
@@ -34,6 +34,7 @@ Para no extraer dos veces lo mismo (revisado el 26 de diciembre de 2026):
 | 2026 | El Cerro | `docs/fuentes/cerro-boletin-2026-martes-santo.md` | No: no da los que salieron |
 | 2026 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2026-lunes-santo.md` | Sí |
 | 2026 | San Benito | `docs/fuentes/san-benito-boletin-2026-martes-santo.md` | Sí |
+| 2026 | El Calvario | `docs/fuentes/calvario-boletin-2026-madruga.md` | No: pendiente de incorporar |
 | 2025 | Jesús Despojado | `docs/fuentes/jesus-despojado-boletin-2025-domingo-de-ramos.md` | No: no da los que salieron |
 | 2025 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2025-lunes-santo.md` | Sí |
 | 2025 | San Benito | `docs/fuentes/san-benito-boletin-2025-martes-santo.md` | Sí |
@@ -47,6 +48,7 @@ Para no extraer dos veces lo mismo (revisado el 26 de diciembre de 2026):
 | 2023 | Soledad de San Buenaventura | `docs/fuentes/soledad-san-buenaventura-boletin-2023-viernes-santo.md` | Sí |
 | 2023 | La Resurrección | `docs/fuentes/resurreccion-anuario-2023-estacion-penitencia.md` | Sí |
 | 2023 | La Paz | `docs/fuentes/paz-boletin-2023-estacion-penitencia.md` | Sí |
+| 2023 | El Calvario | `docs/fuentes/calvario-boletin-2023-madruga.md` | No: pendiente de incorporar |
 
 Tampoco hay que volver a extraer lo que ya viene del Consejo: conteo de 2023, 2025 y 2026, horarios e itinerarios
 oficiales de 2025 y 2026, y paso real por Campana y Catedral de 2026. De esos años interesa lo que solo da la hermandad:
@@ -68,7 +70,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | El Baratillo | `el-baratillo/2026-11-hoja-baratillo-para-web.pdf` | 13 | Artículo del Diputado Mayor |
 | El Silencio | `el-silencio/2026-09-silencio-171-web-.pdf` | 49-52 | Informe del Diputado Mayor |
 | La Macarena | `la-macarena/en-2026-web-2-1.pdf` | 37 | Memoria anual |
-| El Calvario | `el-calvario/boletin-noviembre-2026.pdf` | 32-36 | Informe del Celador General, con nómina y horas |
+| El Calvario | `el-calvario/boletin-noviembre-2026.pdf` | 32-36 | **Ya transcrito.** Informe del Celador General, con nómina y horas |
 | Los Servitas | `los-servitas/boletin-septiembre-servita-2026.pdf` | 28 | Crónica |
 
 ### Semana Santa 2025 (23 hermandades)
@@ -138,7 +140,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | El Carmen Doloroso | `el-carmen-doloroso/memoria2023.pdf` | 8-13 | **Ya transcrito.** Crónica en la memoria anual |
 | La Exaltación | `la-exaltacion/memorias-2023-definitivas.pdf` | 18-19 | Memoria anual |
 | El Gran Poder | `el-gran-poder/gpanuario2023-web-1.pdf` | 25-28 | Informe del Diputado Mayor, con papeletas |
-| El Calvario | `el-calvario/boletin-cuaresma-2024.pdf` | 34-37 | Informe del Celador General, con nómina y horas. Sigue el informe del Santo Entierro Grande 2023 (págs. 37-39) |
+| El Calvario | `el-calvario/boletin-cuaresma-2024.pdf` | 34-37 | **Ya transcrito.** Informe del Celador General, con nómina y horas. Sigue el informe del Santo Entierro Grande 2023 (págs. 37-39) |
 | Soledad de San Buenaventura | `soledad-de-san-buenaventura/2025-11-2024.pdf` | 59-61 | **Ya transcrito.** Informe del Diputado Mayor |
 | San Isidoro | `san-isidoro/boletin-tres-caidas-100.pdf` | 44-46 | **Ya transcrito.** Memoria, con papeletas |
 | La Resurrección | `la-resurreccion/anuario-2023-1.pdf` | 52-55 | **Ya transcrito.** Balance del Diputado Mayor |
