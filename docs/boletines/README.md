@@ -34,7 +34,7 @@ Para no extraer dos veces lo mismo (revisado el 28 de diciembre de 2026):
 | 2026 | El Cerro | `docs/fuentes/cerro-boletin-2026-martes-santo.md` | No: no da los que salieron |
 | 2026 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2026-lunes-santo.md` | Sí |
 | 2026 | San Benito | `docs/fuentes/san-benito-boletin-2026-martes-santo.md` | Sí |
-| 2026 | El Calvario | `docs/fuentes/calvario-boletin-2026-madruga.md` | No: pendiente de incorporar |
+| 2026 | El Calvario | `docs/fuentes/calvario-boletin-2026-madruga.md` | Sí |
 | 2025 | Jesús Despojado | `docs/fuentes/jesus-despojado-boletin-2025-domingo-de-ramos.md` | No: no da los que salieron |
 | 2025 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2025-lunes-santo.md` | Sí |
 | 2025 | San Benito | `docs/fuentes/san-benito-boletin-2025-martes-santo.md` | Sí |
@@ -48,7 +48,7 @@ Para no extraer dos veces lo mismo (revisado el 28 de diciembre de 2026):
 | 2023 | Soledad de San Buenaventura | `docs/fuentes/soledad-san-buenaventura-boletin-2023-viernes-santo.md` | Sí |
 | 2023 | La Resurrección | `docs/fuentes/resurreccion-anuario-2023-estacion-penitencia.md` | Sí |
 | 2023 | La Paz | `docs/fuentes/paz-boletin-2023-estacion-penitencia.md` | Sí |
-| 2023 | El Calvario | `docs/fuentes/calvario-boletin-2023-madruga.md` | No: pendiente de incorporar |
+| 2023 | El Calvario | `docs/fuentes/calvario-boletin-2023-madruga.md` | Sí |
 
 Tampoco hay que volver a extraer lo que ya viene del Consejo: conteo de 2023, 2025 y 2026, horarios e itinerarios
 oficiales de 2025 y 2026, y paso real por Campana y Catedral de 2026. De esos años interesa lo que solo da la hermandad:

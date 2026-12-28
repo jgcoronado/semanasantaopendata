@@ -4,7 +4,7 @@
 **Páginas 34-37**, y 37-39 para el Santo Entierro Grande (impresas y del PDF).
 [PDF](https://hermandaddelcalvario.org/download/7908/?tmstv=1731411952)
 
-Nada de este informe está incorporado todavía en `src/data/`.
+Papeletas, nómina y participación están incorporadas en `src/data/comparecencia-2023.json`; el resto, no.
 
 ## Nómina de la cofradía (p. 34)
 

@@ -45,6 +45,24 @@
     "descripcion": "Informe de la Estación de Penitencia 2025 del Celador General (D. David Villegas Navarro-Casas): nómina, ausencias y participación real. Páginas 42-47."
   },
   {
+    "id": "boletin-calvario-2026",
+    "nombre": "Hermandad del Calvario — Boletín 'Calvario' (noviembre 2026)",
+    "nombre_corto": "Boletín del Calvario",
+    "tipo": "hermandad",
+    "url": "https://hermandaddelcalvario.org/download/12421/?tmstv=1794896226",
+    "fecha_consulta": "2026-12-28",
+    "descripcion": "Informe de la Estación de Penitencia 2026 del Celador General (D. David Villegas Navarro-Casas): nómina, ausencias y participación real. Páginas 32-36."
+  },
+  {
+    "id": "boletin-calvario-2023",
+    "nombre": "Hermandad del Calvario — Boletín 'Calvario' (enero 2024)",
+    "nombre_corto": "Boletín del Calvario",
+    "tipo": "hermandad",
+    "url": "https://hermandaddelcalvario.org/download/7908/?tmstv=1731411952",
+    "fecha_consulta": "2026-12-28",
+    "descripcion": "Informe de la Estación de Penitencia 2023 del Celador General (D. David Villegas Navarro-Casas): nómina, ausencias y participación real. Páginas 34-37."
+  },
+  {
     "id": "anuario-resurreccion-2025",
     "nombre": "Hermandad de la Resurrección — Anuario 2025",
     "nombre_corto": "Anuario de la Resurrección",

@@ -3,7 +3,7 @@
 **Fuente:** Boletín *Calvario*, noviembre de 2026. Autor del informe: David Villegas Navarro-Casas, Celador General.
 **Páginas 32-36** (impresas y del PDF). [PDF](https://hermandaddelcalvario.org/download/12421/?tmstv=1794896226)
 
-Nada de este informe está incorporado todavía en `src/data/`.
+Papeletas, nómina y participación están incorporadas en `src/data/comparecencia-2026.json`; el resto, no.
 
 ## Nómina de la cofradía (p. 32)
 
