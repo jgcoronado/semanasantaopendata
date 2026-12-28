@@ -15,3 +15,6 @@ pnpm-debug.log*
 # macOS / editor
 .DS_Store
 *.local
+
+# Boletines descargados con scripts/descargar-boletines.mjs
+docs/boletines/pdf/

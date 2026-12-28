@@ -8,9 +8,9 @@ import { colorDia, altoFilas } from '../lib/graficas-comun.js';
 const { registros, anio } = Astro.props;
 
 
-// Comparecencia media (solo hermandades con el dato)
+// Comparecencia media (solo hermandades con el dato; con una sola no hay media que dar)
 const conComparecencia = registros.filter((r) => r.comparecenciaNaz != null);
-const comparecenciaMedia = conComparecencia.length
+const comparecenciaMedia = conComparecencia.length > 1
   ? conComparecencia.reduce((s, r) => s + r.comparecenciaNaz, 0) / conComparecencia.length
   : null;
 
@@ -34,9 +34,9 @@ const datosCliente = {
   <div class="panel__cab">
     <h2>De lo anunciado a lo real</h2>
     <div class="panel__cab-meta">
-      <span class="kpi-mini"><strong>{fmt(registros.length)}</strong> hermandades con dato</span>
+      <span class="kpi-mini"><strong>{fmt(registros.length)}</strong> {registros.length === 1 ? 'hermandad' : 'hermandades'} con dato</span>
       {comparecenciaMedia != null && (
-        <span class="kpi-mini">comparecencia media <strong>{fmtPct(comparecenciaMedia)}</strong></span>
+        <span class="kpi-mini">comparecencia media de {conComparecencia.length} <strong>{fmtPct(comparecenciaMedia)}</strong></span>
       )}
     </div>
   </div>
@@ -76,7 +76,7 @@ const datosCliente = {
               <td class="txt no-movil">{r.diaNombre}</td>
               <td>
                 {r.baseNaz != null ? fmt(r.baseNaz) : '—'}
-                <span class="base-tag">{etiquetaBase(r.baseNazTipo)}</span>
+                {r.baseNazTipo && <span class="base-tag">{etiquetaBase(r.baseNazTipo)}</span>}
               </td>
               <td class="fuerte">{r.nazarenos.salida != null ? fmt(r.nazarenos.salida) : '—'}</td>
               <td class="fuerte">{r.comparecenciaNaz != null ? fmtPct(r.comparecenciaNaz) : '—'}</td>
@@ -95,6 +95,7 @@ const datosCliente = {
     <strong>Anunciados</strong>: nómina de la cofradía (excluye papeletas simbólicas) o, marcado como
     «Papeletas», el total de papeletas de sitio expedidas. <strong>Merma recorrido</strong>: variación de
     nazarenos entre la salida y la entrada al templo (negativa = se retiraron por el camino).
+    Un guion significa que el boletín no da ese dato.
   </p>
 
   <!-- Detalle por hermandad: contexto extra que no cabe en la tabla -->
@@ -124,7 +125,7 @@ const datosCliente = {
           </ul>
           {r.cortejo && r.cortejo.salida != null && (
             <p class="comp-card__linea">
-              Cortejo completo: <strong>{fmt(r.cortejo.salida)}</strong> de {fmt(r.baseCortejo)} de nómina.
+              Cortejo completo: <strong>{fmt(r.cortejo.salida)}</strong>{r.baseCortejo != null && ` de ${fmt(r.baseCortejo)} de nómina`}.
             </p>
           )}
           {r.sinConteoConsejo
@@ -145,8 +146,8 @@ const datosCliente = {
     })}
   </div>
 
-  <!-- Gráfica: comparecencia comparada -->
-  <figure class="grafica" style="margin-top:1.5rem">
+  <!-- Gráfica: comparecencia comparada (solo si alguna hermandad da nómina y salida) -->
+  {conComparecencia.length > 0 && <figure class="grafica" style="margin-top:1.5rem">
     <figcaption>De cada 100 nazarenos anunciados, cuántos salieron</figcaption>
     <div class="grafica__lienzo" style={`height:${altoFilas(conComparecencia.length)}px`}>
       <canvas id="comp-barras" aria-hidden="true"></canvas>
@@ -155,7 +156,7 @@ const datosCliente = {
       Barras horizontales con el porcentaje de nazarenos anunciados que realmente salieron en cada hermandad.
       Los valores están en la tabla anterior.
     </p>
-  </figure>
+  </figure>}
 </section>
 
 <script type="application/json" id="datos-comparecencia" set:html={JSON.stringify(datosCliente)}></script>

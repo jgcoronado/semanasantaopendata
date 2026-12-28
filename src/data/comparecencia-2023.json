@@ -1,0 +1,89 @@
+[
+  {
+    "idHdad": 5,
+    "fuente_id": "boletin-paz-2023",
+    "paginas": "47-49",
+    "papeletas": 2359,
+    "simbolicas": null,
+    "nazarenos": { "nomina": 2359, "salida": 2107, "carreraOficial": 1939, "entrada": 1749 },
+    "cortejo": null,
+    "noRetomaron": null,
+    "recorrido": [
+      { "punto": "papeletas", "etiqueta": "Papeletas", "n": 2359 },
+      { "punto": "salida",    "etiqueta": "Salida",    "n": 2107 },
+      { "punto": "campana",   "etiqueta": "Campana",   "n": 1939 },
+      { "punto": "plaza",     "etiqueta": "Plaza S. Francisco", "n": 1916 },
+      { "punto": "catedral",  "etiqueta": "Catedral",  "n": 1911 },
+      { "punto": "entrada",   "etiqueta": "Entrada",   "n": 1749 }
+    ],
+    "cristoVirgen": {
+      "cristo": [
+        { "punto": "salida",    "etiqueta": "Salida",    "n": 907 },
+        { "punto": "campana",   "etiqueta": "Campana",   "n": 839 },
+        { "punto": "plaza",     "etiqueta": "Plaza S. Francisco", "n": 825 },
+        { "punto": "catedral",  "etiqueta": "Catedral",  "n": 824 },
+        { "punto": "entrada",   "etiqueta": "Entrada",   "n": 780 }
+      ],
+      "virgen": [
+        { "punto": "salida",    "etiqueta": "Salida",    "n": 1200 },
+        { "punto": "campana",   "etiqueta": "Campana",   "n": 1100 },
+        { "punto": "plaza",     "etiqueta": "Plaza S. Francisco", "n": 1091 },
+        { "punto": "catedral",  "etiqueta": "Catedral",  "n": 1087 },
+        { "punto": "entrada",   "etiqueta": "Entrada",   "n": 969 }
+      ]
+    },
+    "nota": "El boletín toma las papeletas (2.359) como 100 % de la lista de la cofradía. La hermandad contó 1.939 nazarenos en Campana, más que el Consejo; el boletín no explica la diferencia."
+  },
+  {
+    "idHdad": 53,
+    "fuente_id": "boletin-san-isidoro-2023",
+    "paginas": "44-46",
+    "papeletas": 976,
+    "simbolicas": 6,
+    "nazarenos": { "nomina": 689, "salida": 632, "carreraOficial": null, "entrada": null },
+    "cortejo": null,
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "El boletín escribe 632 como resultado de restar 67 bajas a 689 papeletas de nazareno, pero esa resta da 622."
+  },
+  {
+    "idHdad": 50,
+    "fuente_id": "boletin-soledad-san-buenaventura-2023",
+    "paginas": "59-61",
+    "papeletas": null,
+    "simbolicas": null,
+    "nazarenos": { "nomina": null, "salida": 291, "carreraOficial": null, "entrada": null },
+    "cortejo": null,
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "Hermanos con hábito nazareno, los mismos que contó el Consejo. El boletín no da papeletas ni nómina."
+  },
+  {
+    "idHdad": 61,
+    "fuente_id": "anuario-resurreccion-2023",
+    "paginas": "102-109",
+    "papeletas": 635,
+    "simbolicas": 25,
+    "nazarenos": { "nomina": 402, "salida": 376, "carreraOficial": null, "entrada": null },
+    "cortejo": null,
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "Las cifras incluyen monaguillos. El anuario declara 26 ausencias, aunque por tramos suman 29."
+  },
+  {
+    "idHdad": 46,
+    "fuente_id": "boletin-calvario-2023",
+    "paginas": "34-37",
+    "papeletas": 918,
+    "simbolicas": 19,
+    "nazarenos": { "nomina": 721, "salida": 640, "carreraOficial": null, "entrada": null },
+    "cortejo": { "nomina": 899, "salida": 831, "entrada": null },
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "81 ausencias en la salida (68 de cirio, 5 insignias, 6 cruces de penitencia, 2 palermos). El boletín escribe 831 hermanos en el cortejo, pero restar 81 ausencias a la nómina de 899 da 818."
+  }
+]
