@@ -72,5 +72,18 @@
     "recorrido": null,
     "cristoVirgen": null,
     "nota": "Las cifras incluyen monaguillos. El anuario declara 26 ausencias, aunque por tramos suman 29."
+  },
+  {
+    "idHdad": 46,
+    "fuente_id": "boletin-calvario-2023",
+    "paginas": "34-37",
+    "papeletas": 918,
+    "simbolicas": 19,
+    "nazarenos": { "nomina": 721, "salida": 640, "carreraOficial": null, "entrada": null },
+    "cortejo": { "nomina": 899, "salida": 831, "entrada": null },
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "81 ausencias en la salida (68 de cirio, 5 insignias, 6 cruces de penitencia, 2 palermos). El boletín escribe 831 hermanos en el cortejo, pero restar 81 ausencias a la nómina de 899 da 818."
   }
 ]

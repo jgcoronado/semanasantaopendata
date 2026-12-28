@@ -472,8 +472,7 @@
   {
     "hermandad": "santa-marta",
     "fichero": "santa-marta/boletin-santamarta-octubre2025.pdf",
-    "url": "https://hermandaddesantamarta.org/",
-    "manual": true,
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2025/10/Boletin_SantaMarta_octubre2025.pdf",
     "paginas": 44,
     "bytes": 5183688,
     "sha256": "9eeaf41cb4e26481e753076a30f68270d276b6b1cf603d14905c6299f7c64798",
@@ -482,15 +481,14 @@
       {
         "semana_santa": 2025,
         "paginas_pdf": "29",
-        "tipo": "Crónica. No salió"
+        "tipo": "Crónica, sin salida"
       }
     ]
   },
   {
     "hermandad": "santa-marta",
     "fichero": "santa-marta/hdadsantamarta-memoria-2023-2024.pdf",
-    "url": "https://hermandaddesantamarta.org/",
-    "manual": true,
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2024/10/HdadSantaMarta_Memoria_2023-2024.pdf",
     "paginas": 41,
     "bytes": 982169,
     "sha256": "489b89c7a4c64a03d302d1fec8ad673e66b1d924f28e468b5fa1220c6e4c6b9b",
@@ -506,8 +504,7 @@
   {
     "hermandad": "santa-marta",
     "fichero": "santa-marta/hdadsantamarta-memoria-2024-2025.pdf",
-    "url": "https://hermandaddesantamarta.org/",
-    "manual": true,
+    "url": "https://hermandaddesantamarta.org/wp-content/uploads/2025/10/HdadSantaMarta_Memoria_2024-2025.pdf",
     "paginas": 41,
     "bytes": 669906,
     "sha256": "99f2c7a32bb6cb228c45933a522cc3acba82d937049c99c8f966b634b76c4918",
@@ -516,7 +513,7 @@
       {
         "semana_santa": 2025,
         "paginas_pdf": "8-10",
-        "tipo": "Memoria anual, con nómina por puestos. No salió"
+        "tipo": "Memoria anual, con nómina por puestos; sin salida"
       }
     ]
   },
@@ -633,6 +630,38 @@
         "semana_santa": 2024,
         "paginas_pdf": "7-12",
         "tipo": "Crónica, con papeletas por año"
+      }
+    ]
+  },
+  {
+    "hermandad": "las-aguas",
+    "fichero": "las-aguas/boletin-99-cuaresma-2024.pdf",
+    "url": "https://drive.google.com/uc?export=download&id=1IB9_nzel_5PH-v3R0YsMocMF_2F4kvrz",
+    "paginas": 68,
+    "bytes": 6607344,
+    "sha256": "ba6b3d30914997d396c4d1d0095457f5bc04bac1a7ed87b5ecbdc55f18224bd8",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "10-11",
+        "tipo": "Informe del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "las-aguas",
+    "fichero": "las-aguas/boletin-100-cuaresma-2025.pdf",
+    "url": "https://drive.google.com/uc?export=download&id=1a0Hz5W3ggT3yuZ-mIta3OG3N2YKUEePs",
+    "paginas": 100,
+    "bytes": 15163146,
+    "sha256": "c3e986be3561907401090a6e1539824334b94cc0d680c73df09eaca39f51d0d4",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "62-63",
+        "tipo": "Artículo del Diputado Mayor"
       }
     ]
   },
@@ -775,6 +804,54 @@
         "semana_santa": 2025,
         "paginas_pdf": "7-9",
         "tipo": "Crónica en la memoria anual"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-esteban",
+    "fichero": "san-esteban/boletin-2024_web.pdf",
+    "url": "https://www.hermandadsanesteban.org/wp-content/uploads/2023/12/BOLETIN-2024_WEB.pdf",
+    "paginas": 104,
+    "bytes": 17085308,
+    "sha256": "bd939252ca58bf884ddf9e9d71b464ac336c1d2fda135ab96594502b80d48bfe",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "78-79",
+        "tipo": "Artículo del Diputado Mayor"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-esteban",
+    "fichero": "san-esteban/boletin-2025_v2.pdf",
+    "url": "https://www.hermandadsanesteban.org/wp-content/uploads/2025/01/BOLETIN-2025_v2.pdf",
+    "paginas": 76,
+    "bytes": 6168416,
+    "sha256": "c97149307fa8b7e06e5399d2efa1d7089f2dcbbc7401a3c3e09c8acd071eb1bb",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "27-29",
+        "tipo": "Artículo del Diputado Mayor, con papeletas por puesto"
+      }
+    ]
+  },
+  {
+    "hermandad": "san-esteban",
+    "fichero": "san-esteban/boletin_2026.pdf",
+    "url": "https://www.hermandadsanesteban.org/wp-content/uploads/2026/01/BOLETIN_2026.pdf",
+    "paginas": 84,
+    "bytes": 12683203,
+    "sha256": "9b529735c8e271f050f4c2f921e16d1467f74240d3cfebb330e074674eee0e70",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "31-33",
+        "tipo": "Artículo del Diputado Mayor, con papeletas por puesto; estación suspendida"
       }
     ]
   },
@@ -2108,6 +2185,94 @@
     ]
   },
   {
+    "hermandad": "el-calvario",
+    "fichero": "el-calvario/boletin-cuaresma-2024.pdf",
+    "url": "https://hermandaddelcalvario.org/download/7908/?tmstv=1731411952",
+    "paginas": 68,
+    "bytes": 14853562,
+    "sha256": "dec802cd39d4693bd35ed751a2237794a4c0897ace593d7f2c04ab10e9b4c073",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2023,
+        "paginas_pdf": "34-37",
+        "tipo": "Informe del Celador General, con nómina y horas",
+        "nota": "Sigue el informe del Santo Entierro Grande 2023 (págs. 37-39)",
+        "transcrito_en": "docs/fuentes/calvario-boletin-2023-madruga.md"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-calvario",
+    "fichero": "el-calvario/boletin-triduo-2024.pdf",
+    "url": "https://hermandaddelcalvario.org/download/10045/?tmstv=1731405621",
+    "paginas": 48,
+    "bytes": 4418119,
+    "sha256": "f72fb2bbd8cfa246a70492c11fc2b3a0feeccd1283b1d13783fd56fed14f1097",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2024,
+        "paginas_pdf": "34-35",
+        "tipo": "Informe del Celador General, con nómina; sin salida"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-calvario",
+    "fichero": "el-calvario/boletin-enero-2025.pdf",
+    "url": "https://hermandaddelcalvario.org/download/10529/?tmstv=1749882577",
+    "paginas": 27,
+    "bytes": 2708762,
+    "sha256": "26561db8c057096089d6ffc410738e0d488090a7f2c6c110844e1ba7b3a2187e",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-calvario",
+    "fichero": "el-calvario/boletin-noviembre-2025.pdf",
+    "url": "https://hermandaddelcalvario.org/download/11275/?tmstv=1763362666",
+    "paginas": 56,
+    "bytes": 13310024,
+    "sha256": "90914bee9b5a5ea9330f00b0cd28db1b56648fa2e2a7e1a835f245b00cd316f1",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2025,
+        "paginas_pdf": "42-47",
+        "tipo": "Informe del Celador General, con nómina y horas",
+        "transcrito_en": "docs/fuentes/calvario-boletin-2025-estacion-penitencia.md"
+      }
+    ]
+  },
+  {
+    "hermandad": "el-calvario",
+    "fichero": "el-calvario/boletin-enero-2026.pdf",
+    "url": "https://hermandaddelcalvario.org/download/11592/?tmstv=1770030578",
+    "paginas": 52,
+    "bytes": 11024448,
+    "sha256": "db60135d7842a431b8a24b8f58cb203c5421767a6b0d992fc30c9226140e5647",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "el-calvario",
+    "fichero": "el-calvario/boletin-noviembre-2026.pdf",
+    "url": "https://hermandaddelcalvario.org/download/12421/?tmstv=1794896226",
+    "paginas": 52,
+    "bytes": 2999650,
+    "sha256": "c4bfd4256095af6ed9acbeeb680340f5e463dbd1c97f0f94b89733d4d69771b3",
+    "texto_extraible": true,
+    "informes": [
+      {
+        "semana_santa": 2026,
+        "paginas_pdf": "32-36",
+        "tipo": "Informe del Celador General, con nómina y horas",
+        "transcrito_en": "docs/fuentes/calvario-boletin-2026-madruga.md"
+      }
+    ]
+  },
+  {
     "hermandad": "esperanza-de-triana",
     "fichero": "esperanza-de-triana/anuario-2025-esp.-triana-.pdf",
     "url": "https://esperanzadetriana.es/wp-content/uploads/2026/01/Anuario-2025-Esp.-Triana-.pdf",
@@ -2124,6 +2289,16 @@
     "paginas": 40,
     "bytes": 22949857,
     "sha256": "a01ebe3db9a915e8bed14c383b01ebb7b2a8fd2aa07c45296f28bbe3ee849b53",
+    "texto_extraible": true,
+    "informes": []
+  },
+  {
+    "hermandad": "los-gitanos",
+    "fichero": "los-gitanos/hoja-53.pdf",
+    "url": "https://www.hermandaddelosgitanos.com/wp-content/uploads/2023/01/Hoja-53.pdf",
+    "paginas": 26,
+    "bytes": 1606234,
+    "sha256": "2543503dc1a30cf652cd27b838c9fae5513fb9084c8ce6732b40c50b19d4e67d",
     "texto_extraible": true,
     "informes": []
   },
@@ -2177,8 +2352,7 @@
   {
     "hermandad": "soledad-de-san-buenaventura",
     "fichero": "soledad-de-san-buenaventura/2025-11-2025.pdf",
-    "url": "https://www.soledadsanbuenaventura.com/",
-    "manual": true,
+    "url": "https://soledadsanbuenaventura.com/wp-content/uploads/2025/11/2025.pdf",
     "paginas": 116,
     "bytes": 13577675,
     "sha256": "3db25c89dd6b8b10a2cff61891777ef15b96bfab7286d229a8f9736e9ec8b056",
@@ -2188,8 +2362,7 @@
   {
     "hermandad": "soledad-de-san-buenaventura",
     "fichero": "soledad-de-san-buenaventura/2025-11-hoja-25.pdf",
-    "url": "https://www.soledadsanbuenaventura.com/",
-    "manual": true,
+    "url": "https://soledadsanbuenaventura.com/wp-content/uploads/2025/11/hoja-25.pdf",
     "paginas": 2,
     "bytes": 4845861,
     "sha256": "c369dc478dd1d7d833165bbd5f7b8dd1477dd8afecd7d5996f9c5a7e5bc639f6",
@@ -2199,8 +2372,7 @@
   {
     "hermandad": "soledad-de-san-buenaventura",
     "fichero": "soledad-de-san-buenaventura/2026-02-boletin-2026.pdf",
-    "url": "https://www.soledadsanbuenaventura.com/",
-    "manual": true,
+    "url": "https://soledadsanbuenaventura.com/wp-content/uploads/2026/02/BOLETIN-2026.pdf",
     "paginas": 116,
     "bytes": 10843564,
     "sha256": "857c604c79e5577d41bb66072e5ff7d38542e40575e09dbd372137443b8547a8",
@@ -2209,7 +2381,8 @@
       {
         "semana_santa": 2025,
         "paginas_pdf": "63-67",
-        "tipo": "Memoria del Diputado Mayor, con cortejo"
+        "tipo": "Memoria del Diputado Mayor",
+        "transcrito_en": "docs/fuentes/soledad-san-buenaventura-boletin-2025-viernes-santo.md"
       }
     ]
   },
@@ -2745,192 +2918,5 @@
     "sha256": "9a7b3dfe031697689ca2f4443a36cef9ae26d838a31fc1737848b504e0215344",
     "texto_extraible": true,
     "informes": []
-  },
-  {
-    "hermandad": "el-calvario",
-    "fichero": "el-calvario/boletin-cuaresma-2024.pdf",
-    "url": "https://hermandaddelcalvario.org/boletin-informativo-cuaresma-2024/",
-    "manual": true,
-    "paginas": 68,
-    "bytes": 14853562,
-    "sha256": "dec802cd39d4693bd35ed751a2237794a4c0897ace593d7f2c04ab10e9b4c073",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2023,
-        "paginas_pdf": "34-37",
-        "tipo": "Informe del Celador General, con nómina, nazarenos que salieron y horas"
-      }
-    ]
-  },
-  {
-    "hermandad": "el-calvario",
-    "fichero": "el-calvario/boletin-enero-2025.pdf",
-    "url": "https://hermandaddelcalvario.org/boletin-informativo-enero-2025/",
-    "manual": true,
-    "paginas": 27,
-    "bytes": 2708762,
-    "sha256": "26561db8c057096089d6ffc410738e0d488090a7f2c6c110844e1ba7b3a2187e",
-    "texto_extraible": true,
-    "informes": []
-  },
-  {
-    "hermandad": "el-calvario",
-    "fichero": "el-calvario/boletin-enero-2026.pdf",
-    "url": "https://hermandaddelcalvario.org/boletin-informativo-enero-2026/",
-    "manual": true,
-    "paginas": 52,
-    "bytes": 11024448,
-    "sha256": "db60135d7842a431b8a24b8f58cb203c5421767a6b0d992fc30c9226140e5647",
-    "texto_extraible": true,
-    "informes": []
-  },
-  {
-    "hermandad": "el-calvario",
-    "fichero": "el-calvario/boletin-noviembre-2025.pdf",
-    "url": "https://hermandaddelcalvario.org/boletin-informativo-noviembre-2025/",
-    "manual": true,
-    "paginas": 56,
-    "bytes": 13310024,
-    "sha256": "90914bee9b5a5ea9330f00b0cd28db1b56648fa2e2a7e1a835f245b00cd316f1",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2025,
-        "paginas_pdf": "42-47",
-        "tipo": "Informe del Celador General, con nómina, nazarenos que salieron y horas",
-        "transcrito_en": "docs/fuentes/calvario-boletin-2025-estacion-penitencia.md"
-      }
-    ]
-  },
-  {
-    "hermandad": "el-calvario",
-    "fichero": "el-calvario/boletin-noviembre-2026.pdf",
-    "url": "https://hermandaddelcalvario.org/boletin-informativo-noviembre-2026/",
-    "manual": true,
-    "paginas": 52,
-    "bytes": 2999650,
-    "sha256": "c4bfd4256095af6ed9acbeeb680340f5e463dbd1c97f0f94b89733d4d69771b3",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2026,
-        "paginas_pdf": "32-36",
-        "tipo": "Informe del Celador General, con nómina, nazarenos que salieron y horas"
-      }
-    ]
-  },
-  {
-    "hermandad": "el-calvario",
-    "fichero": "el-calvario/boletin-triduo-2024.pdf",
-    "url": "https://hermandaddelcalvario.org/boletin-informativo-triduo-2024/",
-    "manual": true,
-    "paginas": 48,
-    "bytes": 4418119,
-    "sha256": "f72fb2bbd8cfa246a70492c11fc2b3a0feeccd1283b1d13783fd56fed14f1097",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2024,
-        "paginas_pdf": "34-35",
-        "tipo": "Informe del Celador General, con nómina. No salió"
-      }
-    ]
-  },
-  {
-    "hermandad": "las-aguas",
-    "fichero": "las-aguas/boletin-100-cuaresma-2025.pdf",
-    "url": "https://lasaguas.es/",
-    "manual": true,
-    "paginas": 100,
-    "bytes": 15163146,
-    "sha256": "c3e986be3561907401090a6e1539824334b94cc0d680c73df09eaca39f51d0d4",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2024,
-        "paginas_pdf": "62-63",
-        "tipo": "Artículo del Diputado Mayor, sin cifras"
-      }
-    ]
-  },
-  {
-    "hermandad": "las-aguas",
-    "fichero": "las-aguas/boletin-99-cuaresma-2024.pdf",
-    "url": "https://lasaguas.es/",
-    "manual": true,
-    "paginas": 68,
-    "bytes": 6607344,
-    "sha256": "ba6b3d30914997d396c4d1d0095457f5bc04bac1a7ed87b5ecbdc55f18224bd8",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2023,
-        "paginas_pdf": "10-11",
-        "tipo": "Informe del Diputado Mayor, con adelantos"
-      }
-    ]
-  },
-  {
-    "hermandad": "los-gitanos",
-    "fichero": "los-gitanos/hoja-53.pdf",
-    "url": "https://www.hermandaddelosgitanos.com/boletines/",
-    "manual": true,
-    "paginas": 26,
-    "bytes": 1606234,
-    "sha256": "2543503dc1a30cf652cd27b838c9fae5513fb9084c8ce6732b40c50b19d4e67d",
-    "texto_extraible": true,
-    "informes": []
-  },
-  {
-    "hermandad": "san-esteban",
-    "fichero": "san-esteban/boletin-2024_web.pdf",
-    "url": "https://www.hermandadsanesteban.org/",
-    "manual": true,
-    "paginas": 104,
-    "bytes": 17085308,
-    "sha256": "bd939252ca58bf884ddf9e9d71b464ac336c1d2fda135ab96594502b80d48bfe",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2023,
-        "paginas_pdf": "78-79",
-        "tipo": "Artículo del Diputado Mayor, sin cifras"
-      }
-    ]
-  },
-  {
-    "hermandad": "san-esteban",
-    "fichero": "san-esteban/boletin-2025_v2.pdf",
-    "url": "https://www.hermandadsanesteban.org/",
-    "manual": true,
-    "paginas": 76,
-    "bytes": 6168416,
-    "sha256": "c97149307fa8b7e06e5399d2efa1d7089f2dcbbc7401a3c3e09c8acd071eb1bb",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2024,
-        "paginas_pdf": "27-29",
-        "tipo": "Artículo del Diputado Mayor, con papeletas por puesto"
-      }
-    ]
-  },
-  {
-    "hermandad": "san-esteban",
-    "fichero": "san-esteban/boletin_2026.pdf",
-    "url": "https://www.hermandadsanesteban.org/",
-    "manual": true,
-    "paginas": 84,
-    "bytes": 12683203,
-    "sha256": "9b529735c8e271f050f4c2f921e16d1467f74240d3cfebb330e074674eee0e70",
-    "texto_extraible": true,
-    "informes": [
-      {
-        "semana_santa": 2025,
-        "paginas_pdf": "31-33",
-        "tipo": "Artículo del Diputado Mayor, con papeletas por puesto. No salió"
-      }
-    ]
   }
 ]

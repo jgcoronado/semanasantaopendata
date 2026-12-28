@@ -24,5 +24,18 @@
     "recorrido": null,
     "cristoVirgen": null,
     "nota": "Hermanos vestidos de nazareno, incluidas 303 varitas infantiles. El boletín no da papeletas ni nómina, ni aclara si la cifra es un recuento o la lista de la cofradía."
+  },
+  {
+    "idHdad": 46,
+    "fuente_id": "boletin-calvario-2026",
+    "paginas": "32-36",
+    "papeletas": 1079,
+    "simbolicas": 44,
+    "nazarenos": { "nomina": 863, "salida": 774, "carreraOficial": null, "entrada": null },
+    "cortejo": { "nomina": 1035, "salida": 946, "entrada": null },
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "89 ausencias en la salida (78 de cirio, 5 insignias, 6 cruces de penitencia). Nómina de 1.035 hermanos: 22 más que en 2025, no los 48 que dice el boletín."
   }
 ]
