@@ -39,6 +39,7 @@ Para no extraer dos veces lo mismo (revisado el 28 de diciembre de 2026):
 | 2025 | San Gonzalo | `docs/fuentes/san-gonzalo-boletin-2025-lunes-santo.md` | Sí |
 | 2025 | San Benito | `docs/fuentes/san-benito-boletin-2025-martes-santo.md` | Sí |
 | 2025 | San Isidoro | `docs/fuentes/san-isidoro-boletin-2025-viernes-santo.md` | Sí |
+| 2025 | Soledad de San Buenaventura | `docs/fuentes/soledad-san-buenaventura-boletin-2025-viernes-santo.md` | Sí |
 | 2025 | La Paz | `docs/fuentes/paz-boletin-2025-estacion-penitencia.md` | Sí |
 | 2025 | Santa Genoveva | `docs/fuentes/santa-genoveva-boletin-2025-cronica-lunes-santo.md` | Sí |
 | 2025 | La Resurrección | `docs/fuentes/resurreccion-anuario-2025-estacion-penitencia.md` (solo cifras) | Sí |
@@ -98,7 +99,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | El Valle | `el-valle/coronacion-82-noviembre-2025-web.pdf` | 18-19 | Crónica del Diputado Mayor, con retrasos |
 | El Silencio | `el-silencio/2025-09-silencio-168-web-.pdf` | 33-35 | Informe del Diputado Mayor |
 | El Calvario | `el-calvario/boletin-noviembre-2025.pdf` | 42-47 | **Ya transcrito.** Informe del Celador General, con nómina y horas |
-| Soledad de San Buenaventura | `soledad-de-san-buenaventura/2026-02-boletin-2026.pdf` | 63-67 | Memoria del Diputado Mayor |
+| Soledad de San Buenaventura | `soledad-de-san-buenaventura/2026-02-boletin-2026.pdf` | 63-67 | **Ya transcrito.** Memoria del Diputado Mayor |
 | San Isidoro | `san-isidoro/boletin-tres-caidas-102.pdf` | 31-33 | **Ya transcrito.** Memoria, con desglose del cortejo |
 | La Resurrección | `la-resurreccion/anuario-2025-2.pdf` | 39-42 | Balance del Diputado Mayor (39-41); cifras (42), **ya transcritas** |
 
@@ -194,7 +195,7 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | Madrugá | El Silencio | [hermandaddeelsilencio.org](https://www.hermandaddeelsilencio.org/) | 9 |  |
 | Madrugá | El Gran Poder | [gran-poder.es](https://www.gran-poder.es/) | 11 |  |
 | Madrugá | La Macarena | [hermandaddelamacarena.es](https://www.hermandaddelamacarena.es/) | 3 |  |
-| Madrugá | El Calvario | [hermandaddelcalvario.org](https://hermandaddelcalvario.org/) | 6 | Publica 6 boletines de 2024 a 2026. |
+| Madrugá | El Calvario | [hermandaddelcalvario.org](https://hermandaddelcalvario.org/) | 6 | Publica 6 boletines de 2024 a 2026. El servidor suele rechazar el script (403 o 503): bajar con navegador. |
 | Madrugá | Esperanza de Triana | [esperanzadetriana.es](https://esperanzadetriana.es/) | 2 |  |
 | Madrugá | Los Gitanos | [hermandaddelosgitanos.com](https://www.hermandaddelosgitanos.com/) | 1 | Solo la hoja 53 está en PDF. Las 52 y 54-59, en Calaméo con la descarga desactivada: https://www.hermandaddelosgitanos.com/boletines/ |
 | Viernes Santo | La Carretería | [hermandaddelacarreteria.org](https://hermandaddelacarreteria.org/) | 3 |  |

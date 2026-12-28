@@ -113,5 +113,18 @@
     "recorrido": null,
     "cristoVirgen": null,
     "nota": "Los celadores contaron 61 bajas con la cofradía formada en el templo. Salieron 673, los mismos que contó el Consejo."
+  },
+  {
+    "idHdad": 50,
+    "fuente_id": "boletin-soledad-san-buenaventura-2025",
+    "paginas": "63-67",
+    "papeletas": null,
+    "simbolicas": 98,
+    "nazarenos": { "nomina": null, "salida": 331, "carreraOficial": null, "entrada": null },
+    "cortejo": null,
+    "noRetomaron": null,
+    "recorrido": null,
+    "cristoVirgen": null,
+    "nota": "Hermanos con hábito nazareno, 7 más que en 2024. El boletín no da papeletas ni nómina, ni aclara si la cifra es un recuento o la lista de la cofradía."
   }
 ]
