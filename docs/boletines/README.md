@@ -1,7 +1,7 @@
 # Boletines y anuarios de las hermandades (2024-2026)
 
-Directorio de webs oficiales, catálogo de 229 PDF localizados y páginas donde está el informe de la
-estación de penitencia. Rastreo del 26 de diciembre de 2026.
+Directorio de webs oficiales, catálogo de 247 PDF localizados y páginas donde está el informe de la
+estación de penitencia. Rastreo del 26 de diciembre de 2026, ampliado el 28 con 18 PDF bajados a mano.
 
 **Los PDF no están en el repositorio**: ocupan 2,8 GB, dos superan los 100 MB que admite GitHub, y son publicaciones
 de cada hermandad con nombres de hermanos. Para tenerlos en local (`docs/boletines/pdf/`, ignorada por git):
@@ -14,7 +14,8 @@ node scripts/descargar-boletines.mjs --informes   # solo los que tienen informe 
 
 El directorio de webs sale de las páginas por día del
 [Consejo de Cofradías](https://www.hermandades-de-sevilla.org/hermandades/penitencia/). `catalogo.json` guarda la URL de
-origen, el tamaño, las páginas y el SHA-256 de cada fichero.
+origen, el tamaño, las páginas y el SHA-256 de cada fichero. Los marcados `manual: true` no se pueden bajar con el script,
+porque la web bloquea la descarga automática: su `url` es la página de la hermandad.
 
 ## Informes y crónicas localizados
 
@@ -51,7 +52,7 @@ Tampoco hay que volver a extraer lo que ya viene del Consejo: conteo de 2023, 20
 oficiales de 2025 y 2026, y paso real por Campana y Catedral de 2026. De esos años interesa lo que solo da la hermandad:
 papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidencias. De 2024 no hay nada en el repositorio.
 
-### Semana Santa 2026 (12 hermandades)
+### Semana Santa 2026 (13 hermandades)
 
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
@@ -68,8 +69,9 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | El Silencio | `el-silencio/2026-09-silencio-171-web-.pdf` | 49-52 | Informe del Diputado Mayor |
 | La Macarena | `la-macarena/en-2026-web-2-1.pdf` | 37 | Memoria anual |
 | Los Servitas | `los-servitas/boletin-septiembre-servita-2026.pdf` | 28 | Crónica |
+| El Calvario | `el-calvario/boletin-noviembre-2026.pdf` | 32-36 | Informe del Celador General, con nómina, nazarenos que salieron y horas |
 
-### Semana Santa 2025 (19 hermandades)
+### Semana Santa 2025 (23 hermandades)
 
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
@@ -92,8 +94,13 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | El Silencio | `el-silencio/2025-09-silencio-168-web-.pdf` | 33-35 | Informe del Diputado Mayor |
 | San Isidoro | `san-isidoro/boletin-tres-caidas-102.pdf` | 31-33 | **Ya transcrito.** Memoria, con desglose del cortejo |
 | La Resurrección | `la-resurreccion/anuario-2025-2.pdf` | 39-42 | Balance del Diputado Mayor (39-41); cifras (42), **ya transcritas** |
+| El Calvario | `el-calvario/boletin-noviembre-2025.pdf` | 42-47 | **Ya transcrito.** Informe del Celador General, con nómina, nazarenos que salieron y horas |
+| San Esteban | `san-esteban/boletin_2026.pdf` | 31-33 | Artículo del Diputado Mayor, con papeletas por puesto. No salió |
+| Santa Marta | `santa-marta/boletin-santamarta-octubre2025.pdf` | 29 | Crónica. No salió |
+| Santa Marta | `santa-marta/hdadsantamarta-memoria-2024-2025.pdf` | 8-10 | Memoria anual, con nómina por puestos. No salió |
+| Soledad de San Buenaventura | `soledad-de-san-buenaventura/2026-02-boletin-2026.pdf` | 63-67 | Memoria del Diputado Mayor, con cortejo |
 
-### Semana Santa 2024 (16 hermandades)
+### Semana Santa 2024 (19 hermandades)
 
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
@@ -114,8 +121,12 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | San Isidoro | `san-isidoro/boletin-tres-caidas-101.pdf` | 32 | Memoria, con desglose del cortejo |
 | Los Servitas | `los-servitas/boletin-servita-septiembre-2024-compressed.pdf` | 25 | Crónica |
 | La Resurrección | `la-resurreccion/anuario-2024-2.pdf` | 47-48 | Balance del Diputado Mayor |
+| El Calvario | `el-calvario/boletin-triduo-2024.pdf` | 34-35 | Informe del Celador General, con nómina. No salió |
+| Las Aguas | `las-aguas/boletin-100-cuaresma-2025.pdf` | 62-63 | Artículo del Diputado Mayor, sin cifras |
+| San Esteban | `san-esteban/boletin-2025_v2.pdf` | 27-29 | Artículo del Diputado Mayor, con papeletas por puesto |
+| Santa Marta | `santa-marta/hdadsantamarta-memoria-2023-2024.pdf` | 8-10 | Memoria anual, con nómina por puestos |
 
-### Semana Santa 2023 (9 hermandades)
+### Semana Santa 2023 (12 hermandades)
 
 | Hermandad | Fichero | Págs. | Contenido |
 | --- | --- | --- | --- |
@@ -128,6 +139,9 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | Soledad de San Buenaventura | `soledad-de-san-buenaventura/2025-11-2024.pdf` | 59-61 | **Ya transcrito.** Informe del Diputado Mayor |
 | San Isidoro | `san-isidoro/boletin-tres-caidas-100.pdf` | 44-46 | **Ya transcrito.** Memoria, con papeletas |
 | La Resurrección | `la-resurreccion/anuario-2023-1.pdf` | 52-55 | **Ya transcrito.** Balance del Diputado Mayor |
+| El Calvario | `el-calvario/boletin-cuaresma-2024.pdf` | 34-37 | Informe del Celador General, con nómina, nazarenos que salieron y horas |
+| Las Aguas | `las-aguas/boletin-99-cuaresma-2024.pdf` | 10-11 | Informe del Diputado Mayor, con adelantos |
+| San Esteban | `san-esteban/boletin-2024_web.pdf` | 78-79 | Artículo del Diputado Mayor, sin cifras |
 
 ## Directorio y cobertura
 
@@ -145,14 +159,14 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | Lunes Santo | San Pablo | [jesuscautivoyrescatado.com](https://jesuscautivoyrescatado.com/) | 0 | Web con comprobación anti-bots. Constan dos PDF del Lunes Santo 2026 sin descargar. |
 | Lunes Santo | Redención | [hermandadredencion.com](https://hermandadredencion.com/) | 3 | El anuario 2023 no tiene texto (hace falta OCR). |
 | Lunes Santo | Santa Genoveva | [santagenoveva.com](https://santagenoveva.com/) | 5 |  |
-| Lunes Santo | Santa Marta | [hermandaddesantamarta.org](https://hermandaddesantamarta.org/) | 6 | Faltan el boletín de octubre de 2025 y las memorias 2023-24 y 2024-25: comprobación anti-bots. |
+| Lunes Santo | Santa Marta | [hermandaddesantamarta.org](https://hermandaddesantamarta.org/) | 9 | Tres, bajados a mano: comprobación anti-bots. |
 | Lunes Santo | San Gonzalo | [hermandaddesangonzalo.es](https://hermandaddesangonzalo.es/) | 5 |  |
 | Lunes Santo | Vera-Cruz | [veracruzsevilla.org](https://veracruzsevilla.org/) | 3 |  |
 | Lunes Santo | Las Penas | [hermandaddelaspenas.es](https://www.hermandaddelaspenas.es/) | 1 |  |
-| Lunes Santo | Las Aguas | [lasaguas.es](https://lasaguas.es/) | 0 | Web con comprobación anti-bots; en su biblioteca no consta ningún boletín de 2024-2026. |
+| Lunes Santo | Las Aguas | [lasaguas.es](https://lasaguas.es/) | 2 | Bajados a mano: comprobación anti-bots. |
 | Lunes Santo | El Museo | [hermandaddelmuseo.org](https://www.hermandaddelmuseo.org/) | 8 |  |
 | Martes Santo | El Cerro | [doloresdelcerro.com](https://www.doloresdelcerro.com/) | 3 |  |
-| Martes Santo | San Esteban | [hermandadsanesteban.org](https://www.hermandadsanesteban.org/) | 0 | Cloudflare bloquea el acceso (403). |
+| Martes Santo | San Esteban | [hermandadsanesteban.org](https://www.hermandadsanesteban.org/) | 3 | Bajados a mano: Cloudflare bloquea el acceso automático (403). |
 | Martes Santo | La Candelaria | [hermandaddelacandelaria.com](https://www.hermandaddelacandelaria.com/) | 3 |  |
 | Martes Santo | San Benito | [hermandaddesanbenito.net](https://hermandaddesanbenito.net/) | 6 |  |
 | Martes Santo | Dulce Nombre | [hermandaddeldulcenombre.org](https://hermandaddeldulcenombre.org/) | 6 |  |
@@ -178,11 +192,11 @@ papeletas, ausencias, conteo por tramo, horas reales en otros puntos e incidenci
 | Madrugá | El Silencio | [hermandaddeelsilencio.org](https://www.hermandaddeelsilencio.org/) | 9 |  |
 | Madrugá | El Gran Poder | [gran-poder.es](https://www.gran-poder.es/) | 11 |  |
 | Madrugá | La Macarena | [hermandaddelamacarena.es](https://www.hermandaddelamacarena.es/) | 3 |  |
-| Madrugá | El Calvario | [hermandaddelcalvario.org](https://hermandaddelcalvario.org/) | 0 | Publica 7 boletines de 2024 a 2026, pero el servidor rechaza la descarga (403). Enlaces: https://hermandaddelcalvario.org/boletin-informativo-noviembre-2026/ |
+| Madrugá | El Calvario | [hermandaddelcalvario.org](https://hermandaddelcalvario.org/) | 6 | Bajados a mano: el servidor rechaza la descarga automática (403). |
 | Madrugá | Esperanza de Triana | [esperanzadetriana.es](https://esperanzadetriana.es/) | 2 |  |
-| Madrugá | Los Gitanos | [hermandaddelosgitanos.com](https://www.hermandaddelosgitanos.com/) | 0 | Boletines 52-59 en Calaméo, con verificación anti-bots: https://www.hermandaddelosgitanos.com/boletines/ |
+| Madrugá | Los Gitanos | [hermandaddelosgitanos.com](https://www.hermandaddelosgitanos.com/) | 1 | Solo la hoja 53 (enero de 2023), bajada a mano. Faltan los boletines 52 y 54-59: https://www.hermandaddelosgitanos.com/boletines/ |
 | Viernes Santo | La Carretería | [hermandaddelacarreteria.org](https://hermandaddelacarreteria.org/) | 3 |  |
-| Viernes Santo | Soledad de San Buenaventura | [soledadsanbuenaventura.com](https://www.soledadsanbuenaventura.com/) | 1 | Faltan los boletines 2025 y 2026 y la hoja 25: comprobación anti-bots. |
+| Viernes Santo | Soledad de San Buenaventura | [soledadsanbuenaventura.com](https://www.soledadsanbuenaventura.com/) | 4 | Tres, bajados a mano: comprobación anti-bots. |
 | Viernes Santo | El Cachorro | [hermandaddelcachorro.org](https://hermandaddelcachorro.org/) | 1 | El anuario Mediatrix se reparte en papel. |
 | Viernes Santo | La O | [hermandaddelao.es](https://www.hermandaddelao.es/) | 1 |  |
 | Viernes Santo | San Isidoro | [trescaidas.org](https://trescaidas.org/) | 12 |  |

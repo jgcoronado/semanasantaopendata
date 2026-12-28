@@ -21,12 +21,16 @@ const lista = catalogo.filter(
 );
 
 const huella = (b) => createHash('sha256').update(b).digest('hex');
-const cuenta = { descargados: 0, 'ya estaban': 0, cambiados: 0, fallidos: 0 };
+const cuenta = { descargados: 0, 'ya estaban': 0, cambiados: 0, manuales: 0, fallidos: 0 };
 
 async function descargar(c) {
   const destino = join(base, 'pdf', c.fichero);
   const previo = await readFile(destino).catch(() => null);
   if (previo && huella(previo) === c.sha256) return void cuenta['ya estaban']++;
+  if (c.manual) {
+    cuenta.manuales++;
+    return void console.warn(`A MANO    ${c.fichero}: la web bloquea la descarga automática (${c.url})`);
+  }
   try {
     const r = await fetch(c.url, {
       headers: { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64)' },
