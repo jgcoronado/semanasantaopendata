@@ -1,23 +1,9 @@
 ---
 // Figura esquemática de un nazareno con los colores de su hábito. Es un dibujo propio: sirve
 // para identificar de un vistazo aunque no haya fotografía libre de esa hermandad.
-const { tunica, antifaz, capa = null, cinturon = null, etiqueta } = Astro.props;
+import { hex } from '../lib/habito.js';
 
-// Se busca la primera palabra de color reconocida dentro de la descripción («azul marino»,
-// «blanco de cola»…). Los tonos compuestos van antes que el genérico.
-const COLORES = [
-  ['azul marino', '#14264d'], ['azul pavo', '#0b5c73'], ['azul', '#1f4fa0'], ['celeste', '#8cc3e8'],
-  ['verde', '#1d6b3a'], ['morad', '#4b2067'], ['violeta', '#4b2067'], ['burdeos', '#6d1027'], ['granate', '#6d1027'],
-  ['rojo', '#b51f24'], ['roja', '#b51f24'], ['carmes', '#8f1531'], ['negr', '#141316'], ['blanc', '#ffffff'],
-  ['crema', '#f1e6c8'], ['marfil', '#f1e9d2'], ['hueso', '#ece4d0'], ['beige', '#e0cfa9'], ['crudo', '#e8dfc4'],
-  ['marr', '#5c3b23'], ['amarill', '#e3b81c'], ['dorad', '#c8a24a'], ['oro', '#c8a24a'], ['esparto', '#c9a960'],
-  ['gris', '#8b8892'], ['celest', '#8cc3e8'],
-];
-const hex = (texto) => {
-  if (!texto) return null;
-  const t = texto.toLowerCase();
-  return COLORES.find(([clave]) => t.includes(clave))?.[1] ?? null;
-};
+const { tunica, antifaz, capa = null, cinturon = null, etiqueta } = Astro.props;
 
 const cTunica = hex(tunica);
 const cAntifaz = hex(antifaz) ?? cTunica;
