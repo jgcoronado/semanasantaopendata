@@ -7,5 +7,6 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://semanasantaopendata.org',
   trailingSlash: 'always',
-  integrations: [sitemap()],
+  // La guía no se anuncia: solo se sirve en su subdominio (worker/index.js).
+  integrations: [sitemap({ filter: (url) => !url.includes('/guia/') })],
 });
