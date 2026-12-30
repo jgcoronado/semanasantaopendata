@@ -1,4 +1,6 @@
 ---
+import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
 import Nazareno from '../../components/Nazareno.astro';
 import guia from '../../data/guia.json';
@@ -52,6 +54,25 @@ const semana = dias.map((d) => ({
 
 const jornadas = [...visperas, ...semana];
 const TIPOS = { misterio: 'Misterio', cristo: 'Cristo', palio: 'Palio', otro: 'Paso' };
+// Las miniaturas se sirven desde la propia web (`node scripts/descargar-fotos-guia.mjs`).
+// Las que aún no se han descargado se piden a la miniatura de Wikimedia.
+const miniatura = (archivo) => {
+  const md5 = (t) => createHash('md5').update(t).digest('hex');
+  const local = `${md5(archivo).slice(0, 12)}.jpg`;
+  if (existsSync(`public/guia/fotos/${local}`)) return `/guia/fotos/${local}`;
+  const nombre = archivo.replaceAll(' ', '_');
+  const h = md5(nombre);
+  const n = encodeURIComponent(nombre);
+  return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${h[0]}/${h.slice(0, 2)}/${n}/330px-${n}`;
+};
+
+// Búsqueda de imágenes en las webs de origen: se enlaza, no se copia ninguna foto ajena.
+const SITIOS = ['hilocofrade.com', 'elforocofrade.es', 'hermandades-de-sevilla.org', 'pasionensevilla.tv', 'diariodesevilla.es'];
+const BUSQUEDAS = ['titulares', 'pasos', 'nazarenos'];
+const buscar = (nombre, que) => {
+  const q = `"${nombre}" Sevilla hermandad ${que} (${SITIOS.map((s) => `site:${s}`).join(' OR ')})`;
+  return `https://www.google.com/search?udm=2&q=${encodeURIComponent(q)}`;
+};
 const commons = (archivo) => encodeURIComponent(archivo.replaceAll(' ', '_'));
 
 const title = 'Guía para identificar las cofradías de Sevilla: nazarenos y pasos';
@@ -59,7 +80,7 @@ const description =
   'Cómo reconocer cada hermandad de la Semana Santa de Sevilla: colores de los nazarenos, pasos y detalles que los distinguen, día por día y en orden de paso.';
 ---
 
-<Base title={title} description={description} guiaActiva={true}>
+<Base title={title} description={description} urlPrivada="https://guia.semanasantaopendata.org/">
   <section class="hero">
     <div class="contenedor">
       <nav class="migas" aria-label="Migas de pan">
@@ -125,13 +146,20 @@ const description =
                   {h.fotos.map((f) => (
                     <figure>
                       <a href={`https://commons.wikimedia.org/wiki/File:${commons(f.archivo)}`} rel="noopener" target="_blank">
-                        <img src={`https://commons.wikimedia.org/wiki/Special:FilePath/${commons(f.archivo)}?width=500`} alt={`${f.pie}, ${h.nombre}`} loading="lazy" decoding="async" />
+                        <img src={miniatura(f.archivo)} alt={`${f.pie}, ${h.nombre}`} loading="lazy" decoding="async" />
                       </a>
                       <figcaption>{f.pie}<small>{f.autor} · {f.licencia}</small></figcaption>
                     </figure>
                   ))}
                 </div>
               )}
+
+              <p class="guia-buscar">
+                Ver fotos:
+                {BUSQUEDAS.map((que) => (
+                  <a href={buscar(h.nombre, que)} rel="noopener" target="_blank">{que}<span class="visualmente-oculto"> de {h.nombre} (abre en nueva pestaña)</span></a>
+                ))}
+              </p>
 
               <p class="guia-fuente">
                 <a href={h.fuente} rel="noopener" target="_blank">Fuente de la descripción</a>
@@ -183,6 +211,8 @@ const description =
   .guia-fotos figure { margin: 0; font-size: 0.8rem; }
   .guia-fotos img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; background: var(--fondo-alt); }
   .guia-fotos small { display: block; color: var(--gris); font-size: 0.72rem; }
+  .guia-buscar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: 0.85rem; padding: 0.8rem 0.8rem 0; margin: 0; }
+  .guia-buscar a { border: 1px solid var(--linea); border-radius: 999px; padding: 0.2rem 0.65rem; text-decoration: none; }
   .guia-fuente { font-size: 0.8rem; padding: 0.6rem 0.8rem; margin: 0; }
   .guia-creditos { font-size: 0.85rem; color: var(--gris); margin-top: 1.5rem; }
 </style>

@@ -24,7 +24,20 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaLaBorriquita.jpg",
+     "pie": "Sagrada Entrada en Jerusalén (paso de palmas), Sevilla 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaLaBorriquita2.jpg",
+     "pie": "Sagrada Entrada en Jerusalén (paso de palmas), Sevilla 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   "la-cena": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Cena_(Sevilla)",
@@ -73,6 +86,30 @@
      "archivo": "Paso Procesional de la Sagrada Cena.jpg",
      "pie": "Paso de la Sagrada Cena",
      "autor": "Co122",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "PASO HUMILDAD SEVILLA.jpg",
+     "pie": "Paso de la Humildad y Paciencia",
+     "autor": "Cord122",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Misterio de la Sagrada Cena (Sevilla).jpg",
+     "pie": "Misterio de la Sagrada Cena",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Señor de la Humildad y Paciencia.jpg",
+     "pie": "Señor de la Humildad y Paciencia",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen del Subterráneo (Sevilla).jpg",
+     "pie": "Virgen del Subterráneo",
+     "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
    ]
@@ -123,6 +160,18 @@
      "pie": "Nazareno",
      "autor": "Despojaotrianero",
      "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "María Santísima de los Dolores y Misericordia (Sevilla).jpg",
+     "pie": "María Santísima de los Dolores y Misericordia",
+     "autor": "Despojaotrianero",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Virgen de los Dolores y Misericordia.jpg",
+     "pie": "Virgen de los Dolores y Misericordia",
+     "autor": "Despojaotrianero",
+     "licencia": "CC BY-SA 3.0"
     }
    ]
   },
@@ -160,7 +209,32 @@
      ]
     }
    ],
-   "fotos": [],
+   "fotos": [
+    {
+     "archivo": "Nazarenos hiniesta.jpg",
+     "pie": "Nazarenos de la Hiniesta por la calle Feria",
+     "autor": "Anual",
+     "licencia": "CC BY 3.0"
+    },
+    {
+     "archivo": "SevillaNazarenoHLaHiniesta02.JPG",
+     "pie": "Nazareno de la Hermandad de La Hiniesta, 2007",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Detalle María Santísima de la Hiniesta Dolorosa.jpg",
+     "pie": "María Santísima de la Hiniesta Dolorosa (detalle)",
+     "autor": "Carlos Ruiz Nieto",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Santísimo Cristo de la Buena Muerte (Hiniesta).jpg",
+     "pie": "Santísimo Cristo de la Buena Muerte",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
    "nota": "La fuente se contradice en el color del antifaz del cortejo de Cristo (azul o blanco)."
   },
   "la-paz": {
@@ -202,7 +276,62 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Paso de Misterio de la Hdad. de la Paz.jpg",
+     "pie": "Paso de misterio de la Hermandad de la Paz",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo de la Victoria (Sevilla).JPG",
+     "pie": "Cristo de la Victoria, obra de Antonio Illanes",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaLaPaz3.jpeg",
+     "pie": "Senor de la Victoria, Semana Santa de Sevilla 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo la Victoria entrando en parque Maria Luisa.jpg",
+     "pie": "Paso del Cristo de la Victoria entrando en el parque de María Luisa",
+     "autor": "Carlos Ruiz Nieto",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Detalle paso Cristo Victoria.jpg",
+     "pie": "Detalle del paso del Cristo de la Victoria",
+     "autor": "Carlos Ruiz Nieto",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Panorama paso Cristo Victoria Parque Maria Luisa.jpg",
+     "pie": "Panorámica del paso del Cristo de la Victoria en el parque de María Luisa",
+     "autor": "Carlos Ruiz Nieto",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Entrada palio La Paz en parque Maria Luisa.jpg",
+     "pie": "Entrada del palio de La Paz en el parque de María Luisa",
+     "autor": "Carlos Ruiz Nieto",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Cristo de la Victoria (detalle I).jpg",
+     "pie": "Nuestro Padre Jesús de la Victoria (detalle)",
+     "autor": "Carlos Ruiz Nieto",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Cristo de la Victoria (detalle II).jpg",
+     "pie": "Nuestro Padre Jesús de la Victoria (detalle)",
+     "autor": "Carlos Ruiz Nieto",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "san-roque": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Roque_(Sevilla)",
@@ -257,6 +386,30 @@
      "pie": "Nazareno",
      "autor": "foncu",
      "licencia": "CC BY-SA 2.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaSanRoque1.jpeg",
+     "pie": "Paso de San Roque, Semana Santa de Sevilla 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo de las Penas de San Roque.JPG",
+     "pie": "Cristo de las Penas de San Roque",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Nuestro Padre Jesús de las Penas (San Roque).jpg",
+     "pie": "Nuestro Padre Jesús de las Penas (San Roque)",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaSanRoque2.jpeg",
+     "pie": "Nuestra Señora de Gracia y Esperanza, Semana Santa 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
     }
    ]
   },
@@ -297,7 +450,38 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Nazarenos estrella por el puente de triana.jpg",
+     "pie": "Nazarenos de la Estrella por el Puente de Triana",
+     "autor": "Sonysfc9",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "María Santísima de la Estrella,Sevilla.jpg",
+     "pie": "Maria Santisima de la Estrella, Semana Santa de Sevilla",
+     "autor": "Miquel Gimenez Olive",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaLaEstrella1.jpeg",
+     "pie": "Maria Santisima de la Estrella, Semana Santa de Sevilla 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo de las penas.JPG",
+     "pie": "Nuestro Padre Jesús de las Penas (Estrella), 2009",
+     "autor": "Takashi kurita",
+     "licencia": "CC BY 3.0"
+    },
+    {
+     "archivo": "Nuestro Padre Jesús de las Penas (Estrella).jpg",
+     "pie": "Nuestro Padre Jesús de las Penas (Estrella)",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "la-amargura": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Amargura_(Sevilla)",
@@ -327,7 +511,38 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Paso de misterio Hdad Amargura.jpg",
+     "pie": "Paso de misterio de Jesus del Silencio por la calle Conde del Torrejon",
+     "autor": "Kirbo12",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "María Santísima de la Amargura (Sevilla).jpg",
+     "pie": "Maria Santisima de la Amargura",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "María Santísima de la Amargura, Sevilla.jpg",
+     "pie": "Maria Santisima de la Amargura, imagen titular",
+     "autor": "Jl FilpoC",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaAmargura1.jpeg",
+     "pie": "Nuestro Padre Jesús del Silencio en el desprecio de Herodes, 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Nuestro Padre Jesús del Silencio.jpg",
+     "pie": "Nuestro Padre Jesús del Silencio",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "el-amor": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Amor_(Sevilla)",
@@ -356,7 +571,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Cristo del Amor, de Juan de Mesa.jpg",
+     "pie": "Cristo del Amor de Juan de Mesa",
+     "autor": "Hontañon3",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Cristo del Amor (Juan de Mesa).jpg",
+     "pie": "Cristo del Amor de Juan de Mesa",
+     "autor": "CarlosRuizNieto",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Cristo del Amor (perfil).jpg",
+     "pie": "Perfil del Cristo del Amor",
+     "autor": "CarlosRuizNieto",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "san-pablo": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Pablo_(Sevilla)",
@@ -418,7 +652,20 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaBeso2.jpg",
+     "pie": "Nuestro Padre Jesus de la Redencion en el Beso de Judas, 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaBeso1.jpg",
+     "pie": "Virgen del Rocío, Semana Santa 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   "santa-genoveva": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Santa_Genoveva_(Sevilla)",
@@ -447,7 +694,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaGenoveva2.jpg",
+     "pie": "Jesus Cautivo, Semana Santa de Sevilla 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Virgen Mercedes Santa Genoveva.jpg",
+     "pie": "Virgen de las Mercedes, Hermandad de Santa Genoveva",
+     "autor": "Morenohuelva",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaGenoveva1.jpg",
+     "pie": "Virgen de las Mercedes, Semana Santa 2006",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    }
+   ]
   },
   "santa-marta": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Santa_Marta_(Sevilla)",
@@ -468,7 +734,38 @@
      ]
     }
    ],
-   "fotos": [],
+   "fotos": [
+    {
+     "archivo": "Paso Santa Marta.jpg",
+     "pie": "Paso de misterio de la Hermandad de Santa Marta",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Salida del paso de Santa Marta.jpg",
+     "pie": "Salida del paso de Santa Marta (2008)",
+     "autor": "MAriano López Montes",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "El Misterio de Santa Marta saliendo de la Catedral.jpg",
+     "pie": "El misterio de Santa Marta saliendo de la Catedral",
+     "autor": "Manuel Agüera Ostos",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Santísimo Cristo de la Caridad.jpg",
+     "pie": "Santísimo Cristo de la Caridad",
+     "autor": "Al Sevillano Modo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Jesús de la Caridad.jpg",
+     "pie": "Jesús de la Caridad",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ],
    "nota": "Solo saca un paso."
   },
   "san-gonzalo": {
@@ -497,7 +794,38 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Jesús del Soberano Poder ante Caifás.jpg",
+     "pie": "Jesús del Soberano Poder ante Caifás en la iglesia de San Gonzalo",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Misterio de Jesús en su Soberano Poder ante Caifás Semana Santa 2025.jpg",
+     "pie": "Misterio de Jesús en su Soberano Poder ante Caifás, Semana Santa 2025",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaGonzalo2.jpg",
+     "pie": "Jesús ante Caifás, Semana Santa 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo del Soberano.JPG",
+     "pie": "Cristo del Soberano Poder ante Caifás",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Señor del Soberano Poder (San Gonzalo).jpg",
+     "pie": "Señor del Soberano Poder (San Gonzalo)",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "vera-cruz": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Vera_Cruz_(Sevilla)",
@@ -525,7 +853,38 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Paso del Cristo de la Vera Cruz (Sevilla).jpg",
+     "pie": "Paso del Cristo de la Vera Cruz",
+     "autor": "no declarado",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Veracruz20013001.jpg",
+     "pie": "Cristo de la Vera Cruz, Semana Santa de Sevilla",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Virgendelastristezas2013001.jpg",
+     "pie": "Virgen de las Tristezas, Hermandad de la Vera Cruz",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Jesús de la Vera Cruz.jpg",
+     "pie": "Jesús de la Vera Cruz",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de las Tristezas.jpg",
+     "pie": "Virgen de las Tristezas",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "las-penas": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Penas_(Sevilla)",
@@ -554,7 +913,32 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaPenas2.jpg",
+     "pie": "Jesus de las Penas, Semana Santa de Sevilla 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Laspenasdesanvicente.jpg",
+     "pie": "Jesus de las Penas, iglesia de San Vicente",
+     "autor": "Anual",
+     "licencia": "CC BY 3.0"
+    },
+    {
+     "archivo": "Nuestro Padre Jesús de las Penas.jpg",
+     "pie": "Nuestro Padre Jesús de las Penas",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de los Dolores (Las Penas).jpg",
+     "pie": "Virgen de los Dolores de la Hermandad de las Penas",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "las-aguas": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Aguas_(Sevilla)",
@@ -582,7 +966,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaAguas1.jpg",
+     "pie": "Santisimo Cristo de las Aguas, Semana Santa de Sevilla 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "Virgen de Guadalupe (Sevilla).jpg",
+     "pie": "Virgen de Guadalupe, capilla del Rosario",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen del Mayor Dolor (Las Aguas).jpg",
+     "pie": "Virgen del Mayor Dolor (Las Aguas)",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "el-museo": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Museo_(Sevilla)",
@@ -618,7 +1021,32 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaMuseo2.jpg",
+     "pie": "Sagrada Expiracion de Nuestro Senor Jesucristo (Cristo de la Expiracion), 2006",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Virgen Aguas.jpg",
+     "pie": "María Santísima de las Aguas (Hermandad del Museo)",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de las Aguas.jpg",
+     "pie": "Virgen de las Aguas",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaMuseo1.jpg",
+     "pie": "Virgen de las Aguas, Semana Santa 2006",
+     "autor": "Ángel Chacón",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   "el-cerro": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Cerro_(Sevilla)",
@@ -653,6 +1081,30 @@
      "pie": "Virgen de los Dolores",
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaElCerro1.jpg",
+     "pie": "El Cerro en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaElCerro2.jpg",
+     "pie": "El Cerro en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo del Desamparo y Abandono (Cerro).jpg",
+     "pie": "Cristo del Desamparo y Abandono",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Jesús de la Humildad (Cerro) 01.jpg",
+     "pie": "Jesús de la Humildad a su paso por la avenida Ramón y Cajal",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
     }
    ]
   },
@@ -682,7 +1134,20 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaVirgenSanEsteban.jpeg",
+     "pie": "Virgen de San Esteban",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "Virgen de los Desamparados (San Esteban).jpg",
+     "pie": "Virgen de los Desamparados",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "la-candelaria": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Candelaria_(Sevilla)",
@@ -710,7 +1175,50 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaCandelaria1.jpg",
+     "pie": "Paso de Jesús de la Salud",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaCandelaria2.jpg",
+     "pie": "Paso de palio de la Virgen de la Candelaria",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo de la Sangre, Hermandad de la Candelaria (Sevilla).jpg",
+     "pie": "Cristo de la Sangre",
+     "autor": "Jl FilpoC",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Nuestro Padre Jesús de la Salud, Hermandad de la Candelaria (Sevilla).jpg",
+     "pie": "Nuestro Padre Jesús de la Salud",
+     "autor": "Jl FilpoC",
+     "licencia": "CC BY 4.0"
+    },
+    {
+     "archivo": "Cristo de la Sangre (Hermandad de la Candelaria, Sevilla).jpg",
+     "pie": "Cristo de la Sangre (Hermandad de la Candelaria)",
+     "autor": "Jl FilpoC",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Salud Candelaria.jpg",
+     "pie": "Nuestro Padre Jesús de la Salud",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Candelaria Sevilla.jpg",
+     "pie": "María Santísima de la Candelaria",
+     "autor": "Mr tirón 1942",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "san-benito": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Benito_(Sevilla)",
@@ -739,7 +1247,20 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaSanBenito1.jpg",
+     "pie": "San Benito en la calle",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "Palio de la Virgen de la Encarnación.jpg",
+     "pie": "Palio de la Virgen de la Encarnación",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "dulce-nombre": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Dulce_Nombre_(Sevilla)",
@@ -774,6 +1295,42 @@
      "pie": "Paso de palio",
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaBofeta1.jpg",
+     "pie": "Misterio de la Bofetá en la calle",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaBofeta2.jpg",
+     "pie": "Misterio de la Bofetá en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Nuestro Padre Jesús ante Anás.jpg",
+     "pie": "Nuestro Padre Jesús ante Anás",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Cristo del Mayor Dolor, Hermandad del Dulce Nombre (Sevilla).jpg",
+     "pie": "Cristo del Mayor Dolor",
+     "autor": "Anónimo",
+     "licencia": "Dominio público"
+    },
+    {
+     "archivo": "Jesús ante Anás, Sevilla.jpg",
+     "pie": "Paso de misterio: Jesús ante Anás",
+     "autor": "José Luis Filpo Cabana",
+     "licencia": "CC BY 3.0"
+    },
+    {
+     "archivo": "Santísimo Cristo del Mayor Dolor.jpg",
+     "pie": "Santísimo Cristo del Mayor Dolor",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
     }
    ]
   },
@@ -806,6 +1363,24 @@
     {
      "archivo": "Santísimo Cristo de las Almas.jpg",
      "pie": "Cristo de las Almas",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaJavieres1.jpg",
+     "pie": "Los Javieres en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaJavieres2.jpg",
+     "pie": "Los Javieres en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Virgen de Gracia y Amparo.jpg",
+     "pie": "Virgen de Gracia y Amparo",
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
@@ -843,6 +1418,30 @@
      "pie": "Cristo de la Buena Muerte",
      "autor": "Anual",
      "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaEstudiantes1.jpg",
+     "pie": "Los Estudiantes en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaEstudiantes2.jpg",
+     "pie": "Los Estudiantes en la calle",
+     "autor": "Ángel Cachón",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo de la Buena Muerte (Estudiantes).jpg",
+     "pie": "Cristo de la Buena Muerte",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaEstudiantes3.jpg",
+     "pie": "Cristo de la Buena Muerte, Semana Santa 2006",
+     "autor": "autor no declarado",
+     "licencia": "CC BY-SA 3.0"
     }
    ]
   },
@@ -872,7 +1471,20 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Dolores de Santa Cruz, Sevilla.jpg",
+     "pie": "Dolores de Santa Cruz",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de los Dolores de Santa Cruz, Sevilla.jpg",
+     "pie": "Virgen de los Dolores",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "el-carmen-doloroso": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Carmen_(Sevilla)",
@@ -900,7 +1512,44 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "El Carmen en la Campana.jpg",
+     "pie": "El Carmen en la Campana",
+     "autor": "Hermandad del Carmen (Sevilla)",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "El Carmen entrando en la Catedral.jpg",
+     "pie": "El Carmen entrando en la Catedral",
+     "autor": "Hermandad del Carmen (Sevilla)",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen del Carmen Doloroso.jpg",
+     "pie": "Virgen del Carmen Doloroso",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Palio del Carmen saliendo Catedral.jpg",
+     "pie": "Palio del Carmen saliendo de la Catedral",
+     "autor": "Hermandad del Carmen",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Paso de las Negaciones de Pedro.JPG",
+     "pie": "Paso de misterio (Negaciones de Pedro)",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Señor de la Paz.jpg",
+     "pie": "Señor de la Paz",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   "el-buen-fin": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Buen_Fin_(Sevilla)",
@@ -928,7 +1577,50 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaElBuenFin.jpeg",
+     "pie": "El Buen Fin en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaElBuenFin2.jpeg",
+     "pie": "El Buen Fin en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Santísimo Cristo de El Buen Fin (Sevilla).jpg",
+     "pie": "Santísimo Cristo de El Buen Fin",
+     "autor": "José Luis Filpo Cabana",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Misterio del Buen Fin Semana Santa 2025.jpg",
+     "pie": "Paso del Santísimo Cristo del Buen Fin, Semana Santa 2025",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Palio de la Palma Semana Santa 2025.jpg",
+     "pie": "Nuestra Señora de la Palma Coronada, Semana Santa 2025",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Santísimo Cristo del Buen Fin.jpg",
+     "pie": "Santísimo Cristo del Buen Fin",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de la Palma.jpg",
+     "pie": "Virgen de la Palma",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "la-sed": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Sed_(Sevilla)",
@@ -963,6 +1655,18 @@
      "pie": "Cristo de la Sed",
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaLaSed1.jpg",
+     "pie": "La Sed en la calle",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaLaSed2.jpg",
+     "pie": "La Sed en la calle",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
     }
    ]
   },
@@ -992,7 +1696,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaSanBernardo1.jpg",
+     "pie": "Nazarenos junto al paso del Cristo de la Salud",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaSanBernardo2.jpg",
+     "pie": "San Bernardo en la calle",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "Cristo de la Salud (San Bernardo) 02.jpg",
+     "pie": "Cristo de la Salud",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "la-lanzada": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Lanzada_(Sevilla)",
@@ -1020,7 +1743,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaLaLanzada.jpeg",
+     "pie": "La Lanzada en la calle",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaLaLanzada2.jpeg",
+     "pie": "La Lanzada en la calle",
+     "autor": "Lobillo",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo de la Lanzada, Sevilla.jpg",
+     "pie": "Cristo de la Lanzada",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "el-baratillo": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Baratillo_(Sevilla)",
@@ -1055,7 +1797,20 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaElBaratillo.jpeg",
+     "pie": "El Baratillo, nazarenos",
+     "autor": "Ángel Cachón",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "Misterio de la Piedad de Baratillo Semana Santa 2025.jpg",
+     "pie": "Misterio de la Piedad, 2025",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "los-panaderos": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Panaderos_(Sevilla)",
@@ -1094,7 +1849,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Paso de Jesús del Soberano Poder.jpg",
+     "pie": "Paso del Soberano Poder",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Jesús del Soberano Poder 01.jpg",
+     "pie": "Jesús del Soberano Poder",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Arresto de Jesús 01.jpg",
+     "pie": "Arresto de Jesús",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "cristo-de-burgos": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Cristo_de_Burgos_(Sevilla)",
@@ -1122,7 +1896,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaCristoBurgos1.jpg",
+     "pie": "Cristo de Burgos en la calle",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "SemanaSantaCristoBurgos2.jpg",
+     "pie": "Cristo de Burgos en la calle",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "Cristo de Burgos (Sevilla).jpg",
+     "pie": "Cristo de Burgos",
+     "autor": "José Luis Filpo Cabana",
+     "licencia": "CC BY 3.0"
+    }
+   ]
   },
   "siete-palabras": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Siete_Palabras_(Sevilla)",
@@ -1157,7 +1950,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaSietePalabras1.jpg",
+     "pie": "Siete Palabras en la calle",
+     "autor": "Elisabeth Sanchez Mejillas",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaSietePalabras2.jpg",
+     "pie": "Siete Palabras en la calle",
+     "autor": "Elisabeth Sanchez Mejillas",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Cristo de las Siete Palabras.jpg",
+     "pie": "Cristo de las Siete Palabras",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   "los-negritos": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Negritos_(Sevilla)",
@@ -1261,7 +2073,14 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Misterio de Jesús Atado a la Columna Semana Santa 2026.jpg",
+     "pie": "Misterio de Jesús Atado a la Columna, Semana Santa 2026",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY 4.0"
+    }
+   ]
   },
   "montesion": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Monte-Sion",
@@ -1346,6 +2165,24 @@
      "pie": "Jesús del Descendimiento",
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SevillaNazarenoHLaQuintaAangustia04.jpg",
+     "pie": "Nazareno de la Hermandad de la Quinta Angustia",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "Quinta angustia 2016001.jpg",
+     "pie": "Paso de la Quinta Angustia, Iglesia de la Magdalena",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de la Quinta Angustia.jpg",
+     "pie": "Virgen de la Quinta Angustia",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
     }
    ]
   },
@@ -1383,7 +2220,32 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Detalles del Misterio de Jesús con la Cruz al Hombro Semana Santa 2026.jpg",
+     "pie": "Misterio de Jesús con la Cruz al Hombro, Semana Santa 2026",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY 4.0"
+    },
+    {
+     "archivo": "Misterio de la Coronación de Espinas Semana Santa 2025.jpg",
+     "pie": "Misterio de la Coronación de Espinas, Semana Santa 2025",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Nuestra Señora del Valle Coronada Semana Santa 2026.jpg",
+     "pie": "Nuestra Señora del Valle Coronada, Semana Santa 2026",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY 4.0"
+    },
+    {
+     "archivo": "Virgen del Valle.jpg",
+     "pie": "Virgen del Valle",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   "pasion": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Pasi%C3%B3n_(Sevilla)",
@@ -1412,7 +2274,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Cristo de la Pasión en 2017.jpg",
+     "pie": "Paso del Cristo de la Pasión, Semana Santa 2017",
+     "autor": "Elisabeth Sanchez Mejillas",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaPasión1.jpg",
+     "pie": "Virgen de las Mercedes de Pasión, Semana Santa 2015",
+     "autor": "Elisabeth Sanchez Mejillas",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de las Mercedes de Pasión.JPG",
+     "pie": "Virgen de las Mercedes de Pasión",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   "el-silencio": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Silencio_(Sevilla)",
@@ -1441,7 +2322,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Paso de palio, Virgen de la Concepción.jpg",
+     "pie": "Paso de palio de la Virgen de la Concepción",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Ntro Padre Jesús Nazareno Sevilla.jpg",
+     "pie": "Nuestro Padre Jesús Nazareno en el Besapiés 2012",
+     "autor": "Edu2012",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Jesús Nazareo, Sevilla.jpg",
+     "pie": "Jesús Nazareno, Hermandad del Silencio",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "el-gran-poder": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Jes%C3%BAs_del_Gran_Poder",
@@ -1469,7 +2369,14 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "GRAN PODER.jpg",
+     "pie": "Jesús del Gran Poder (Juan de Mesa)",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "la-macarena": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Macarena_(Sevilla)",
@@ -1505,7 +2412,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Macarena 2013 001.jpg",
+     "pie": "Nazarenos de la Hermandad de la Macarena tras la lluvia, 2013",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "ESPERANZA MACARENA.jpg",
+     "pie": "María Santísima de la Esperanza Macarena",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Nuestro Padre Jesús de la Sentencia,Sevilla.jpg",
+     "pie": "Nuestro Padre Jesús de la Sentencia",
+     "autor": "Miquel Gimenez Olive",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   "el-calvario": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Calvario_(Sevilla)",
@@ -1533,7 +2459,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Calvario 2018008.jpg",
+     "pie": "Nazarenos de la cofradía del Calvario",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaCalvario1.jpg",
+     "pie": "Cristo del Calvario, Semana Santa 2005",
+     "autor": "Elisabeth Sanchez Mejillas",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de la Presentación.jpg",
+     "pie": "Virgen de la Presentación, Hermandad del Calvario",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   "esperanza-de-triana": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Esperanza_de_Triana",
@@ -1572,7 +2517,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Esperanza de triana puente de triana 2019An002.jpg",
+     "pie": "Paso de la Virgen de la Esperanza por el puente de Triana, 2019",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Palio de la Esperanza de Triana.jpg",
+     "pie": "Palio de la Esperanza de Triana",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Esperanza de Triana 001.jpg",
+     "pie": "Virgen de la Esperanza de Triana en la capilla de los Marineros",
+     "autor": "Anual",
+     "licencia": "CC BY 3.0"
+    }
+   ]
   },
   "los-gitanos": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Gitanos_(Sevilla)",
@@ -1599,7 +2563,20 @@
      "rasgos": []
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Los gitanos 2013 001.jpg",
+     "pie": "Nazarenos de la Hermandad de los Gitanos",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Virgen de las Angustias (Gitanos)-1.jpg",
+     "pie": "Virgen de las Angustias, Hermandad de los Gitanos",
+     "autor": "Mflito",
+     "licencia": "CC BY 3.0"
+    }
+   ]
   },
   "la-carreteria": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Carreter%C3%ADa_(Sevilla)",
@@ -1638,6 +2615,12 @@
      "pie": "Nazareno",
      "autor": "Albert Besselse",
      "licencia": "CC BY 2.0"
+    },
+    {
+     "archivo": "SeñoraMayorDolor.jpg",
+     "pie": "Señora Mayor Dolor, de la Carretería",
+     "autor": "Roninparable",
+     "licencia": "CC BY 3.0"
     }
    ]
   },
@@ -1660,7 +2643,20 @@
      ]
     }
    ],
-   "fotos": [],
+   "fotos": [
+    {
+     "archivo": "Virgen de la Soledad de San Buenaventura.JPG",
+     "pie": "Virgen de la Soledad de San Buenaventura",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Virgen de la Soledad (Iglesia de San Buenaventura).jpg",
+     "pie": "Virgen de la Soledad, iglesia de San Buenaventura",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
    "nota": "Solo saca un paso."
   },
   "el-cachorro": {
@@ -1694,6 +2690,24 @@
      "archivo": "Hermandad del Cachorro 01.jpg",
      "pie": "Nazarenos",
      "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Paso del Cachorro Semana Santa 2025.jpg",
+     "pie": "Paso del Cachorro, Semana Santa 2025",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Cristo de la expiración (El Cachorro) en Sevilla.jpg",
+     "pie": "Cristo de la Expiración (El Cachorro)",
+     "autor": "albert from The Netherlands",
+     "licencia": "CC BY-SA 2.0"
+    },
+    {
+     "archivo": "Cristo de la Expiración (El Cachorro), Sevilla, España, 2017 01.jpg",
+     "pie": "Cristo de la Expiración, 2017",
+     "autor": "Benjamín Núñez González",
      "licencia": "CC BY-SA 4.0"
     }
    ]
@@ -1735,6 +2749,24 @@
      "archivo": "Paso de Jesús Nazareno 01.jpg",
      "pie": "Paso de Jesús Nazareno",
      "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Paso del Nazareno de La O Semana Santa 2025.jpg",
+     "pie": "Paso del Nazareno de La O, Semana Santa 2025",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Jesús Nazareno (la O) 01.jpg",
+     "pie": "Jesús Nazareno de la O",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Nuestro Padre Jesús Nazareno (LA O).jpg",
+     "pie": "Nuestro Padre Jesús Nazareno de La O",
+     "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
    ]
@@ -1785,7 +2817,14 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "SemanaSantaSevillaMontserrat1.jpg",
+     "pie": "Semana Santa de Montserrat",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    }
+   ]
   },
   "la-mortaja": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Sagrada_Mortaja_(Sevilla)",
@@ -1807,7 +2846,20 @@
      ]
     }
    ],
-   "fotos": [],
+   "fotos": [
+    {
+     "archivo": "Cofradía de La Mortaja, Sevilla.jpg",
+     "pie": "Cofradía de La Mortaja",
+     "autor": "PEPE GADEIRAS",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaSagradaMortaja1.jpg",
+     "pie": "Semana Santa, Sagrada Mortaja",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    }
+   ],
    "nota": "Solo saca un paso."
   },
   "el-sol": {
@@ -1841,6 +2893,24 @@
      "pie": "Paso de la Virgen del Sol",
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaSol1.jpg",
+     "pie": "Semana Santa, Hermandad del Sol",
+     "autor": "Elisabeth Sanchez Mejillas",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaSol2.jpg",
+     "pie": "Semana Santa, Hermandad del Sol",
+     "autor": "Elisabeth Sanchez Mejillas",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen del Sol.jpg",
+     "pie": "Virgen del Sol",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
     }
    ]
   },
@@ -1873,6 +2943,18 @@
     {
      "archivo": "Virgen de la Soledad (Servitas).jpg",
      "pie": "Virgen de la Soledad",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Servitas 01.JPG",
+     "pie": "Hermandad de los Servitas",
+     "autor": "autor no declarado",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "La Piedad (Sevitas) 01.jpg",
+     "pie": "La Piedad (Servitas)",
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
     }
@@ -1918,6 +3000,24 @@
      "pie": "Paso del Sagrado Decreto",
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Misterio del Sagrado Decreto de la Trinidad Semana Santa 2026.jpg",
+     "pie": "Misterio del Sagrado Decreto de la Trinidad, 2026",
+     "autor": "Cofrades 2020 sevilla",
+     "licencia": "CC BY 4.0"
+    },
+    {
+     "archivo": "Trinidad (Sevilla) 02.jpg",
+     "pie": "Trinidad (Sevilla)",
+     "autor": "autor no declarado",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Trinidad (Sevilla).jpg",
+     "pie": "Trinidad (Sevilla)",
+     "autor": "autor no declarado",
+     "licencia": "CC BY-SA 4.0"
     }
    ]
   },
@@ -1947,7 +3047,32 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Nazarenos Hermandad Santo Entierro Sevilla.jpg",
+     "pie": "Nazarenos del Santo Entierro",
+     "autor": "Kespito",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Santo Entierro (Sevilla).jpg",
+     "pie": "Santo Entierro (Sevilla)",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Santo Entierro (Sevilla) 01.jpg",
+     "pie": "Santo Entierro (Sevilla)",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SemanaSantaSevillaSantoEntierro01.jpg",
+     "pie": "Semana Santa, Santo Entierro",
+     "autor": "autor no declarado",
+     "licencia": "CC BY 2.0"
+    }
+   ]
   },
   "soledad-de-san-lorenzo": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Soledad_de_San_Lorenzo_(Sevilla)",
@@ -1969,7 +3094,20 @@
      ]
     }
    ],
-   "fotos": [],
+   "fotos": [
+    {
+     "archivo": "Paso de la Soledad de San Lorenzo.jpg",
+     "pie": "Paso de la Soledad de San Lorenzo",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de la Soledad de San Lorenzo.jpg",
+     "pie": "Virgen de la Soledad de San Lorenzo",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
    "nota": "Solo saca un paso."
   },
   "la-resurreccion": {
@@ -2001,6 +3139,12 @@
      "archivo": "Jesucristo Resucitado.jpg",
      "pie": "Cristo Resucitado",
      "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen de la Aurora, Hermandad de la Resurrección.jpg",
+     "pie": "Virgen de la Aurora, Hermandad de la Resurrección",
+     "autor": "PEPE GADEIRAS",
      "licencia": "CC BY-SA 4.0"
     }
    ]
@@ -2062,7 +3206,14 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Jesús de Nazaret (Sevilla).jpg",
+     "pie": "Jesús de Nazaret, Pino Montano",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   {
    "slug": "la-mision",
@@ -2085,7 +3236,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Misterio de la Hermandad de la Misión de Sevilla.jpg",
+     "pie": "Misterio de la Hermandad de la Misión",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Jesús de la Misión.jpg",
+     "pie": "Jesús de la Misión",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Santo Cristo de la Misión.jpg",
+     "pie": "Santo Cristo de la Misión",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   {
    "slug": "dulce-nombre-bellavista",
@@ -2119,7 +3289,26 @@
      ]
     }
    ],
-   "fotos": [],
+   "fotos": [
+    {
+     "archivo": "Misterio de la Hermandad de Bellavista.JPG",
+     "pie": "Misterio de la Hermandad de Bellavista",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cristo de Salud y Remedios (Hdad. de Bellavista).JPG",
+     "pie": "Cristo de Salud y Remedios (Bellavista)",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Virgen del Dulce Nombre (Bellavista).jpg",
+     "pie": "Virgen del Dulce Nombre (Bellavista)",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ],
    "nota": "La hermandad tiene proyectado un palio nuevo; los rasgos del palio pueden cambiar."
   },
   {
@@ -2148,7 +3337,32 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Paso del Stmo Cristo de la Corona 2024.jpg",
+     "pie": "Paso del Santísimo Cristo de la Corona, 2024",
+     "autor": "J sevillista",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Paso del Cristo de la Corona 2025.jpg",
+     "pie": "Paso del Cristo de la Corona, 2025",
+     "autor": "J sevillista",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Cristo de la Corona - 2025.jpg",
+     "pie": "Cristo de la Corona, 2025",
+     "autor": "J sevillista",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Primer plano 2025.jpg",
+     "pie": "Primer plano del Cristo de la Corona, 2025",
+     "autor": "J sevillista",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
   },
   {
    "slug": "pasion-y-muerte",
@@ -2175,7 +3389,20 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Cristo de Pasión y Muerte.jpg",
+     "pie": "Cristo de Pasión y Muerte",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Santisimo Cristo de Pasión y Muerte.jpg",
+     "pie": "Santísimo Cristo de Pasión y Muerte",
+     "autor": "Jatrobat",
+     "licencia": "CC BY 3.0"
+    }
+   ]
   },
   {
    "slug": "padre-pio",
@@ -2271,7 +3498,26 @@
      ]
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Misterio de la Hermandad de Toreblanca.JPG",
+     "pie": "Misterio de la Hermandad de Torreblanca",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Cautivo ante Pilatos (Torreblanca).jpg",
+     "pie": "Cautivo ante Pilatos (Torreblanca)",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Virgen de los Dolores (Torreblanca).jpg",
+     "pie": "Virgen de los Dolores (Torreblanca)",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   {
    "slug": "san-jose-obrero",
@@ -2301,7 +3547,20 @@
      "rasgos": []
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Hermandad san jose obrero sevilla 001.jpg",
+     "pie": "Hermandad de San José Obrero",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Hermandad san jose obrero sevilla 002.jpg",
+     "pie": "Hermandad de San José Obrero",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   },
   {
    "slug": "divino-perdon",
@@ -2325,7 +3584,14 @@
      "rasgos": []
     }
    ],
-   "fotos": []
+   "fotos": [
+    {
+     "archivo": "Cristo del Divino Perdón.JPG",
+     "pie": "Cristo del Divino Perdón",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
   }
  ]
 }

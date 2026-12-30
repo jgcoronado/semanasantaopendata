@@ -9,10 +9,11 @@ const {
   anioActivo = null,
   comparativaActiva = false,
   hermandadesActiva = false,
-  guiaActiva = false,
+  // Página fuera del dominio principal: no se indexa y su URL canónica es esta.
+  urlPrivada = null,
 } = Astro.props;
 
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonical = urlPrivada ?? new URL(Astro.url.pathname, Astro.site);
 const anioActual = new Date().getFullYear();
 
 const aniosAsc = [...anios].map((a) => a.anio).sort((x, y) => x - y);
@@ -28,7 +29,7 @@ const listaAnios = aniosAsc.length <= 1 ? String(aniosAsc[0] ?? '') : aniosAsc.s
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta name="theme-color" content="#5b2a86" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={urlPrivada ? 'noindex, nofollow' : 'index, follow'} />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -60,7 +61,6 @@ const listaAnios = aniosAsc.length <= 1 ? String(aniosAsc[0] ?? '') : aniosAsc.s
             return <a href={`/${a.slug}/`} class={esActivo ? 'activo' : ''} aria-current={esActivo ? 'page' : undefined}>{a.anio}</a>;
           })}
           <a href="/hermandades/" class={hermandadesActiva ? 'activo' : ''} aria-current={hermandadesActiva ? 'page' : undefined}>Hermandades</a>
-          <a href="/guia/" class={guiaActiva ? 'activo' : ''} aria-current={guiaActiva ? 'page' : undefined}>Guía</a>
           <a href="/comparativa/" class={comparativaActiva ? 'activo' : ''} aria-current={comparativaActiva ? 'page' : undefined}>Comparativa</a>
         </nav>
       </div>
