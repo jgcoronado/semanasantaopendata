@@ -52,6 +52,13 @@ const semana = dias.map((d) => ({
 
 const jornadas = [...visperas, ...semana];
 const TIPOS = { misterio: 'Misterio', cristo: 'Cristo', palio: 'Palio', otro: 'Paso' };
+// Búsqueda de imágenes en las webs de origen: se enlaza, no se copia ninguna foto ajena.
+const SITIOS = ['hilocofrade.com', 'elforocofrade.es', 'hermandades-de-sevilla.org', 'pasionensevilla.tv', 'diariodesevilla.es'];
+const BUSQUEDAS = ['titulares', 'pasos', 'nazarenos'];
+const buscar = (nombre, que) => {
+  const q = `"${nombre}" Sevilla hermandad ${que} (${SITIOS.map((s) => `site:${s}`).join(' OR ')})`;
+  return `https://www.google.com/search?udm=2&q=${encodeURIComponent(q)}`;
+};
 const commons = (archivo) => encodeURIComponent(archivo.replaceAll(' ', '_'));
 
 const title = 'Guía para identificar las cofradías de Sevilla: nazarenos y pasos';
@@ -133,6 +140,13 @@ const description =
                 </div>
               )}
 
+              <p class="guia-buscar">
+                Ver fotos:
+                {BUSQUEDAS.map((que) => (
+                  <a href={buscar(h.nombre, que)} rel="noopener" target="_blank">{que}<span class="visualmente-oculto"> de {h.nombre} (abre en nueva pestaña)</span></a>
+                ))}
+              </p>
+
               <p class="guia-fuente">
                 <a href={h.fuente} rel="noopener" target="_blank">Fuente de la descripción</a>
                 {h.ficha && <> · <a href={h.ficha}>Datos de la hermandad</a></>}
@@ -183,6 +197,8 @@ const description =
   .guia-fotos figure { margin: 0; font-size: 0.8rem; }
   .guia-fotos img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; background: var(--fondo-alt); }
   .guia-fotos small { display: block; color: var(--gris); font-size: 0.72rem; }
+  .guia-buscar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: 0.85rem; padding: 0.8rem 0.8rem 0; margin: 0; }
+  .guia-buscar a { border: 1px solid var(--linea); border-radius: 999px; padding: 0.2rem 0.65rem; text-decoration: none; }
   .guia-fuente { font-size: 0.8rem; padding: 0.6rem 0.8rem; margin: 0; }
   .guia-creditos { font-size: 0.85rem; color: var(--gris); margin-top: 1.5rem; }
 </style>
