@@ -1,4 +1,6 @@
 ---
+import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
 import Nazareno from '../../components/Nazareno.astro';
 import guia from '../../data/guia.json';
@@ -52,6 +54,16 @@ const semana = dias.map((d) => ({
 
 const jornadas = [...visperas, ...semana];
 const TIPOS = { misterio: 'Misterio', cristo: 'Cristo', palio: 'Palio', otro: 'Paso' };
+// Las miniaturas se sirven desde la propia web: pedidas en caliente a Wikimedia, muchas fallaban.
+// Se descargan con `node scripts/descargar-fotos-guia.mjs`.
+const miniatura = (archivo) => {
+  const nombre = createHash('md5').update(archivo).digest('hex').slice(0, 12) + '.jpg';
+  if (!existsSync(`public/guia/fotos/${nombre}`)) {
+    throw new Error(`Guía: falta la miniatura de «${archivo}». Ejecuta node scripts/descargar-fotos-guia.mjs`);
+  }
+  return `/guia/fotos/${nombre}`;
+};
+
 // Búsqueda de imágenes en las webs de origen: se enlaza, no se copia ninguna foto ajena.
 const SITIOS = ['hilocofrade.com', 'elforocofrade.es', 'hermandades-de-sevilla.org', 'pasionensevilla.tv', 'diariodesevilla.es'];
 const BUSQUEDAS = ['titulares', 'pasos', 'nazarenos'];
@@ -132,7 +144,7 @@ const description =
                   {h.fotos.map((f) => (
                     <figure>
                       <a href={`https://commons.wikimedia.org/wiki/File:${commons(f.archivo)}`} rel="noopener" target="_blank">
-                        <img src={`https://commons.wikimedia.org/wiki/Special:FilePath/${commons(f.archivo)}?width=500`} alt={`${f.pie}, ${h.nombre}`} loading="lazy" decoding="async" />
+                        <img src={miniatura(f.archivo)} alt={`${f.pie}, ${h.nombre}`} loading="lazy" decoding="async" />
                       </a>
                       <figcaption>{f.pie}<small>{f.autor} · {f.licencia}</small></figcaption>
                     </figure>
