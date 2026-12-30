@@ -20,6 +20,8 @@ export default {
     const esGuia = /^\/guia(\/|$)/i.test(ruta);
 
     if (url.hostname === GUIA) {
+      // Miniaturas de la guía.
+      if (ruta.startsWith('/guia/fotos/')) return env.ASSETS.fetch(request);
       if (ruta === '/') return env.ASSETS.fetch(new Request(new URL('/guia/', url), request));
       if (esGuia) return Response.redirect(`https://${GUIA}/`, 301);
       // Favicon y demás ficheros sueltos se sirven aquí; las páginas, en el dominio principal.
