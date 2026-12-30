@@ -21,7 +21,8 @@
       "Los apóstoles Pedro, Santiago y Juan llevan palmas",
       "Niños hebreos rodean la escena",
       "Zaqueo, figura del siglo XVII"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora del Sol"
     }
    ],
    "fotos": [
@@ -37,6 +38,14 @@
      "autor": "Ángel Chacón",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "cruz": "CC. y TT. Sagrada Columna y Azotes",
+   "descripcion": "Abre el Domingo de Ramos con nazarenos de blanco, muchos de ellos niños. Un solo paso: Jesús entrando en Jerusalén a lomos de una borriquita, con apóstoles y niños hebreos alrededor. Si ves palmas y una escena alegre, sin cruz ni soldados, es esta. Comparte hermandad con El Amor, que viste de negro.",
+   "templo": "Iglesia Colegial del Divino Salvador",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Amor_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-cena": {
@@ -56,7 +65,8 @@
      "rasgos": [
       "La mesa de la Última Cena con los doce apóstoles",
       "Cuatro faroles estofados y cuatro jarras de plata"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora de la Victoria – Las Cigarreras –"
     },
     {
      "tipo": "cristo",
@@ -64,15 +74,19 @@
      "rasgos": [
       "Cuatro evangelistas sentados en las esquinas",
       "Monte y apliques de plata"
-     ]
+     ],
+     "musica": "Capilla Musical y Escolanía"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora del Subterráneo",
      "rasgos": [
+      "Frontal: bambalinas moradas con fleco de bellota; techo rojo oscuro",
+      "Faroles de cola rematados con coronas",
       "Palio de terciopelo rojo oscuro bordado en oro",
       "Bambalinas moradas y doce varales"
-     ]
+     ],
+     "musica": "Banda de Música del Maestro Tejera"
     }
    ],
    "fotos": [
@@ -112,6 +126,14 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos blancos con botonadura roja y tres pasos. El primero es inconfundible: la mesa de la Última Cena con los doce apóstoles sentados. Después va un Cristo sentado y pensativo, el de la Humildad y Paciencia, y por último el palio de la Virgen del Subterráneo, con terciopelo rojo oscuro y bambalinas moradas.",
+   "templo": "Iglesia de los Terceros",
+   "barrio": "Santa Catalina",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Cena_(Sevilla)",
+    "https://sagradacenadesevilla.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "jesus-despojado": {
@@ -132,14 +154,18 @@
      "rasgos": [
       "Centurión, soldado y tres sayones; uno lleva un cáliz",
       "Canastilla de caoba con cartelas doradas"
-     ]
+     ],
+     "musica": "Agr. Musical Virgen de los Reyes"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de los Dolores y Misericordia, con San Juan",
      "rasgos": [
+      "Sin corona: sale con diadema",
+      "Respiraderos de plata con arcángeles",
       "Bambalinas y manto azul oscuro bordados en oro"
-     ]
+     ],
+     "musica": "Banda de Música Sinfónica del Liceo Municipal de la Música de Moguer"
     }
    ],
    "fotos": [
@@ -173,6 +199,15 @@
      "autor": "Despojaotrianero",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil Virgen de los Reyes",
+   "descripcion": "Se reconoce por el hábito: túnica crema con antifaz y capa negros, con el escudo mercedario en el pecho. El misterio muestra el momento en que despojan a Jesús de sus vestiduras, entre soldados y sayones. La Virgen de los Dolores y Misericordia va con San Juan bajo un palio azul muy oscuro, de aire romántico.",
+   "templo": "Capilla del Mayor Dolor",
+   "barrio": "Arenal",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Jes%C3%BAs_Despojado_(Sevilla)",
+    "https://jesusdespojado.org/paso-de-misterio/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-hiniesta": {
@@ -197,16 +232,19 @@
      "tipo": "cristo",
      "titulares": "Cristo de la Buena Muerte",
      "rasgos": [
+      "María Magdalena arrodillada al pie de la cruz",
       "Crucificado sobre paso de caoba con apliques de plata",
       "Cuatro hachones"
-     ]
+     ],
+     "musica": "Agr. Musical Santa María Magdalena de Arahal"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Hiniesta",
      "rasgos": [
       "Palio y manto azules bordados en plata, no en oro"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de Mairena del Alcor"
     }
    ],
    "fotos": [
@@ -235,7 +273,16 @@
      "licencia": "CC BY-SA 4.0"
     }
    ],
-   "nota": "La fuente se contradice en el color del antifaz del cortejo de Cristo (azul o blanco)."
+   "nota": "La fuente se contradice en el color del antifaz del cortejo de Cristo (azul o blanco).",
+   "cruz": "Agr. Musical Juvenil Santa María Magdalena de Arahal o Agr. Musical Juvenil María Santísima de las Angustias Coronada",
+   "descripcion": "Domina el azul. Primero un crucificado, el Cristo de la Buena Muerte, con María Magdalena arrodillada a sus pies sobre un paso de caoba con cuatro hachones. Detrás, el palio de la Virgen de la Hiniesta: terciopelo azul bordado en plata, algo que lo separa de los muchos palios bordados en oro.",
+   "templo": "Iglesia de San Julián",
+   "barrio": "Santa Marina - San Julián",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Hiniesta_(Sevilla)",
+    "http://www.hermandaddelahiniesta.es/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   "la-paz": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Paz_(Sevilla)",
@@ -264,7 +311,8 @@
      "rasgos": [
       "Dos sayones cargan la cruz",
       "Cirios rojos en el último tramo"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestra Señora de la Encarnación – San Benito –"
     },
     {
      "tipo": "palio",
@@ -273,7 +321,8 @@
       "Lleva una ramita de olivo en la mano izquierda",
       "Orfebrería plateada con escudos y patronas militares",
       "Cirios azules en el último tramo"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de La Puebla del Río"
     }
    ],
    "fotos": [
@@ -331,6 +380,14 @@
      "autor": "Carlos Ruiz Nieto",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Juvenil de la Centuria Romana Macarena",
+   "descripcion": "Hermandad de nazarenos completamente blancos que pasa por el Parque de María Luisa. Cristo de la Victoria carga la cruz mientras dos sayones la sujetan. La Virgen de la Paz se distingue porque lleva una ramita de olivo en la mano y por su orfebrería plateada: es un palio muy claro y luminoso.",
+   "templo": "Parroquia de San Sebastián",
+   "barrio": "Porvenir",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Paz_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "san-roque": {
@@ -356,16 +413,20 @@
      "tipo": "cristo",
      "titulares": "Jesús de las Penas",
      "rasgos": [
+      "Seis faroles dorados y 24 codales rojos",
       "Nazareno con la cruz a cuestas, ayudado por Simón de Cirene",
       "Cirios rojos"
-     ]
+     ],
+     "musica": "CC. y TT. Jesús Nazareno de Huelva"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de Gracia y Esperanza",
      "rasgos": [
+      "Faldones de terciopelo verde; escudo en el frontal de las bambalinas",
       "Cirios verdes en el palio"
-     ]
+     ],
+     "musica": "Banda de Música de la Cruz Roja"
     }
    ],
    "fotos": [
@@ -411,6 +472,15 @@
      "autor": "Ángel Chacón",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil María Santísima de las Angustias Coronada",
+   "descripcion": "Túnica y capa blancas; el antifaz cambia según el tramo: morado con el Señor y verde con la Virgen. Jesús de las Penas avanza con la cruz a cuestas ayudado por Simón de Cirene, sobre un paso con seis faroles. La Virgen de Gracia y Esperanza se reconoce por la cera verde y los faldones verdes.",
+   "templo": "Parroquia de San Roque",
+   "barrio": "Puerta Osario",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_San_Roque_(Sevilla)",
+    "https://hermandadsanroque.com/paso-de-ntro-padre-jesus-de-las-penas-2/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-estrella": {
@@ -439,15 +509,18 @@
       "Cristo sentado y rezando",
       "Dos sayones y un soldado romano",
       "Paso dorado con candelabros de guardabrisas"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora del Rosario Coronada de Cádiz"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora de la Estrella, «la Valiente»",
      "rasgos": [
+      "Lleva un relicario en la mano derecha",
       "Palio y manto azules bordados en oro",
       "Cera azulada"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora de la Oliva de Salteras"
     }
    ],
    "fotos": [
@@ -481,6 +554,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Nuestro Padre Jesús en su Prendimiento de Dos Hermanas",
+   "descripcion": "Cruza desde Triana. El Cristo de las Penas no carga la cruz: está sentado sobre una roca, rezando con las manos juntas, mientras preparan su crucifixión. La Virgen de la Estrella, «la Valiente», lleva un relicario en la mano derecha y palio azul bordado en oro. Antifaz morado en el Señor y azul en la Virgen.",
+   "templo": "Capilla de la Estrella (calle San Jacinto)",
+   "barrio": "Triana",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Estrella_(Sevilla)",
+    "https://hermandad-estrella.org/nuestro-padre-jesus-de-las-penas/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-amargura": {
@@ -500,7 +582,8 @@
      "rasgos": [
       "Herodes en su trono de juez, con soldados romanos, sayones y hebreos",
       "Paso dorado de rocalla con candelabros de guardabrisas"
-     ]
+     ],
+     "musica": "CC. y TT. Santísimo Cristo de las Tres Caídas – Esperanza de Triana –"
     },
     {
      "tipo": "palio",
@@ -508,7 +591,8 @@
      "rasgos": [
       "San Juan va junto a la Virgen bajo el mismo palio",
       "Palio y manto de terciopelo granate bordados en oro"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora del Carmen de Salteras"
     }
    ],
    "fotos": [
@@ -542,6 +626,13 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos blancos con la cruz de San Juan roja en el pecho. El misterio es el desprecio de Herodes: el rey en su trono, soldados y sayones, sobre un paso dorado de rocalla. En el palio, de terciopelo granate y oro, la Virgen no va sola: San Juan le habla a su lado.",
+   "templo": "Iglesia de San Juan de la Palma",
+   "barrio": "Feria",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Amargura_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-amor": {
@@ -561,14 +652,16 @@
      "rasgos": [
       "Crucificado de Juan de Mesa",
       "Avanza sin música"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora del Socorro",
      "rasgos": [
       "Palio de cajón según el diseño de Juan de Mesa"
-     ]
+     ],
+     "musica": "Banda de Música María Santísima de la Victoria – Las Cigarreras –"
     }
    ],
    "fotos": [
@@ -590,6 +683,13 @@
      "autor": "CarlosRuizNieto",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos de ruan negro de cola, el contraste más fuerte del Domingo de Ramos. El Cristo del Amor, gran crucificado de Juan de Mesa, avanza sin música sobre un paso de Ruiz Gijón. Detrás, la Virgen del Socorro en palio de cajón. Recogimiento en mitad de un día festivo.",
+   "templo": "Iglesia Colegial del Divino Salvador",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Amor_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "san-pablo": {
@@ -609,15 +709,25 @@
      "titulares": "Jesús Cautivo y Rescatado",
      "rasgos": [
       "Jesús cautivo con Herodes, Caifás, dos romanos y un sanedrita"
-     ]
+     ],
+     "musica": "Agr. Musical Santa María Magdalena de Arahal o Agr. Musical Virgen de los Reyes"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Rosario Doloroso",
-     "rasgos": []
+     "rasgos": [],
+     "musica": "Banda de Música de la Asociación Filarmónica Cultural Santa María de las Nieves de Olivares o Banda de Música Municipal de La Puebla del Río"
     }
    ],
-   "fotos": []
+   "fotos": [],
+   "cruz": "Agr. Musical Juvenil Santa María Magdalena de Arahal o Agr. Musical Juvenil Virgen de los Reyes",
+   "descripcion": "Hermandad de barrio con nazarenos de túnica y capa crema y antifaz negro con la cruz trinitaria. En el misterio, Jesús maniatado está ante Herodes y Caifás, con romanos y un sanedrita. Le sigue el palio de la Virgen del Rosario Doloroso.",
+   "templo": "Parroquia de San Ignacio de Loyola",
+   "barrio": "Polígono de San Pablo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_San_Pablo_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   "redencion": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Redenci%C3%B3n_(Sevilla)",
@@ -642,14 +752,16 @@
       "Judas besa a Jesús ante cinco apóstoles",
       "Un olivo sobre el paso",
       "Arcángeles en las esquinas"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestro Padre Jesús de la Redención"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Rocío",
      "rasgos": [
       "Palio de malla bordado en oro con caídas de terciopelo verde"
-     ]
+     ],
+     "musica": "Banda de Música de la Cruz Roja"
     }
    ],
    "fotos": [
@@ -665,6 +777,14 @@
      "autor": "Ángel Chacón",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil María Santísima del Rocío",
+   "descripcion": "Representa el beso de Judas: se ve a Judas acercarse a Jesús ante los apóstoles, con un olivo en el paso y arcángeles en las esquinas. La Virgen del Rocío va bajo un palio de malla con caídas y manto verdes. Antifaz morado con el Señor y verde con la Virgen.",
+   "templo": "Iglesia de Santiago Apóstol",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Redenci%C3%B3n_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "santa-genoveva": {
@@ -683,15 +803,20 @@
      "tipo": "cristo",
      "titulares": "Jesús Cautivo",
      "rasgos": [
+      "Ángeles en las cuatro esquinas",
       "Cristo solo, de pie y maniatado, con túnica morada"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestro Padre Jesús de la Pasión de Linares"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de las Mercedes",
      "rasgos": [
+      "Palio de terciopelo rojo y malla, con el escudo de la Merced en las bambalinas",
+      "Cera rizada y claveles blancos",
       "Manto granate bordado"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora del Carmen de Salteras"
     }
    ],
    "fotos": [
@@ -713,6 +838,15 @@
      "autor": "autor no declarado",
      "licencia": "CC BY 2.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil María Santísima de las Angustias Coronada",
+   "descripcion": "Viene del Tiro de Línea con un cortejo muy largo. El Cristo Cautivo es fácil de recordar: Jesús solo, de pie, maniatado y con túnica morada, con ángeles en las esquinas. La Virgen de las Mercedes va bajo palio rojo, con cera rizada y claveles blancos. Nazarenos con túnica blanca, antifaz y capa negros.",
+   "templo": "Parroquia de Santa Genoveva",
+   "barrio": "Tiro de Línea",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Santa_Genoveva_(Sevilla)",
+    "https://www.santagenoveva.com/paso-de-ntro-padre-jesus-cautivo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "santa-marta": {
@@ -731,7 +865,8 @@
       "Traslado de Cristo muerto al sepulcro",
       "Ángeles que sostienen faroles plateados",
       "Santa Marta lleva los clavos"
-     ]
+     ],
+     "musica": "Silencio"
     }
    ],
    "fotos": [
@@ -766,7 +901,14 @@
      "licencia": "CC BY-SA 3.0"
     }
    ],
-   "nota": "Solo saca un paso."
+   "nota": "Solo saca un paso.",
+   "descripcion": "Un único paso y silencio. Representa el traslado de Cristo muerto al sepulcro, con la Virgen de las Penas y Santa Marta, entre faroles plateados sostenidos por ángeles. Los nazarenos van de negro. Si ves un entierro en marcha, sin música, un lunes, es Santa Marta.",
+   "templo": "Parroquia de San Andrés",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Santa_Marta_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   "san-gonzalo": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Gonzalo_(Sevilla)",
@@ -783,15 +925,18 @@
      "titulares": "Jesús del Soberano Poder ante Caifás",
      "rasgos": [
       "Juicio ante Caifás, con un soldado con soga y un esclavo que sostiene el libro de la ley"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora de la Victoria – Las Cigarreras –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Salud",
      "rasgos": [
+      "Frontal bordado en oro con un escudo de plata",
       "Palio de malla bordado en oro",
       "Manto blanco bordado en oro"
-     ]
+     ],
+     "musica": "Banda de Música Santa Ana de Dos Hermanas"
     }
    ],
    "fotos": [
@@ -825,6 +970,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Sagrada Columna y Azotes",
+   "descripcion": "Llega desde Triana (barrio León) con nazarenos completamente blancos. El misterio es el juicio ante Caifás: el sumo sacerdote en su trono y Jesús en pie, sobre un paso de cedro con muchas luces. La Virgen de la Salud lleva palio de malla bordado en oro y candelabros de cola muy amplios.",
+   "templo": "Parroquia de San Gonzalo",
+   "barrio": "Triana",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_San_Gonzalo_(Sevilla)",
+    "https://www.hermandaddesangonzalo.es/paso-de-cristo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "vera-cruz": {
@@ -843,14 +997,16 @@
      "rasgos": [
       "Crucificado del siglo XVI sobre paso de caoba",
       "Dos ángeles ceriferarios"
-     ]
+     ],
+     "musica": "Capilla Musical"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de las Tristezas",
      "rasgos": [
       "Corona y puñal de plata"
-     ]
+     ],
+     "musica": "Capilla Musical"
     }
    ],
    "fotos": [
@@ -884,6 +1040,14 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Cortejo sobrio de ruan negro. El Cristo es pequeño, menor que el natural, de comienzos del siglo XVI, sobre un paso de caoba con dos ángeles ceriferarios. Le acompaña música de capilla. La Virgen de las Tristezas lleva puñal y corona de plata. Todo es reducido y antiguo.",
+   "templo": "Capilla del Dulce Nombre de Jesús",
+   "barrio": "San Vicente",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Vera_Cruz_(Sevilla)",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/lunes-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "las-penas": {
@@ -900,9 +1064,12 @@
      "tipo": "cristo",
      "titulares": "Jesús de las Penas",
      "rasgos": [
+      "Jesús caído bajo una cruz de carey y plata",
+      "Cera morada",
       "Cuatro evangelistas sentados en las esquinas",
       "Numerosos ángeles en el paso"
-     ]
+     ],
+     "musica": "Capilla Musical"
     },
     {
      "tipo": "palio",
@@ -910,7 +1077,8 @@
      "rasgos": [
       "Bambalinas de terciopelo rojo con borlones de oro",
       "Manto azul oscuro"
-     ]
+     ],
+     "musica": "Banda de Música del Maestro Tejera"
     }
    ],
    "fotos": [
@@ -938,6 +1106,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos negros. El Señor de las Penas aparece caído bajo una cruz de carey y plata, sobre un paso neobarroco con evangelistas en las esquinas y cera morada. La Virgen de los Dolores lleva palio de terciopelo rojo con borlones de oro y, detrás, manto azul oscuro: ese contraste la identifica.",
+   "templo": "Parroquia de San Vicente",
+   "barrio": "San Vicente",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_las_Penas_(Sevilla)",
+    "https://www.hermandaddelaspenas.es/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/lunes-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "las-aguas": {
@@ -956,14 +1133,17 @@
      "rasgos": [
       "Crucificado con un ángel que sostiene un cáliz",
       "La Magdalena y San Juan al pie de la cruz"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora del Rosario Coronada de Cádiz"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de Guadalupe",
      "rasgos": [
+      "Rosa de plata dorada en el frente",
       "Palio y manto azules; bambalinas bordadas en oro"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de Mairena del Alcor"
     }
    ],
    "fotos": [
@@ -985,6 +1165,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Juvenil de la Centuria Romana Macarena",
+   "descripcion": "Túnica blanca con antifaz morado. El paso de Cristo es un calvario completo: crucificado, ángel con cáliz, la Magdalena, San Juan y, bajo el mismo paso, la Virgen del Mayor Dolor. Detrás, la Virgen de Guadalupe en palio azul, con una rosa de plata dorada al frente.",
+   "templo": "Capilla de Nuestra Señora del Rosario",
+   "barrio": "Arenal",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_las_Aguas_(Sevilla)",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/lunes-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-museo": {
@@ -1009,8 +1198,10 @@
      "tipo": "cristo",
      "titulares": "Cristo de la Expiración",
      "rasgos": [
+      "Avanza en silencio",
       "Crucificado vivo, con el cuerpo retorcido en postura manierista"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
@@ -1018,7 +1209,8 @@
      "rasgos": [
       "La Asunción bordada en el techo del palio",
       "Virgen del Pilar de plata en el frente"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora de la Oliva de Salteras"
     }
    ],
    "fotos": [
@@ -1046,6 +1238,14 @@
      "autor": "Ángel Chacón",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "descripcion": "Nazarenos negros. El Cristo de la Expiración se reconoce al instante: crucificado aún vivo, con el cuerpo retorcido en una postura muy marcada, y avanza en silencio. La Virgen de las Aguas lleva una pequeña Virgen del Pilar de plata en el frente del paso y la Asunción en el techo del palio.",
+   "templo": "Capilla del Museo",
+   "barrio": "Museo - Magdalena",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Museo_(Sevilla)",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/lunes-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-cerro": {
@@ -1060,19 +1260,27 @@
     {
      "tipo": "cristo",
      "titulares": "Jesús de la Humildad",
-     "rasgos": []
+     "rasgos": [
+      "Nazareno de pie con la cruz al hombro, sobre paso barroco"
+     ],
+     "musica": "CC. y TT. Jesús Nazareno de Huelva"
     },
     {
      "tipo": "cristo",
      "titulares": "Cristo del Desamparo y Abandono",
-     "rasgos": []
+     "rasgos": [
+      "Longinos, soldados romanos y un sayón; paso de caoba negra"
+     ],
+     "musica": "CC. y TT. de la Centuria Romana Macarena"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora de los Dolores",
      "rasgos": [
+      "Palio de terciopelo burdeos; bambalina central bordada en oro",
       "Manto de terciopelo negro bordado en oro"
-     ]
+     ],
+     "musica": "Banda de Música de la Asociación Filarmónica Cultural Santa María de las Nieves de Olivares"
     }
    ],
    "fotos": [
@@ -1106,6 +1314,16 @@
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Nuestra Señora de los Ángeles",
+   "descripcion": "Abre el Martes Santo desde el Cerro del Águila, con túnicas y capas blancas y antifaz burdeos. Tres pasos: un Nazareno de la Humildad con la cruz al hombro, el Cristo del Desamparo con Longinos y soldados sobre caoba negra, y el palio burdeos de la Virgen de los Dolores, con manto negro bordado en oro.",
+   "templo": "Parroquia de Nuestra Señora de los Dolores",
+   "barrio": "Cerro del Águila",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Cerro_(Sevilla)",
+    "http://www.doloresdelcerro.com/",
+    "https://www.hermandades-de-sevilla.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "san-esteban": {
@@ -1122,16 +1340,19 @@
      "tipo": "misterio",
      "titulares": "Jesús de la Salud y Buen Viaje",
      "rasgos": [
+      "Clámide púrpura y una caña como cetro",
       "Cristo sentado sobre un taburete",
       "Soldado romano, dos sayones y un hebreo"
-     ]
+     ],
+     "musica": "Agr. Musical Virgen de los Reyes"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de los Desamparados",
      "rasgos": [
       "Palio de terciopelo burdeos liso con bordados en las bambalinas"
-     ]
+     ],
+     "musica": "Banda de Música María Santísima de la Victoria – Las Cigarreras –"
     }
    ],
    "fotos": [
@@ -1147,6 +1368,14 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos de crema con antifaz y capa azules. El Señor de la Salud y Buen Viaje está sentado, coronado de espinas y con una clámide púrpura, rodeado por un soldado, sayones y un hebreo. La Virgen de los Desamparados lleva palio burdeos liso, con los bordados en las bambalinas.",
+   "templo": "Iglesia de San Esteban",
+   "barrio": "Puerta de Carmona",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_San_Esteban_(Sevilla)",
+    "https://www.hermandades-de-sevilla.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-candelaria": {
@@ -1165,14 +1394,17 @@
      "rasgos": [
       "Nazareno con la cruz a cuestas en paso dorado",
       "Un ángel en el paso"
-     ]
+     ],
+     "musica": "CC. y TT. Santísimo Cristo de las Tres Caídas – Esperanza de Triana –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Candelaria",
      "rasgos": [
+      "Varales rematados con palomas; candelabros de cola de plata",
       "Palio azul y plata; manto bordado en plata"
-     ]
+     ],
+     "musica": "Banda de Música de la Cruz Roja"
     }
    ],
    "fotos": [
@@ -1218,6 +1450,16 @@
      "autor": "Mr tirón 1942",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Juvenil de la Centuria Romana Macarena",
+   "descripcion": "Nazarenos blancos con botonadura azul que pasan por los Jardines de Murillo. El Señor de la Salud carga la cruz sobre un paso dorado, con un ángel que ayuda a sostenerla. La Virgen de la Candelaria destaca por el azul y la plata: palio, manto y candelabros plateados, y varales rematados en palomas.",
+   "templo": "Parroquia de San Nicolás",
+   "barrio": "San Nicolás",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Candelaria_(Sevilla)",
+    "http://www.hermandaddelacandelaria.com/",
+    "https://www.hermandades-de-sevilla.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "san-benito": {
@@ -1230,21 +1472,24 @@
      "rasgos": [
       "Pilatos presenta a Jesús, con Claudia Prócula, un esclavo, un sacerdote y dos romanos",
       "Túnica púrpura"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestra Señora de la Encarnación – San Benito –"
     },
     {
      "tipo": "cristo",
      "titulares": "Cristo de la Sangre",
      "rasgos": [
       "Crucificado con potencias de plata sobredorada"
-     ]
+     ],
+     "musica": "CC. y TT. Santísimo Cristo de la Sangre – San Benito –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Encarnación",
      "rasgos": [
       "Saya azul y manto burdeos"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de La Puebla del Río"
     }
    ],
    "fotos": [
@@ -1260,6 +1505,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil Sagrada Presentación",
+   "descripcion": "Cortejo muy largo que llega desde La Calzada con tres pasos. El misterio es la presentación al pueblo: Pilatos muestra a Jesús, con túnica granate, desde su tribuna. Después, el crucificado de la Sangre y, por último, el palio de la Encarnación, con saya azul y manto burdeos.",
+   "templo": "Parroquia de San Benito de la Calzada",
+   "barrio": "La Calzada",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_San_Benito_(Sevilla)",
+    "https://www.hermandades-de-sevilla.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "dulce-nombre": {
@@ -1276,9 +1530,11 @@
      "tipo": "misterio",
      "titulares": "Jesús ante Anás",
      "rasgos": [
+      "Paso dorado con ángeles y relieves",
       "Jesús ante el sumo sacerdote, con Malco",
       "Faldones de terciopelo granate"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora de la Victoria – Las Cigarreras –"
     },
     {
      "tipo": "palio",
@@ -1286,7 +1542,8 @@
      "rasgos": [
       "Manto azul bordado en oro",
       "En la gloria, la Coronación de la Virgen de Velázquez"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora de la Oliva de Salteras"
     }
    ],
    "fotos": [
@@ -1332,6 +1589,14 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos blancos. El misterio recoge la bofetada a Jesús ante el sumo sacerdote Anás; el Señor va de espaldas al público en buena parte del recorrido. La Virgen del Dulce Nombre comparte palio con San Juan, con manto azul bordado y la Coronación de Velázquez pintada en la gloria.",
+   "templo": "Parroquia de San Lorenzo",
+   "barrio": "San Lorenzo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Dulce_Nombre_(Sevilla)",
+    "https://hermandaddeldulcenombre.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "los-javieres": {
@@ -1349,14 +1614,17 @@
      "titulares": "Santísimo Cristo de las Almas",
      "rasgos": [
       "Crucificado sobre paso dorado, sin música"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de Gracia y Amparo",
      "rasgos": [
+      "San Juan acompaña a la Virgen bajo el palio",
       "Palio burdeos y manto bordado en oro"
-     ]
+     ],
+     "musica": "Banda de Música Julián Cerdán de Sanlúcar de Barrameda"
     }
    ],
    "fotos": [
@@ -1384,6 +1652,14 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos negros. El Cristo de las Almas, crucificado sobre paso dorado con ángeles en las esquinas, camina sin música: se oyen los costaleros. Detrás, la Virgen de Gracia y Amparo, acompañada por San Juan, en palio burdeos y con banda de música.",
+   "templo": "Iglesia del Sagrado Corazón de Jesús",
+   "barrio": "Calle Jesús del Gran Poder",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_los_Javieres_(Sevilla)",
+    "https://javieres.com/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "los-estudiantes": {
@@ -1402,14 +1678,16 @@
      "rasgos": [
       "Crucificado de Juan de Mesa sobre paso de caoba",
       "Hachones de cera color tiniebla y sin música"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Angustia",
      "rasgos": [
       "Palio de plata de ley con terciopelo granate"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de Alcalá de Guadaíra"
     }
    ],
    "fotos": [
@@ -1443,6 +1721,14 @@
      "autor": "autor no declarado",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "descripcion": "La hermandad de la Universidad, de negro. El Cristo de la Buena Muerte, de Juan de Mesa, es muy sobrio: paso de caoba de líneas rectas, cuatro hachones, evangelistas en las esquinas y silencio. La Virgen de la Angustia lleva palio de plata de ley con terciopelo granate.",
+   "templo": "Rectorado de la Universidad",
+   "barrio": "Universidad",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_los_Estudiantes_(Sevilla)",
+    "https://hermandaddelosestudiantes.es/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "santa-cruz": {
@@ -1458,17 +1744,21 @@
      "tipo": "cristo",
      "titulares": "Santísimo Cristo de las Misericordias",
      "rasgos": [
+      "Cristo sin corona de espinas ni potencias",
       "Paso dorado neogótico, poco frecuente en Sevilla",
       "Apostolado en el canasto"
-     ]
+     ],
+     "musica": "Capilla Musical"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de los Dolores",
      "rasgos": [
+      "Llamador con un corazón atravesado por siete puñales",
       "Palio de orfebrería plateada y terciopelo burdeos",
       "Faroles"
-     ]
+     ],
+     "musica": "Banda de Música del Maestro Tejera"
     }
    ],
    "fotos": [
@@ -1484,6 +1774,14 @@
      "autor": "PEPE GADEIRAS",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos de ruan negro por las calles del barrio de Santa Cruz. El Cristo de las Misericordias no lleva corona de espinas y va sobre un paso dorado neogótico, poco común en Sevilla. La Virgen de los Dolores lleva un palio plateado de orfebrería con terciopelo burdeos.",
+   "templo": "Parroquia de Santa Cruz",
+   "barrio": "Santa Cruz",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Santa_Cruz_(Sevilla)",
+    "https://www.hermandaddesantacruz.com/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-carmen-doloroso": {
@@ -1502,14 +1800,16 @@
      "rasgos": [
       "Las negaciones de San Pedro en el atrio de Anás",
       "Un gallo y cerámica en la escena"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestro Padre Jesús de la Pasión de Linares"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Carmen en sus Misterios Dolorosos",
      "rasgos": [
       "Palio de terciopelo azul con bordados barrocos"
-     ]
+     ],
+     "musica": "Banda de Música Nuestra Señora de la Soledad de Cantillana"
     }
    ],
    "fotos": [
@@ -1549,6 +1849,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "descripcion": "Se distingue por los colores carmelitas: blanco con antifaz marrón. El misterio representa las negaciones de San Pedro en el atrio de Anás, con el gallo incluido. La Virgen del Carmen Doloroso va bajo palio de terciopelo azul con bordados barrocos.",
+   "templo": "Parroquia de Omnium Sanctorum",
+   "barrio": "Feria",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Carmen_(Sevilla)",
+    "https://www.hermandaddelcarmen.es/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-buen-fin": {
@@ -1567,14 +1876,16 @@
      "rasgos": [
       "Crucificado sobre paso dorado",
       "Desde 2024 le acompañan la Magdalena, José de Arimatea, Nicodemo y un centurión"
-     ]
+     ],
+     "musica": "CC. y TT. de la Centuria Romana Macarena"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Palma",
      "rasgos": [
       "Palio de terciopelo azul bordado en oro"
-     ]
+     ],
+     "musica": "Banda de Música de la Asociación Filarmónica Cultural Santa María de las Nieves de Olivares"
     }
    ],
    "fotos": [
@@ -1620,6 +1931,16 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Juvenil de la Centuria Romana Macarena",
+   "descripcion": "Hermandad franciscana: túnica y antifaz marrones con cíngulo, como un hábito de fraile. El Cristo del Buen Fin es un crucificado sobre paso dorado, acompañado de la Magdalena y los santos varones. La Virgen de la Palma lleva palio azul con corona de oro.",
+   "templo": "Iglesia conventual de San Antonio de Padua",
+   "barrio": "San Vicente",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Buen_Fin_(Sevilla)",
+    "https://hermandadbuenfin.es/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-sed": {
@@ -1639,14 +1960,16 @@
      "titulares": "Santísimo Cristo de la Sed",
      "rasgos": [
       "Crucificado con cuatro clavos y los pies cruzados"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora del Rosario Coronada de Cádiz"
     },
     {
      "tipo": "palio",
      "titulares": "Santa María de Consolación",
      "rasgos": [
       "La Virgen lleva un barquito de oro en las manos"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora de la Oliva de Salteras o Banda de Música Municipal de Mairena del Alcor"
     }
    ],
    "fotos": [
@@ -1668,6 +1991,16 @@
      "autor": "autor no declarado",
      "licencia": "CC BY 2.0"
     }
+   ],
+   "cruz": "CC. y TT. Jesús Nazareno",
+   "descripcion": "Viene desde Nervión. Nazarenos negros con capa blanca. El Cristo de la Sed es un crucificado con cuatro clavos y los pies cruzados. La Virgen de Consolación es muy fácil de reconocer: lleva un pequeño barco de oro en las manos.",
+   "templo": "Parroquia de la Inmaculada Concepción",
+   "barrio": "Nervión",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Sed_(Sevilla)",
+    "https://www.hermandaddelased.org/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "san-bernardo": {
@@ -1686,14 +2019,16 @@
      "titulares": "Cristo de la Salud",
      "rasgos": [
       "Crucificado sobre paso neogótico"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestro Padre Jesús en la Presentación al Pueblo de Dos Hermanas"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Refugio",
      "rasgos": [
       "Palio con piezas doradas y plateadas"
-     ]
+     ],
+     "musica": "Banda de Música de la Cruz Roja"
     }
    ],
    "fotos": [
@@ -1715,6 +2050,16 @@
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Sagrado Corazón de Jesús de Marchena",
+   "descripcion": "Hermandad del barrio torero: túnica morada con antifaz y capa negros. El Cristo de la Salud es un crucificado sobre paso neogótico. La Virgen del Refugio va bajo un palio que combina piezas doradas y plateadas. Cruzar el puente de San Bernardo es su estampa.",
+   "templo": "Parroquia de San Bernardo",
+   "barrio": "San Bernardo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_San_Bernardo_(Sevilla)",
+    "https://www.hermandaddesanbernardo.com/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-lanzada": {
@@ -1733,14 +2078,17 @@
      "rasgos": [
       "Longinos a caballo clava la lanza en el costado de Cristo",
       "Paso de estilo gótico"
-     ]
+     ],
+     "musica": "CC. y TT. Santísimo Cristo de las Tres Caídas – Esperanza de Triana –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Buen Fin",
      "rasgos": [
+      "Respiraderos de madera dorada con medallones de plata",
       "Palio neogótico granate bordado en oro"
-     ]
+     ],
+     "musica": "Banda de Música Nuestra Señora de la Paz de Málaga"
     }
    ],
    "fotos": [
@@ -1762,6 +2110,16 @@
      "autor": "PEPE GADEIRAS",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil María Santísima del Rocío",
+   "descripcion": "Túnica y capa crema con antifaz rojo. El misterio es la lanzada: Longinos, a caballo, clava la lanza en el costado de Cristo, sobre un paso gótico. La Virgen del Buen Fin lleva palio de cajón granate bordado en oro, de estilo neogótico, con respiraderos de madera dorada.",
+   "templo": "Iglesia de San Martín",
+   "barrio": "San Martín",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Lanzada_(Sevilla)",
+    "https://lanzada.org/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-baratillo": {
@@ -1787,14 +2145,16 @@
      "rasgos": [
       "La Virgen sostiene a Cristo muerto (Piedad)",
       "Manto de terciopelo azul"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora del Sol"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Caridad en su Soledad",
      "rasgos": [
       "Palio de plata de ley y manto morado bordado en oro"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora del Carmen de Salteras"
     }
    ],
    "fotos": [
@@ -1810,6 +2170,16 @@
      "autor": "Cofrades 2020 sevilla",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil María Santísima de las Angustias Coronada",
+   "descripcion": "La hermandad de la plaza de toros, con nazarenos azules (botonadura roja con el Cristo, blanca con la Virgen). El misterio es una Piedad: la Virgen sostiene a Cristo muerto al pie de la cruz. La Virgen de la Caridad lleva palio de plata y terciopelo, con manto morado bordado en oro.",
+   "templo": "Capilla de la Piedad",
+   "barrio": "Arenal",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Baratillo_(Sevilla)",
+    "http://www.hermandadelbaratillo.es/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "los-panaderos": {
@@ -1838,7 +2208,8 @@
      "titulares": "Jesús del Soberano Poder en su Prendimiento",
      "rasgos": [
       "Nueve figuras: Judas, San Juan, San Pedro, Santiago, sayones y romanos"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora de la Victoria – Las Cigarreras –"
     },
     {
      "tipo": "palio",
@@ -1846,7 +2217,8 @@
      "rasgos": [
       "Palio de terciopelo granate bordado en oro",
       "Dolorosas del día en los respiraderos plateados"
-     ]
+     ],
+     "musica": "Banda de Música Santa Ana de Dos Hermanas"
     }
    ],
    "fotos": [
@@ -1868,6 +2240,15 @@
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos negros; capa morada con el Señor y granate con la Virgen. El misterio es el prendimiento en el huerto: nueve figuras, con Judas, apóstoles y soldados. La Virgen de Regla lleva palio granate bordado en oro y respiraderos de plata con imágenes de Dolorosas.",
+   "templo": "Capilla de San Andrés",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_los_Panaderos_(Sevilla)",
+    "https://www.hdadpanaderos.es/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "cristo-de-burgos": {
@@ -1886,14 +2267,16 @@
      "rasgos": [
       "Crucificado sobre paso oscuro",
       "Cuatro faroles de plata y cuatro hachones color tiniebla"
-     ]
+     ],
+     "musica": "Capilla Musical"
     },
     {
      "tipo": "palio",
      "titulares": "Madre de Dios de la Palma",
      "rasgos": [
       "Palio de terciopelo rojo bordado en oro"
-     ]
+     ],
+     "musica": "Banda de Música del Maestro Tejera"
     }
    ],
    "fotos": [
@@ -1915,6 +2298,15 @@
      "autor": "José Luis Filpo Cabana",
      "licencia": "CC BY 3.0"
     }
+   ],
+   "descripcion": "Cortejo de ruan negro y esparto. El Cristo de Burgos, de 1573, avanza sobre un paso oscuro neorrenacentista con cuatro faroles de plata y cuatro hachones color tiniebla, con música de capilla. La Virgen Madre de Dios de la Palma lleva palio de terciopelo rojo bordado en oro.",
+   "templo": "Parroquia de San Pedro",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Cristo_de_Burgos_(Sevilla)",
+    "http://www.cristodeburgos.es/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "siete-palabras": {
@@ -1932,7 +2324,8 @@
      "titulares": "Jesús de la Divina Misericordia",
      "rasgos": [
       "Nazareno sobre paso de plata"
-     ]
+     ],
+     "musica": "CC. y TT. Esencia"
     },
     {
      "tipo": "misterio",
@@ -1940,14 +2333,16 @@
      "rasgos": [
       "Crucificado en paso dorado con faldones de damasco rojo",
       "Cuatro ángeles en las esquinas"
-     ]
+     ],
+     "musica": "Capilla Musical"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Cabeza",
      "rasgos": [
       "Manto rojo y saya blanca bordada en oro"
-     ]
+     ],
+     "musica": "Banda de Música de la Asociación Músico-Cultural Nuestra Señora del Carmen de Villalba del Alcor"
     }
    ],
    "fotos": [
@@ -1969,6 +2364,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "descripcion": "Nazarenos blancos con escapulario carmesí. Tres pasos: el Nazareno de la Divina Misericordia sobre un paso de plata; el crucificado de las Siete Palabras en paso dorado con faldones rojos; y el palio de la Virgen de la Cabeza, con manto rojo y saya blanca.",
+   "templo": "Parroquia de San Vicente",
+   "barrio": "San Vicente",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_las_Siete_Palabras_(Sevilla)",
+    "https://siete-palabras.com/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/miercoles-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "los-negritos": {
@@ -1986,7 +2390,8 @@
      "titulares": "Cristo de la Fundación",
      "rasgos": [
       "Crucificado sobre paso de caoba con cuatro faroles de madera"
-     ]
+     ],
+     "musica": "Capilla Musical"
     },
     {
      "tipo": "palio",
@@ -1994,7 +2399,8 @@
      "rasgos": [
       "Palio y manto celestes bordados en oro y plata, con marfiles",
       "Palio de inspiración oriental"
-     ]
+     ],
+     "musica": "Banda de Música de la Asociación Filarmónica Cultural Santa María de las Nieves de Olivares"
     }
    ],
    "fotos": [
@@ -2016,6 +2422,15 @@
      "autor": "Abel Donaire Sánchez",
      "licencia": "CC BY 4.0"
     }
+   ],
+   "descripcion": "La hermandad de Los Ángeles: nazarenos blancos con escapulario y cíngulo celestes, muchos descalzos. El Cristo de la Fundación va sobre un paso de caoba con cuatro faroles de madera. La Virgen de los Ángeles es inconfundible por su palio celeste, de inspiración oriental.",
+   "templo": "Capilla de Nuestra Señora de los Ángeles",
+   "barrio": "Puerta Osario",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_los_Negritos_(Sevilla)",
+    "https://www.hermandadlosnegritos.org/home/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/jueves-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-exaltacion": {
@@ -2034,17 +2449,28 @@
      "rasgos": [
       "Los sayones izan la cruz; se ven los dos ladrones",
       "Dos romanos a caballo"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora del Rosario Coronada de Cádiz"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de las Lágrimas",
      "rasgos": [
       "Palio y manto azules bordados en oro"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de Arahal"
     }
    ],
-   "fotos": []
+   "fotos": [],
+   "descripcion": "La llaman «los Caballos». El misterio muestra cómo izan la cruz con Cristo, con sayones tirando de cuerdas, los dos ladrones y dos romanos a caballo. Nazarenos blancos con antifaz morado. La Virgen de las Lágrimas va bajo palio azul bordado en oro.",
+   "templo": "Parroquia de Santa Catalina",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Exaltaci%C3%B3n_(Sevilla)",
+    "https://www.laexaltacion.org/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/jueves-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   "las-cigarreras": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Cigarreras_(Sevilla)",
@@ -2063,14 +2489,17 @@
      "titulares": "Jesús Atado a la Columna",
      "rasgos": [
       "Flagelación: Cristo atado, dos sayones que azotan y cuatro romanos"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora de la Victoria – Las Cigarreras –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Victoria",
      "rasgos": [
+      "Bambalinas burdeos bordadas en oro",
       "Manto de terciopelo burdeos"
-     ]
+     ],
+     "musica": "Banda de Música María Santísima de la Victoria – Las Cigarreras –"
     }
    ],
    "fotos": [
@@ -2080,6 +2509,16 @@
      "autor": "Cofrades 2020 sevilla",
      "licencia": "CC BY 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Sagrada Columna y Azotes",
+   "descripcion": "Túnica y antifaz morados con capa blanca. El misterio es la flagelación: Jesús atado a una columna baja, dos sayones que azotan y soldados romanos, sobre paso dorado. La Virgen de la Victoria lleva manto y bambalinas burdeos con mucho bordado en oro.",
+   "templo": "Capilla de la Fábrica de Tabacos (calle Juan Sebastián Elcano)",
+   "barrio": "Los Remedios",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_las_Cigarreras_(Sevilla)",
+    "https://www.columnayazotes.es/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/jueves-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "montesion": {
@@ -2099,7 +2538,8 @@
      "rasgos": [
       "Un ángel conforta a Jesús bajo un olivo",
       "San Juan, San Pedro y Santiago"
-     ]
+     ],
+     "musica": "Agr. Musical Juvenil Santa María Magdalena de Arahal"
     },
     {
      "tipo": "palio",
@@ -2107,7 +2547,8 @@
      "rasgos": [
       "Manto blanco bordado en oro",
       "Doce rosarios de plata cuelgan de los varales"
-     ]
+     ],
+     "musica": "Banda de Música de la Cruz Roja"
     }
    ],
    "fotos": [
@@ -2135,6 +2576,15 @@
      "autor": "Abel Donaire Sánchez",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Nazarenos de lana crema con antifaz negro. El misterio es la oración en el huerto: un ángel consuela a Jesús bajo un olivo mientras duermen tres apóstoles. La Virgen del Rosario es fácil de reconocer: manto claro y rosarios de plata colgando de los varales.",
+   "templo": "Capilla de Monte-Sión",
+   "barrio": "Feria",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Monte-Sion",
+    "https://hermandaddemontesion.com/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/jueves-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-quinta-angustia": {
@@ -2156,7 +2606,8 @@
       "Dos hombres en escaleras descuelgan a Cristo con un sudario",
       "El cuerpo de Cristo cuelga en el aire",
       "San Juan, la Virgen y las santas mujeres"
-     ]
+     ],
+     "musica": "Banda de Música de la Asociación Músico-Cultural Nuestra Señora del Carmen de Villalba del Alcor"
     }
    ],
    "fotos": [
@@ -2184,6 +2635,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Un solo paso, sin palio. Representa el descendimiento: el cuerpo de Cristo cuelga en el aire, sostenido por un sudario desde dos escaleras, y se mece al andar. Nazarenos con sotana y capa moradas. Es una de las imágenes más reconocibles de la semana.",
+   "templo": "Real Parroquia de Santa María Magdalena",
+   "barrio": "Museo - Magdalena",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Quinta_Angustia_(Sevilla)",
+    "https://laquintaangustia.org/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/jueves-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-valle": {
@@ -2203,21 +2663,24 @@
      "rasgos": [
       "Cristo coronado de espinas, con un romano, dos sayones y un sanedrita",
       "Faroles plateados"
-     ]
+     ],
+     "musica": "Capilla Musical y Escolanía"
     },
     {
      "tipo": "cristo",
      "titulares": "Jesús con la Cruz al Hombro",
      "rasgos": [
       "Nazareno acompañado por las santas mujeres"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora del Valle",
      "rasgos": [
       "Palio granate con hojillas de plata"
-     ]
+     ],
+     "musica": "Banda de Música del Maestro Tejera"
     }
    ],
    "fotos": [
@@ -2245,6 +2708,14 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "descripcion": "Nazarenos morados con cíngulo blanco. Tres pasos: la Coronación de Espinas, con música de capilla y coro; el Nazareno con la cruz al hombro y las santas mujeres, en silencio; y la Virgen del Valle, bajo un palio granate con caídas de hojillas de plata.",
+   "templo": "Iglesia de la Anunciación",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Valle_(Sevilla)",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/jueves-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "pasion": {
@@ -2264,14 +2735,16 @@
      "rasgos": [
       "Nazareno de Martínez Montañés",
       "Paso con gran cantidad de plata y arcángeles en las esquinas"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Merced",
      "rasgos": [
       "Palio neogótico, con palio y manto azules"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora de la Oliva de Salteras"
     }
    ],
    "fotos": [
@@ -2293,6 +2766,14 @@
      "autor": "Samu Bético",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "descripcion": "Ruan negro y silencio. Jesús de la Pasión, obra de Martínez Montañés, carga la cruz sobre un paso con muchísima plata: ese brillo plateado lo distingue de los pasos dorados. La Virgen de la Merced lleva palio neogótico y manto azules bordados en oro.",
+   "templo": "Iglesia Colegial del Divino Salvador",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Pasi%C3%B3n_(Sevilla)",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/jueves-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-silencio": {
@@ -2311,7 +2792,8 @@
      "rasgos": [
       "Abraza la cruz al revés, con el palo largo por delante",
       "Cuatro faroles de plata"
-     ]
+     ],
+     "musica": "Capilla Musical"
     },
     {
      "tipo": "palio",
@@ -2319,7 +2801,8 @@
      "rasgos": [
       "Palio de terciopelo celeste bordado en oro",
       "Flores de azahar"
-     ]
+     ],
+     "musica": "Capilla Musical"
     }
    ],
    "fotos": [
@@ -2341,6 +2824,14 @@
      "autor": "PEPE GADEIRAS",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "La «madre y maestra» de la Madrugá: ruan negro de cola. El Nazareno abraza la cruz al revés, con el palo largo por delante, algo único entre los grandes nazarenos de la noche. La Virgen de la Concepción lleva palio celeste y flores de azahar.",
+   "templo": "Iglesia de San Antonio Abad",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Silencio_(Sevilla)",
+    "http://www.hermandaddeelsilencio.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-gran-poder": {
@@ -2359,14 +2850,16 @@
      "rasgos": [
       "Nazareno de Juan de Mesa, con zancada amplia",
       "Águilas bicéfalas en las esquinas del paso"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Mayor Dolor y Traspaso",
      "rasgos": [
       "Palio de terciopelo granate"
-     ]
+     ],
+     "musica": "Silencio"
     }
    ],
    "fotos": [
@@ -2376,6 +2869,14 @@
      "autor": "PEPE GADEIRAS",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Cortejo larguísimo de ruan negro con cinturón ancho de esparto, sin música. El Señor del Gran Poder, de Juan de Mesa, avanza con una zancada amplia sobre un paso con águilas bicéfalas en las esquinas y cera color tiniebla. Detrás, la Virgen del Mayor Dolor y Traspaso, en palio granate.",
+   "templo": "Basílica de Nuestro Padre Jesús del Gran Poder",
+   "barrio": "San Lorenzo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Jes%C3%BAs_del_Gran_Poder",
+    "https://www.gran-poder.es/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-macarena": {
@@ -2400,7 +2901,8 @@
      "rasgos": [
       "Pilatos sentado dicta sentencia; Claudia Prócula y un esclavo con palangana",
       "Le acompaña la Centuria Romana, con cascos de plumas"
-     ]
+     ],
+     "musica": "CC. y TT. de la Centuria Romana Macarena"
     },
     {
      "tipo": "palio",
@@ -2409,7 +2911,8 @@
       "Palio de plata con bambalinas granate bordadas en oro",
       "Manto verde",
       "Corona de oro"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora del Carmen de Salteras"
     }
    ],
    "fotos": [
@@ -2431,6 +2934,15 @@
      "autor": "Miquel Gimenez Olive",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Juvenil de la Centuria Romana Macarena",
+   "descripcion": "Capa crema y antifaz morado con el Señor y verde con la Virgen. El misterio es la sentencia: Pilatos sentado y la Centuria Romana, con sus cascos de plumas, detrás. La Esperanza Macarena se reconoce por el manto verde, la corona de oro y el palio de bambalinas granate.",
+   "templo": "Basílica de la Esperanza Macarena",
+   "barrio": "San Gil - Macarena",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Macarena_(Sevilla)",
+    "https://www.hermandaddelamacarena.es/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "el-calvario": {
@@ -2449,14 +2961,16 @@
      "rasgos": [
       "Crucificado muerto sobre paso de caoba",
       "Cuatro hachones color tiniebla"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Presentación",
      "rasgos": [
       "Manto azul bordado en oro"
-     ]
+     ],
+     "musica": "Silencio"
     }
    ],
    "fotos": [
@@ -2478,6 +2992,14 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "descripcion": "Ruan negro, esparto y silencio. El Cristo del Calvario es un crucificado ya muerto sobre un paso de caoba muy sobrio, con cuatro hachones color tiniebla. La Virgen de la Presentación lleva manto azul bordado en oro. Es de las más austeras de la noche.",
+   "templo": "Real Parroquia de Santa María Magdalena",
+   "barrio": "Museo - Magdalena",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Calvario_(Sevilla)",
+    "http://www.hermandaddelcalvario.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "esperanza-de-triana": {
@@ -2507,14 +3029,16 @@
      "rasgos": [
       "Cristo caído, con el Cirineo y un soldado romano a caballo",
       "Una mujer con dos niños"
-     ]
+     ],
+     "musica": "CC. y TT. Santísimo Cristo de las Tres Caídas – Esperanza de Triana –"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora de la Esperanza",
      "rasgos": [
       "Palio de malla bordada en oro; centro del techo en verde"
-     ]
+     ],
+     "musica": "Banda de Música María Santísima de la Victoria – Las Cigarreras –"
     }
    ],
    "fotos": [
@@ -2536,6 +3060,14 @@
      "autor": "Anual",
      "licencia": "CC BY 3.0"
     }
+   ],
+   "cruz": "CC. y TT. San Juan Evangelista",
+   "descripcion": "Cruza el puente desde Triana. Antifaz morado y capa blanca con el Señor; verde con la Virgen. En el misterio, Cristo caído bajo la cruz, el Cirineo y un romano a caballo. La Esperanza lleva palio de malla bordada en oro, con el centro del techo verde.",
+   "templo": "Capilla de los Marineros",
+   "barrio": "Triana",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Esperanza_de_Triana",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "los-gitanos": {
@@ -2555,12 +3087,14 @@
      "titulares": "Jesús de la Salud",
      "rasgos": [
       "Nazareno sobre paso dorado con cuatro faroles"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestro Padre Jesús de la Salud – Los Gitanos –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de las Angustias",
-     "rasgos": []
+     "rasgos": [],
+     "musica": "Banda de Música de la Asociación Filarmónica Cultural Santa María de las Nieves de Olivares"
     }
    ],
    "fotos": [
@@ -2576,6 +3110,15 @@
      "autor": "Mflito",
      "licencia": "CC BY 3.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil María Santísima de las Angustias Coronada",
+   "descripcion": "Túnica y capa blancas con antifaz y cíngulo morados. El Señor de la Salud, «el Manué», carga la cruz sobre un paso dorado con cuatro faroles. La Virgen de las Angustias cierra la Madrugá con su palio; el cortejo entra ya de mañana.",
+   "templo": "Santuario de Nuestro Padre Jesús de la Salud",
+   "barrio": "Puerta Osario",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_los_Gitanos_(Sevilla)",
+    "http://www.hermandaddelosgitanos.com/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-carreteria": {
@@ -2593,14 +3136,16 @@
      "titulares": "Cristo de la Salud en sus Tres Necesidades",
      "rasgos": [
       "Paso de madera oscura con hojarasca"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora de la Victoria – Las Cigarreras –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Mayor Dolor en su Soledad",
      "rasgos": [
       "Palio azul oscuro y orfebrería plateada"
-     ]
+     ],
+     "musica": "Banda de Música Julián Cerdán de Sanlúcar de Barrameda"
     }
    ],
    "fotos": [
@@ -2622,6 +3167,14 @@
      "autor": "Roninparable",
      "licencia": "CC BY 3.0"
     }
+   ],
+   "descripcion": "Nazarenos de terciopelo azul oscuro, un tejido poco habitual. El misterio de las Tres Necesidades va sobre un paso de madera oscura tallada como hojarasca, con candelabros de forja. La Virgen del Mayor Dolor lleva palio azul oscuro y orfebrería plateada.",
+   "templo": "Capilla de la Carretería",
+   "barrio": "Arenal",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Carreter%C3%ADa_(Sevilla)",
+    "http://www.hermandaddelacarreteria.org",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "soledad-de-san-buenaventura": {
@@ -2640,7 +3193,8 @@
      "rasgos": [
       "Paso sin palio, de caoba",
       "Faldones y manto azul noche"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de Mairena del Alcor"
     }
    ],
    "fotos": [
@@ -2657,7 +3211,14 @@
      "licencia": "CC BY-SA 4.0"
     }
    ],
-   "nota": "Solo saca un paso."
+   "nota": "Solo saca un paso.",
+   "descripcion": "Un único paso con la Virgen sola, sin palio. Va sobre un paso de caoba oscura, con faldones y manto azul noche bordados. Nazarenos de blanco con antifaz negro y esparto.",
+   "templo": "Iglesia conventual de San Buenaventura",
+   "barrio": "Plaza Nueva",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Soledad_de_San_Buenaventura_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   "el-cachorro": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Cachorro_(Sevilla)",
@@ -2677,12 +3238,14 @@
      "rasgos": [
       "Crucificado en el momento de expirar, mirando al cielo",
       "Candelabros de guardabrisas en las esquinas"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de La Puebla del Río"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Patrocinio",
-     "rasgos": []
+     "rasgos": [],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora de la Oliva de Salteras"
     }
    ],
    "fotos": [
@@ -2710,6 +3273,13 @@
      "autor": "Benjamín Núñez González",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Llega desde Triana. El Cristo de la Expiración, «el Cachorro», es inconfundible: crucificado en el instante de morir, mirando al cielo, con el sudario al viento. Nazarenos negros con capa crema. Detrás va la Virgen del Patrocinio, con corona de oro.",
+   "templo": "Basílica del Santísimo Cristo de la Expiración",
+   "barrio": "Triana",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Cachorro_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-o": {
@@ -2728,14 +3298,16 @@
      "rasgos": [
       "Cruz de carey y plata",
       "Paso dorado con cuatro faroles"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora del Sol"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la O",
      "rasgos": [
       "Palio y manto burdeos bordados en oro"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora del Carmen de Salteras"
     }
    ],
    "fotos": [
@@ -2769,6 +3341,13 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Hermandad trianera de raso morado. Jesús Nazareno carga una cruz de carey y plata sobre un paso dorado con cuatro faroles: fíjate en la cruz. La Virgen de la O lleva palio y manto burdeos bordados en oro.",
+   "templo": "Parroquia de Nuestra Señora de la O",
+   "barrio": "Triana",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_O_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "san-isidoro": {
@@ -2786,35 +3365,63 @@
      "titulares": "Jesús de las Tres Caídas",
      "rasgos": [
       "Cristo caído ayudado por el Cirineo"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de Loreto",
      "rasgos": [
       "Paso dorado; manto grisáceo bordado en oro"
-     ]
+     ],
+     "musica": "Silencio"
     }
    ],
-   "fotos": []
+   "fotos": [],
+   "descripcion": "Ruan negro y silencio. Jesús de las Tres Caídas está en el suelo con la cruz mientras el Cirineo la levanta. La Virgen de Loreto, patrona de la aviación, lleva un manto y palio de tisú en tonos grisáceos poco comunes.",
+   "templo": "Parroquia de San Isidoro",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_las_Tres_Ca%C3%ADdas_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   "montserrat": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Montserrat_(Sevilla)",
-   "tunicas": [],
+   "tunicas": [
+    {
+     "cuerpo": "Cristo",
+     "tunica": "blanca de cola",
+     "antifaz": "azul",
+     "capa": null,
+     "cinturon": "cíngulo azul y oro",
+     "escudo": null
+    },
+    {
+     "cuerpo": "Virgen",
+     "tunica": "crema de cola",
+     "antifaz": "azul",
+     "capa": null,
+     "cinturon": "cíngulo azul y oro",
+     "escudo": null
+    }
+   ],
    "pasos": [
     {
      "tipo": "cristo",
      "titulares": "Cristo de la Conversión del Buen Ladrón",
      "rasgos": [
       "Cristo y los dos ladrones crucificados, con la Magdalena arrodillada"
-     ]
+     ],
+     "musica": "CC. y TT. Santísimo Cristo de las Tres Caídas – Esperanza de Triana –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de Montserrat",
      "rasgos": [
       "Manto con castillos, leones, flores de lis y el Toisón de Oro"
-     ]
+     ],
+     "musica": "Banda de Música del Maestro Tejera"
     }
    ],
    "fotos": [
@@ -2824,6 +3431,15 @@
      "autor": "autor no declarado",
      "licencia": "CC BY 2.0"
     }
+   ],
+   "descripcion": "El Cristo de la Conversión es un calvario con los dos ladrones y la Magdalena arrodillada; Cristo se gira hacia el buen ladrón. Nazarenos con antifaz azul: túnica blanca en el Cristo y crema en la Virgen. El manto de la Virgen de Montserrat lleva castillos, leones y flores de lis.",
+   "templo": "Capilla de Montserrat",
+   "barrio": "Museo - Magdalena",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Montserrat_(Sevilla)",
+    "https://www.montserratsevilla.com/",
+    "https://www.hermandades-de-sevilla.org/hermandades/penitencia/viernes-santo/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-mortaja": {
@@ -2843,7 +3459,8 @@
      "rasgos": [
       "La Virgen con Cristo en su regazo, las Marías, San Juan y los Santos Varones",
       "Paso dorado con faldones negros"
-     ]
+     ],
+     "musica": "Capilla Musical y Escolanía"
     }
    ],
    "fotos": [
@@ -2860,7 +3477,13 @@
      "licencia": "CC BY 2.0"
     }
    ],
-   "nota": "Solo saca un paso."
+   "nota": "Solo saca un paso.",
+   "descripcion": "Un solo paso con nazarenos de túnica morada, antifaz y capa negros. La Virgen sostiene a Cristo recién descendido para amortajarlo, con San Juan, las Marías y los santos varones, sobre paso dorado y faldones negros. Un muñidor con campanilla abre el cortejo y la música es de capilla y coro.",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Sagrada_Mortaja_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   "el-sol": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Sol_(Sevilla)",
@@ -2877,14 +3500,16 @@
      "titulares": "Santo Cristo Varón de Dolores",
      "rasgos": [
       "Símbolos de la redención: calavera, clavos, corona de espinas y serpiente"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora del Sol"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora del Sol",
      "rasgos": [
       "Bajo el palio, la Virgen va flanqueada por San Juan y la Magdalena"
-     ]
+     ],
+     "musica": "Banda de Música Municipal Fernando Guerrero de Los Palacios y Villafranca"
     }
    ],
    "fotos": [
@@ -2912,6 +3537,15 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "cruz": "Agr. Musical Santa María de la Esperanza",
+   "descripcion": "Abre el Sábado Santo desde el Plantinar, con hábito verde entero, muy llamativo. El Varón de Dolores va rodeado de símbolos: calavera, clavos, corona de espinas y serpiente. La Virgen del Sol no va sola: bajo el palio la flanquean San Juan y la Magdalena.",
+   "templo": "Parroquia de San Diego de Alcalá",
+   "barrio": "Plantinar",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Sol_(Sevilla)",
+    "http://www.hermandaddelsol.org/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "los-servitas": {
@@ -2929,14 +3563,17 @@
      "titulares": "Nuestra Señora de los Dolores",
      "rasgos": [
       "La Virgen con su Hijo ante una cruz de plata y carey"
-     ]
+     ],
+     "musica": "Banda de Música Nuestra Señora de la Soledad de Cantillana"
     },
     {
      "tipo": "palio",
      "titulares": "María Santísima de la Soledad",
      "rasgos": [
+      "Miniatura de la Soledad de San Lorenzo en el frontal",
       "Palio granate bordado en oro"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de Coria del Río"
     }
    ],
    "fotos": [
@@ -2958,6 +3595,15 @@
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "Capilla Musical",
+   "descripcion": "Nazarenos negros. El primer paso es una Piedad: la Virgen de los Dolores con su Hijo muerto ante una cruz de carey y plata, sin más figuras. Detrás, la Virgen de la Soledad en palio granate bordado en oro.",
+   "templo": "Capilla de los Servitas",
+   "barrio": "Santa Marina - San Marcos",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_los_Servitas_(Sevilla)",
+    "https://realhermandadservita.com/normas-estacion-penitencia",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "la-trinidad": {
@@ -2977,21 +3623,25 @@
      "rasgos": [
       "Dios Padre, el Hijo y la paloma; no es una escena de la Pasión",
       "San Miguel con lanza sobre un dragón"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora de la Victoria – Las Cigarreras –"
     },
     {
      "tipo": "misterio",
      "titulares": "Cristo de las Cinco Llagas",
      "rasgos": [
       "Calvario con escalera"
-     ]
+     ],
+     "musica": "CC. y TT. Santísimo Cristo de las Tres Caídas – Esperanza de Triana –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Esperanza",
      "rasgos": [
+      "Palio y manto verdes bordados en oro; la Coronación de la Virgen en el techo",
       "Palio de terciopelo verde"
-     ]
+     ],
+     "musica": "Banda de Música de la Sociedad Filarmónica Nuestra Señora de la Oliva de Salteras"
     }
    ],
    "fotos": [
@@ -3019,6 +3669,15 @@
      "autor": "autor no declarado",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Sagrada Columna y Azotes",
+   "descripcion": "Blanco con antifaz negro. Tres pasos; el primero es el único alegórico con la Trinidad: Dios Padre, el Hijo y la paloma, con San Miguel sobre un dragón. Luego el calvario de las Cinco Llagas, con escaleras, y el palio verde de la Virgen de la Esperanza.",
+   "templo": "Basílica de María Auxiliadora",
+   "barrio": "La Trinidad",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Trinidad_(Sevilla)",
+    "https://hermandaddelatrinidad.es/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "santo-entierro": {
@@ -3030,21 +3689,24 @@
      "titulares": "Triunfo de la Santa Cruz («la Canina»)",
      "rasgos": [
       "Un esqueleto sentado sobre la bola del mundo, inconfundible"
-     ]
+     ],
+     "musica": "Silencio"
     },
     {
      "tipo": "cristo",
      "titulares": "Cristo Yacente",
      "rasgos": [
       "Urna neogótica con Cristo muerto de Juan de Mesa"
-     ]
+     ],
+     "musica": "Banda de Música Sinfónica Municipal"
     },
     {
      "tipo": "otro",
      "titulares": "Duelo de la Virgen de Villaviciosa",
      "rasgos": [
       "Paso neogótico dorado"
-     ]
+     ],
+     "musica": "Banda de Música de la Agrupación del Acuartelamiento Aéreo de Tablada"
     }
    ],
    "fotos": [
@@ -3072,6 +3734,14 @@
      "autor": "autor no declarado",
      "licencia": "CC BY 2.0"
     }
+   ],
+   "descripcion": "Cortejo oficial de la ciudad, con representaciones de otras hermandades. Primero «la Canina», un esqueleto sentado sobre el mundo, imposible de confundir; después la urna del Cristo Yacente y por último el Duelo, con la Virgen de Villaviciosa y sus acompañantes.",
+   "templo": "Iglesia conventual de San Gregorio",
+   "barrio": "Centro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Santo_Entierro_(Sevilla)",
+    "https://santoentierro.org/estacion-penitencia",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   "soledad-de-san-lorenzo": {
@@ -3091,7 +3761,8 @@
       "La Virgen sola, sin palio",
       "Manto de terciopelo negro bordado en oro",
       "Mucha candelería de plata"
-     ]
+     ],
+     "musica": "Silencio"
     }
    ],
    "fotos": [
@@ -3108,7 +3779,15 @@
      "licencia": "CC BY-SA 4.0"
     }
    ],
-   "nota": "Solo saca un paso."
+   "nota": "Solo saca un paso.",
+   "descripcion": "Cierra el Sábado Santo. La Virgen de la Soledad va sola ante la cruz, sin palio, con manto negro bordado y mucha candelería de plata. Nazarenos de blanco con antifaz negro. Avanza en silencio.",
+   "templo": "Parroquia de San Lorenzo",
+   "barrio": "San Lorenzo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Soledad_de_San_Lorenzo_(Sevilla)",
+    "https://www.hermandaddelasoledad.org/cultos/estacion-de-penitencia/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   "la-resurreccion": {
    "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Resurrecci%C3%B3n_(Sevilla)",
@@ -3126,12 +3805,16 @@
      "titulares": "Cristo Resucitado",
      "rasgos": [
       "Cristo de pie, resucitado, con un ángel sentado a su lado"
-     ]
+     ],
+     "musica": "Agr. Musical Virgen de los Reyes"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora de la Aurora",
-     "rasgos": []
+     "rasgos": [
+      "Manto y faldones de terciopelo azul liso"
+     ],
+     "musica": "Banda de Música María Santísima de la Victoria – Las Cigarreras –"
     }
    ],
    "fotos": [
@@ -3147,6 +3830,15 @@
      "autor": "PEPE GADEIRAS",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil Virgen de los Reyes",
+   "descripcion": "La última de la Semana Santa, el Domingo de Resurrección por la mañana. Todo de blanco. Cristo resucitado, de pie sobre el sepulcro, con un ángel a su lado; detrás, el palio de la Virgen de la Aurora. Ambiente de fiesta.",
+   "templo": "Iglesia de Santa Marina",
+   "barrio": "Santa Marina - San Julián",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Resurrecci%C3%B3n_(Sevilla)",
+    "https://hermandaddelaresurreccion.com/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   }
  },
@@ -3166,10 +3858,18 @@
      "rasgos": [
       "Jesús se encuentra con su Madre camino del Calvario",
       "La Magdalena, San Juan, dos romanos y un judío que lee la sentencia"
-     ]
+     ],
+     "musica": "Agr. Musical Santa María de la Esperanza"
     }
    ],
-   "fotos": []
+   "fotos": [],
+   "cruz": "CC. y TT. Jesús Nazareno",
+   "descripcion": "Cofradía de vísperas del Polígono Sur. Su misterio representa el encuentro de Jesús con su Madre camino del Calvario, con la Magdalena, San Juan, soldados romanos y un judío que lee la sentencia.",
+   "templo": "Parroquia de Jesús Obrero",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Agrupaci%C3%B3n_Bendici%C3%B3n_y_Esperanza",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   {
    "slug": "pino-montano",
@@ -3195,15 +3895,18 @@
       "Prendimiento en el huerto: sayón, sanedrita y dos romanos",
       "San Marcos escondido entre las ramas del olivo",
       "Judas de espaldas con la bolsa"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestra Señora de la Encarnación – San Benito –"
     },
     {
      "tipo": "palio",
      "titulares": "María Santísima del Amor",
      "rasgos": [
+      "Escudo en la bambalina frontal; candelabros de cola plateados",
       "Palio rojo con bambalinas de malla de oro",
       "Manto rojo liso"
-     ]
+     ],
+     "musica": "Banda de Música Municipal de La Puebla del Río"
     }
    ],
    "fotos": [
@@ -3213,6 +3916,14 @@
      "autor": "CarlosVdeHabsburgo",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Juvenil de la Centuria Romana Macarena",
+   "descripcion": "La cofradía de Pino Montano, de cortejo muy numeroso. El misterio es el prendimiento: Judas se aleja con la bolsa y San Marcos asoma entre las ramas de un olivo. La Virgen del Amor va bajo palio rojo con bambalinas de malla de oro.",
+   "templo": "Parroquia de San Isidro Labrador",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Pino_Montano_(Sevilla)",
+    "https://www.hermandadpinomontano.es/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   {
@@ -3233,7 +3944,8 @@
      "titulares": "Santo Cristo de la Misión",
      "rasgos": [
       "Cristo con la cruz al hombro"
-     ]
+     ],
+     "musica": "CC. y TT. Nuestra Señora de la Victoria – Las Cigarreras –"
     }
    ],
    "fotos": [
@@ -3255,6 +3967,13 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "cruz": "CC. y TT. Sagrada Columna y Azotes",
+   "descripcion": "Cofradía del barrio de Heliópolis, con nazarenos de blanco. Su paso muestra al Santo Cristo de la Misión con la cruz al hombro. Se distingue de otras vísperas por ser un Nazareno sin grupo de misterio numeroso.",
+   "templo": "Parroquia de San Antonio María Claret",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Misi%C3%B3n_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   {
@@ -3279,14 +3998,16 @@
      "rasgos": [
       "Prendimiento con olivo natural",
       "San Pedro va a cortar la oreja a Malco"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestro Padre Jesús de la Redención"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Dulce Nombre",
      "rasgos": [
       "Palio de terciopelo azul liso"
-     ]
+     ],
+     "musica": "Banda de Música Santa Ana de Dos Hermanas"
     }
    ],
    "fotos": [
@@ -3309,7 +4030,14 @@
      "licencia": "CC BY-SA 4.0"
     }
    ],
-   "nota": "La hermandad tiene proyectado un palio nuevo; los rasgos del palio pueden cambiar."
+   "nota": "La hermandad tiene proyectado un palio nuevo; los rasgos del palio pueden cambiar.",
+   "cruz": "Agr. Musical Juvenil María Santísima del Rocío",
+   "descripcion": "La cofradía de Bellavista. El misterio es el prendimiento, con un olivo natural y San Pedro a punto de cortar la oreja a Malco. La Virgen del Dulce Nombre lleva un palio de terciopelo azul liso, sin bordados.",
+   "templo": "Parroquia del Sagrado Corazón de Jesús",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Dulce_Nombre_(Bellavista)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   {
    "slug": "cristo-de-la-corona",
@@ -3334,7 +4062,8 @@
       "Jesús abraza la cruz al revés, por el palo vertical",
       "La cruz es de aspecto arbóreo",
       "Paso de caoba con relieves de bronce"
-     ]
+     ],
+     "musica": "Capilla Musical y Escolanía"
     }
    ],
    "fotos": [
@@ -3362,6 +4091,12 @@
      "autor": "J sevillista",
      "licencia": "CC BY-SA 4.0"
     }
+   ],
+   "descripcion": "Vísperas en el entorno de la Catedral, en silencio devocional. Jesús abraza por el palo vertical una cruz de aspecto de tronco, sobre un paso de caoba con relieves de bronce. Nazarenos de ruan morado.",
+   "templo": "Parroquia del Sagrario (Catedral)",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Cristo_de_la_Corona_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   {
@@ -3386,7 +4121,8 @@
      "rasgos": [
       "Crucificado ya muerto, sin la llaga de la lanzada",
       "Paso de caoba con canastilla alta"
-     ]
+     ],
+     "musica": "Capilla Musical"
     }
    ],
    "fotos": [
@@ -3402,6 +4138,12 @@
      "autor": "Jatrobat",
      "licencia": "CC BY 3.0"
     }
+   ],
+   "descripcion": "Cofradía de Triana, muy recogida. Un crucificado ya muerto y sin la llaga de la lanzada, sobre un paso de caoba de canastilla alta. Nazarenos de ruan negro de cola y música de capilla.",
+   "templo": "Parroquia de San Juan Bosco",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Pasi%C3%B3n_y_Muerte_(Sevilla)",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   {
@@ -3423,15 +4165,23 @@
     {
      "tipo": "cristo",
      "titulares": "Jesús de la Salud y Clemencia",
-     "rasgos": []
+     "rasgos": [],
+     "musica": "Agr. Musical Lágrimas de Dolores de San Fernando"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Divina Gracia",
-     "rasgos": []
+     "rasgos": [],
+     "musica": "Banda de Música Virgen de las Angustias de Sanlúcar la Mayor"
     }
    ],
-   "fotos": []
+   "fotos": [],
+   "descripcion": "Cofradía de Palmete, con nazarenos crema y antifaz burdeos. Lleva el paso de Jesús de la Salud y Clemencia y el palio de la Virgen de la Divina Gracia.",
+   "templo": "Parroquia del Buen Pastor y San Juan de la Cruz",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_Padre_P%C3%ADo",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   {
    "slug": "la-milagrosa",
@@ -3454,17 +4204,28 @@
      "titulares": "Jesús de la Esperanza en el Puente Cedrón",
      "rasgos": [
       "Jesús preso cruza el puente sobre el torrente Cedrón"
-     ]
+     ],
+     "musica": "Agr. Musical Virgen de los Reyes"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen del Rosario",
      "rasgos": [
+      "Bambalinas con corona otomana y cruz, flores y pájaros",
       "Ornamentos otomanos que recuerdan la batalla de Lepanto"
-     ]
+     ],
+     "musica": "Banda de Música María Santísima de la Victoria – Las Cigarreras –"
     }
    ],
-   "fotos": []
+   "fotos": [],
+   "cruz": "Agr. Musical Juvenil Virgen de los Reyes",
+   "descripcion": "Cofradía de Ciudad Jardín. El misterio muestra a Jesús preso cruzando el puente sobre el torrente Cedrón, una escena que la distingue. La Virgen del Rosario lleva adornos de estilo otomano que recuerdan la batalla de Lepanto.",
+   "templo": "Parroquia de la Milagrosa",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_la_Milagrosa",
+    "https://www.semana-santa.org",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
+   ]
   },
   {
    "slug": "torreblanca",
@@ -3488,14 +4249,17 @@
      "titulares": "Jesús Cautivo ante Pilato",
      "rasgos": [
       "Pilato interroga a Jesús, con un sacerdote, un centurión y un esclavo"
-     ]
+     ],
+     "musica": "Agr. Musical La Sentencia de Jerez de la Frontera"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de los Dolores",
      "rasgos": [
+      "Candelabros de cola plateados y rosarios de filigrana en los varales",
       "Palio y manto azul noche lisos"
-     ]
+     ],
+     "musica": "Banda de Música de la Asociación Filarmónica Cultural Santa María de las Nieves de Olivares"
     }
    ],
    "fotos": [
@@ -3517,6 +4281,14 @@
      "autor": "Mflito",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "cruz": "CC. y TT. Juvenil de la Centuria Romana Macarena",
+   "descripcion": "Cofradía del barrio de Torreblanca. En el misterio, Pilatos interroga a Jesús cautivo, con un sacerdote, un centurión y un esclavo. La Virgen de los Dolores lleva palio y manto azul noche lisos.",
+   "templo": "Parroquia de San Antonio de Padua (Torreblanca)",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_los_Dolores_de_Torreblanca",
+    "https://hermandaddelosdolores.org/estacion-de-penitencia/",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   {
@@ -3539,12 +4311,14 @@
      "titulares": "Jesús de la Caridad",
      "rasgos": [
       "Nazareno ayudado por Simón de Cirene"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestro Padre Jesús de la Salud – Los Gitanos –"
     },
     {
      "tipo": "palio",
      "titulares": "Nuestra Señora de los Dolores",
-     "rasgos": []
+     "rasgos": [],
+     "musica": "Banda de Música Municipal de Coria del Río"
     }
    ],
    "fotos": [
@@ -3560,6 +4334,13 @@
      "autor": "Anual",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "cruz": "Agr. Musical Juvenil María Santísima de las Angustias Coronada",
+   "descripcion": "Cofradía del barrio de San José Obrero, de azul marino con capa blanca. Jesús de la Caridad carga la cruz ayudado por Simón de Cirene. Le sigue el palio de Nuestra Señora de los Dolores.",
+   "templo": "Parroquia de San José Obrero",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_de_San_Jos%C3%A9_Obrero",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   },
   {
@@ -3576,12 +4357,14 @@
      "titulares": "Jesús del Divino Perdón",
      "rasgos": [
       "Seis figuras: un romano con el INRI, la Verónica y José de Arimatea entre ellas"
-     ]
+     ],
+     "musica": "Agr. Musical Nuestra Señora de la Encarnación – San Benito –"
     },
     {
      "tipo": "palio",
      "titulares": "Virgen de la Purísima Concepción",
-     "rasgos": []
+     "rasgos": [],
+     "musica": "Banda de Música Santa Ana de Dos Hermanas"
     }
    ],
    "fotos": [
@@ -3591,6 +4374,13 @@
      "autor": "Samu Bético",
      "licencia": "CC BY-SA 3.0"
     }
+   ],
+   "cruz": "Agr. Musical Pasión y Resurrección",
+   "descripcion": "Cofradía de Parque Alcosa. Su misterio reúne varias figuras alrededor de Jesús del Divino Perdón, entre ellas un romano con el letrero INRI, la Verónica y José de Arimatea. Detrás, el palio de la Virgen de la Purísima Concepción.",
+   "templo": "Iglesia de la Beata Ana María de Javouhey",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hermandad_del_Divino_Perd%C3%B3n",
+    "https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/"
    ]
   }
  ]

@@ -7,6 +7,7 @@ import guia from '../../data/guia.json';
 import hermandades from '../../data/hermandades.json';
 import { dias, anios, getHorariosAnio, tieneFicha } from '../../lib/datos.js';
 import { colorDia, fondoDia } from '../../lib/graficas-comun.js';
+import { hex, colorBasico } from '../../lib/habito.js';
 
 // Orden y horas: el último año con horarios oficiales. Las vísperas no van a Carrera Oficial
 // y se ordenan por hora de salida (vienen ya en guia.json).
@@ -25,7 +26,7 @@ const visperas = [
   lista: guia.visperas
     .filter((h) => h.dia === d.slug)
     .sort((a, b) => a.salida.localeCompare(b.salida))
-    .map((h) => ({ ...h, hora: `Sale ${h.salida}`, ficha: null })),
+    .map((h) => ({ ...h, hora: `Sale ${h.salida}`, horaCorta: h.salida, ficha: null })),
 }));
 
 const semana = dias.map((d) => ({
@@ -46,13 +47,24 @@ const semana = dias.map((d) => ({
         nombre: h.nombre,
         minuto: hor.min.campana,
         hora: `La Campana ${hor.horas.campana}`,
+        horaCorta: hor.horas.campana,
         ficha: tieneFicha(anio, h.slug) ? `/${anio}/hermandad/${h.slug}/` : null,
       };
     })
     .sort((a, b) => a.minuto - b.minuto),
 }));
 
-const jornadas = [...visperas, ...semana];
+const CORTOS = {
+  'viernes-dolores': 'V. Dolores', 'sabado-pasion': 'S. Pasión', 'domingo-de-ramos': 'D. Ramos',
+  'lunes-santo': 'Lunes', 'martes-santo': 'Martes', 'miercoles-santo': 'Miércoles', 'jueves-santo': 'Jueves',
+  madruga: 'Madrugá', 'viernes-santo': 'Viernes', 'sabado-santo': 'Sábado', 'domingo-resurreccion': 'Resurrección',
+};
+const jornadas = [...visperas, ...semana].map((d) => ({
+  ...d,
+  corto: CORTOS[d.slug] ?? d.nombre,
+  // Colores de antifaz presentes en la jornada, para el filtro.
+  antifaces: [...new Set(d.lista.flatMap((h) => h.tunicas.map((t) => colorBasico(t.antifaz)).filter(Boolean)))],
+}));
 const TIPOS = { misterio: 'Misterio', cristo: 'Cristo', palio: 'Palio', otro: 'Paso' };
 // Las miniaturas se sirven desde la propia web (`node scripts/descargar-fotos-guia.mjs`).
 // Las que aún no se han descargado se piden a la miniatura de Wikimedia.
@@ -87,9 +99,15 @@ const description =
         <a href="/">Inicio</a> <span aria-hidden="true">›</span> <span>Guía</span>
       </nav>
       <h1>¿Qué estoy viendo?</h1>
-      <p>Abre el día y fíjate primero en el nazareno; después, en el paso. Horas y orden según el programa de {anio}.</p>
+      <p>Elige el día, filtra por el color del antifaz y confirma con el paso. Horas y orden de {anio}.</p>
     </div>
   </section>
+
+  <nav class="guia-barra" aria-label="Elegir día">
+    <div class="contenedor">
+      {jornadas.map((d) => <a href={`#${d.slug}`} data-dia={d.slug} style={`--dia:${d.color}`}>{d.corto}</a>)}
+    </div>
+  </nav>
 
   <div class="contenedor guia">
     {jornadas.map((dia) => (
@@ -99,17 +117,47 @@ const description =
           <span class="guia-dia__meta">{dia.lista.length} hermandades · {dia.orden}</span>
         </summary>
 
-        <nav class="guia-saltos" aria-label={`Hermandades del ${dia.nombre}`}>
-          {dia.lista.map((h) => <a href={`#g-${h.slug}`}>{h.nombre}</a>)}
-        </nav>
+        <div class="guia-filtro" hidden>
+          <span>Antifaz:</span>
+          {dia.antifaces.map((c) => (
+            <button type="button" data-color={c} aria-pressed="false"><i style={`background:${hex(c)}`} aria-hidden="true"></i>{c}</button>
+          ))}
+        </div>
+
+        <ol class="guia-indice">
+          {dia.lista.map((h) => (
+            <li data-colores={h.tunicas.map((t) => colorBasico(t.antifaz)).join(' ')}>
+              <a href={`#g-${h.slug}`}>
+                <span class="guia-hora">{h.horaCorta}</span>
+                <span class="guia-nombre">{h.nombre}<small>{h.barrio}</small></span>
+                <span class="guia-muestras" aria-hidden="true">
+                  {h.tunicas.map((t) => hex(t.antifaz) && (
+                    <i style={`background:linear-gradient(${hex(t.antifaz)} 50%, ${hex(t.tunica) ?? hex(t.antifaz)} 50%)`}></i>
+                  ))}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
 
         <ol class="guia-lista">
-          {dia.lista.map((h) => (
-            <li class="guia-hdad" id={`g-${h.slug}`}>
+          {dia.lista.map((h, i) => (
+            <li class="guia-hdad" id={`g-${h.slug}`} data-colores={h.tunicas.map((t) => colorBasico(t.antifaz)).join(' ')}>
               <header style={`background:${dia.fondo}`}>
-                <h3>{h.nombre}</h3>
-                <p>{h.hora}{h.barrio && ` · ${h.barrio}`}</p>
+                <span class="guia-num" aria-hidden="true">{i + 1}</span>
+                <div>
+                  <h3>{h.nombre}</h3>
+                  <p>{h.hora}</p>
+                </div>
               </header>
+
+              {(h.templo || h.barrio) && (
+                <p class="guia-sede">
+                  {h.templo && <span><b>Sale de</b> {h.templo}</span>}
+                  {h.barrio && <span><b>Zona</b> {h.barrio}</span>}
+                </p>
+              )}
+              {h.descripcion && <p class="guia-desc">{h.descripcion}</p>}
 
               <div class="guia-habitos">
                 {h.tunicas.length === 0 && <p class="guia-sin">Colores del hábito: sin dato contrastado todavía.</p>}
@@ -134,15 +182,17 @@ const description =
                 {h.pasos.map((p) => (
                   <li>
                     <h4><span class="guia-tipo">{TIPOS[p.tipo]}</span> {p.titulares}</h4>
+                    {p.musica && <p class="guia-musica"><span aria-hidden="true">{p.musica === 'Silencio' ? '🤫' : '♪'}</span> {p.musica}</p>}
                     {p.rasgos.length > 0 && <ul>{p.rasgos.map((r) => <li>{r}</li>)}</ul>}
                   </li>
                 ))}
               </ul>
 
+              {h.cruz && <p class="guia-nota"><b>Ante la cruz de guía:</b> {h.cruz}</p>}
               {h.nota && <p class="guia-nota">{h.nota}</p>}
 
               {h.fotos.length > 0 && (
-                <div class="guia-fotos">
+                <div class="guia-fotos" tabindex="0" role="group" aria-label={`Fotos de ${h.nombre}`}>
                   {h.fotos.map((f) => (
                     <figure>
                       <a href={`https://commons.wikimedia.org/wiki/File:${commons(f.archivo)}`} rel="noopener" target="_blank">
@@ -155,15 +205,16 @@ const description =
               )}
 
               <p class="guia-buscar">
-                Ver fotos:
+                Ver más:
                 {BUSQUEDAS.map((que) => (
                   <a href={buscar(h.nombre, que)} rel="noopener" target="_blank">{que}<span class="visualmente-oculto"> de {h.nombre} (abre en nueva pestaña)</span></a>
                 ))}
               </p>
 
               <p class="guia-fuente">
-                <a href={h.fuente} rel="noopener" target="_blank">Fuente de la descripción</a>
+                Fuentes: {(h.fuentes ?? [h.fuente]).map((u, n) => <><a href={u} rel="noopener" target="_blank">{new URL(u).hostname.replace('www.', '')}</a>{n < (h.fuentes ?? [h.fuente]).length - 1 && ', '}</>)}
                 {h.ficha && <> · <a href={h.ficha}>Datos de la hermandad</a></>}
+                · <a href={`#${dia.slug}`}>Volver al índice del día</a>
               </p>
             </li>
           ))}
@@ -174,45 +225,104 @@ const description =
     <p class="guia-creditos">
       Dibujos de nazarenos propios, con colores aproximados. Fotografías de
       <a href="https://commons.wikimedia.org/" rel="noopener" target="_blank">Wikimedia Commons</a>, con su autor y licencia;
-      donde no hay, es que todavía no tenemos una foto libre. Descripciones resumidas a partir de Wikipedia
-      (consultada el 30 de diciembre de 2026) y horarios del
+      donde no hay, es que todavía no tenemos una foto libre. Descripciones redactadas a partir de las
+      fuentes de cada ficha (consultadas el 30 de diciembre de 2026); música de {anio} según
+      <a href="https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/" rel="noopener" target="_blank">musicofrades.com</a>
+      (fuente única, sin contrastar) y horarios del
       <a href="https://www.hermandades-de-sevilla.org/" rel="noopener" target="_blank">Consejo de Hermandades</a>.
+      La zona indicada es orientativa, según dónde está el templo.
       Las hermandades estrenan y cambian enseres: si ves un error, avísanos.
     </p>
   </div>
 </Base>
 
+<script>
+  // Mejora progresiva: la barra abre un solo día y el filtro deja ver un color de antifaz.
+  const dias = [...document.querySelectorAll('details.guia-dia')];
+  const enlaces = [...document.querySelectorAll('.guia-barra a')];
+  const marcar = (slug) => {
+    for (const a of enlaces) {
+      const activo = a.dataset.dia === slug;
+      a.classList.toggle('activo', activo);
+      if (activo) a.parentElement.scrollLeft = a.offsetLeft - a.parentElement.clientWidth / 2 + a.offsetWidth / 2;
+    }
+  };
+  for (const a of enlaces) {
+    a.addEventListener('click', () => {
+      for (const d of dias) d.open = d.id === a.dataset.dia;
+      marcar(a.dataset.dia);
+    });
+  }
+  for (const d of dias) d.addEventListener('toggle', () => d.open && marcar(d.id));
+
+  for (const filtro of document.querySelectorAll('.guia-filtro')) {
+    filtro.hidden = false;
+    const botones = [...filtro.querySelectorAll('button')];
+    for (const b of botones) {
+      b.addEventListener('click', () => {
+        const color = b.getAttribute('aria-pressed') === 'true' ? null : b.dataset.color;
+        for (const o of botones) o.setAttribute('aria-pressed', String(o.dataset.color === color));
+        for (const li of filtro.parentElement.querySelectorAll('[data-colores]')) {
+          li.hidden = !!color && !li.dataset.colores.split(' ').includes(color);
+        }
+      });
+    }
+  }
+</script>
+
 <style>
-  .guia { padding-block: 1.2rem 2.5rem; }
-  .guia-dia { margin-top: 0.8rem; border: 1px solid var(--linea); border-left: 6px solid var(--dia); border-radius: var(--radio); background: var(--blanco); }
+  .guia-barra { position: sticky; top: 0; z-index: 20; background: var(--fondo); border-block: 1px solid var(--linea); }
+  .guia-barra .contenedor { display: flex; gap: 0.4rem; overflow-x: auto; padding-block: 0.5rem; scrollbar-width: none; position: relative; }
+  .guia-barra a { flex: 0 0 auto; font-size: 0.9rem; font-weight: 600; text-decoration: none; color: var(--tinta); background: var(--blanco); border: 1px solid var(--linea); border-bottom: 3px solid var(--dia); border-radius: 8px; padding: 0.4rem 0.75rem; }
+  .guia-barra a.activo { background: var(--dia); color: var(--blanco); }
+  .guia { padding-block: 0.6rem 2.5rem; }
+  .guia-dia { margin-top: 0.8rem; border: 1px solid var(--linea); border-top: 5px solid var(--dia); border-radius: var(--radio); background: var(--blanco); scroll-margin-top: 3.8rem; }
   .guia-dia > summary { cursor: pointer; padding: 0.8rem 1rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.8rem; }
   .guia-dia > summary h2 { margin: 0; font-size: 1.15rem; display: inline; }
   .guia-dia__meta { font-size: 0.88rem; color: var(--gris); }
-  .guia-saltos { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0 1rem 0.8rem; }
-  .guia-saltos a { font-size: 0.85rem; border: 1px solid var(--linea); border-radius: 999px; padding: 0.2rem 0.65rem; text-decoration: none; }
-  .guia-lista { list-style: none; margin: 0; padding: 0 0.8rem 0.8rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); align-items: start; }
-  .guia-hdad { border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; scroll-margin-top: 0.5rem; }
-  .guia-hdad > header { padding: 0.6rem 0.8rem; }
-  .guia-hdad h3 { margin: 0; font-size: 1.05rem; }
+  .guia-filtro { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; padding: 0 0.8rem 0.6rem; font-size: 0.85rem; }
+  .guia-filtro[hidden] { display: none; }
+  .guia-filtro button { font: inherit; display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.2rem; padding: 0.2rem 0.7rem; border: 1px solid var(--linea); border-radius: 999px; background: var(--blanco); color: var(--tinta); cursor: pointer; }
+  .guia-filtro button[aria-pressed='true'] { border-color: var(--tinta); box-shadow: 0 0 0 1px var(--tinta); font-weight: 700; }
+  .guia-filtro i { width: 0.95rem; height: 0.95rem; border-radius: 50%; border: 1px solid #4d4958; }
+  .guia-indice { list-style: none; margin: 0 0.8rem 1rem; padding: 0; border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; }
+  .guia-indice li + li { border-top: 1px solid var(--linea); }
+  .guia-indice a { display: flex; align-items: center; gap: 0.7rem; min-height: 2.9rem; padding: 0.35rem 0.7rem; text-decoration: none; color: var(--tinta); }
+  .guia-hora { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--gris); min-width: 2.7rem; }
+  .guia-nombre { flex: 1; font-weight: 600; line-height: 1.25; }
+  .guia-nombre small { display: block; font-weight: 400; font-size: 0.75rem; color: var(--gris); }
+  .guia-muestras { display: flex; gap: 0.25rem; }
+  .guia-muestras i { width: 0.9rem; height: 1.7rem; border: 1px solid #4d4958; border-radius: 0.5rem 0.5rem 2px 2px; }
+  .guia-lista { list-style: none; margin: 0; padding: 0 0.6rem 0.8rem; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); align-items: start; }
+  .guia-hdad { min-width: 0; border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; scroll-margin-top: 3.8rem; box-shadow: var(--sombra); }
+  .guia-hdad > header { display: flex; gap: 0.7rem; align-items: center; padding: 0.7rem 0.8rem; border-bottom: 3px solid var(--dia); }
+  .guia-num { flex: 0 0 auto; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--dia); color: var(--blanco); font-weight: 700; }
+  .guia-hdad h3 { margin: 0; font-size: 1.15rem; line-height: 1.2; }
   .guia-hdad header p { margin: 0; font-size: 0.85rem; color: var(--gris-osc); }
-  .guia-habitos { display: flex; flex-wrap: wrap; gap: 0.8rem; padding: 0.8rem 0.8rem 0; }
-  .guia-habito { display: flex; gap: 0.6rem; flex: 1 1 14rem; }
+  .guia-sede { margin: 0; padding: 0.6rem 0.8rem 0; font-size: 0.88rem; }
+  .guia-sede span { display: block; }
+  .guia-sede b { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--gris); margin-right: 0.3rem; }
+  .guia-desc { margin: 0; padding: 0.5rem 0.8rem 0; font-size: 0.95rem; }
+  .guia-habitos { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 0.7rem 0.8rem 0; padding: 0.6rem; background: var(--fondo-alt); border-radius: 8px; }
+  .guia-habito { display: flex; gap: 0.6rem; flex: 1 1 13rem; }
   .guia-habito dl { margin: 0; font-size: 0.88rem; display: grid; grid-template-columns: auto 1fr; gap: 0 0.5rem; align-content: start; }
-  .guia-habito dt { color: var(--gris); }
+  .guia-habito dt { color: var(--gris-osc); }
   .guia-habito dd { margin: 0; }
   .guia-habito__cuerpo { grid-column: 1 / -1; font-weight: 700; color: var(--tinta) !important; }
   .guia-pasos { list-style: none; margin: 0; padding: 0 0.8rem; font-size: 0.92rem; }
-  .guia-pasos h4 { margin: 0.9rem 0 0.2rem; font-size: 0.95rem; }
+  .guia-pasos > li { margin-top: 0.8rem; border-left: 3px solid var(--dia); padding-left: 0.6rem; }
+  .guia-pasos h4 { margin: 0 0 0.2rem; font-size: 0.98rem; line-height: 1.3; }
   .guia-pasos ul { margin: 0; padding-left: 1.1rem; }
-  .guia-tipo { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; border: 1px solid var(--dia); border-radius: 4px; padding: 0 0.3rem; margin-right: 0.2rem; }
-  .guia-nota, .guia-sin { font-size: 0.85rem; color: var(--gris); margin: 0; }
+  .guia-musica { margin: 0 0 0.3rem; font-size: 0.83rem; color: var(--gris-osc); }
+  .guia-tipo { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; background: var(--fondo-alt); border-radius: 4px; padding: 0.05rem 0.35rem; margin-right: 0.2rem; }
+  .guia-nota, .guia-sin { font-size: 0.85rem; color: var(--gris-osc); margin: 0; }
   .guia-nota { padding: 0.6rem 0.8rem 0; }
-  .guia-fotos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; padding: 0.8rem 0.8rem 0; }
-  .guia-fotos figure { margin: 0; font-size: 0.8rem; }
-  .guia-fotos img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; background: var(--fondo-alt); }
+  .guia-fotos { display: flex; gap: 0.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 0.8rem; padding: 0.9rem 0.8rem 0.2rem; }
+  .guia-fotos figure { flex: 0 0 62%; max-width: 15rem; scroll-snap-align: start; margin: 0; font-size: 0.8rem; }
+  .guia-fotos img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; background: var(--fondo-alt); }
   .guia-fotos small { display: block; color: var(--gris); font-size: 0.72rem; }
-  .guia-buscar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: 0.85rem; padding: 0.8rem 0.8rem 0; margin: 0; }
-  .guia-buscar a { border: 1px solid var(--linea); border-radius: 999px; padding: 0.2rem 0.65rem; text-decoration: none; }
+  .guia-buscar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: 0.85rem; padding: 0.7rem 0.8rem 0; margin: 0; }
+  .guia-buscar a { border: 1px solid var(--linea); border-radius: 999px; padding: 0.25rem 0.7rem; text-decoration: none; }
   .guia-fuente { font-size: 0.8rem; padding: 0.6rem 0.8rem; margin: 0; }
   .guia-creditos { font-size: 0.85rem; color: var(--gris); margin-top: 1.5rem; }
 </style>
