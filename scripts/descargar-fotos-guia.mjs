@@ -4,7 +4,12 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const guia = JSON.parse(readFileSync('src/data/guia.json', 'utf8'));
-const fotos = [...Object.values(guia.hermandades), ...guia.visperas].flatMap((h) => h.fotos);
+// Las pendientes de revisión aún no salen en la guía, pero se descargan para poder mirarlas.
+const pendientes = 'scripts/fotos-guia-pendientes.json';
+const fotos = [
+  ...[...Object.values(guia.hermandades), ...guia.visperas].flatMap((h) => h.fotos),
+  ...(existsSync(pendientes) ? JSON.parse(readFileSync(pendientes, 'utf8')) : []),
+];
 const md5 = (s) => createHash('md5').update(s).digest('hex');
 const espera = (s) => new Promise((r) => setTimeout(r, s * 1000));
 const BASE = 'wikimedia.org/wikipedia/commons';
