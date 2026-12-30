@@ -17,7 +17,7 @@ for (const { archivo } of fotos) {
   const nombre = archivo.replaceAll(' ', '_');
   const h = md5(nombre);
   const ruta = `${h[0]}/${h.slice(0, 2)}/${encodeURIComponent(nombre)}`;
-  const urls = [500, 330].map((w) => `https://thumb.${BASE}/thumb/${ruta}/${w}px-${encodeURIComponent(nombre)}`);
+  const urls = [330, 250].map((w) => `https://thumb.${BASE}/thumb/${ruta}/${w}px-${encodeURIComponent(nombre)}`);
   urls.push(`https://upload.${BASE}/${ruta}`); // imágenes más pequeñas que la miniatura
   let ok = false;
   for (const url of urls) {
