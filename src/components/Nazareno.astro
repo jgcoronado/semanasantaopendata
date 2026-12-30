@@ -1,0 +1,43 @@
+---
+// Figura esquemática de un nazareno con los colores de su hábito. Es un dibujo propio: sirve
+// para identificar de un vistazo aunque no haya fotografía libre de esa hermandad.
+const { tunica, antifaz, capa = null, cinturon = null, etiqueta } = Astro.props;
+
+// Se busca la primera palabra de color reconocida dentro de la descripción («azul marino»,
+// «blanco de cola»…). Los tonos compuestos van antes que el genérico.
+const COLORES = [
+  ['azul marino', '#14264d'], ['azul pavo', '#0b5c73'], ['azul', '#1f4fa0'], ['celeste', '#8cc3e8'],
+  ['verde', '#1d6b3a'], ['morad', '#4b2067'], ['violeta', '#4b2067'], ['burdeos', '#6d1027'], ['granate', '#6d1027'],
+  ['rojo', '#b51f24'], ['roja', '#b51f24'], ['carmes', '#8f1531'], ['negr', '#141316'], ['blanc', '#ffffff'],
+  ['crema', '#f1e6c8'], ['marfil', '#f1e9d2'], ['hueso', '#ece4d0'], ['beige', '#e0cfa9'], ['crudo', '#e8dfc4'],
+  ['marr', '#5c3b23'], ['amarill', '#e3b81c'], ['dorad', '#c8a24a'], ['oro', '#c8a24a'], ['esparto', '#c9a960'],
+  ['gris', '#8b8892'], ['celest', '#8cc3e8'],
+];
+const hex = (texto) => {
+  if (!texto) return null;
+  const t = texto.toLowerCase();
+  return COLORES.find(([clave]) => t.includes(clave))?.[1] ?? null;
+};
+
+const cTunica = hex(tunica);
+const cAntifaz = hex(antifaz) ?? cTunica;
+const cCapa = hex(capa);
+const cCinturon = hex(cinturon) ?? (cinturon ? '#6b6776' : null);
+---
+
+{cTunica && (
+  <svg class="nazareno" viewBox="0 0 80 160" role="img" aria-label={etiqueta}>
+    {cCapa && <path d="M22 66 L6 150 L74 150 L58 66 Z" fill={cCapa} />}
+    <path d="M27 68 L19 154 L61 154 L53 68 Z" fill={cTunica} />
+    {cCinturon && <rect x="25" y="94" width="30" height="6" fill={cCinturon} />}
+    <path d="M40 4 C36 22 28 40 26 56 L30 92 L40 82 L50 92 L54 56 C52 40 44 22 40 4 Z" fill={cAntifaz} />
+    <ellipse cx="35" cy="48" rx="2.6" ry="1.8" fill="#000" />
+    <ellipse cx="45" cy="48" rx="2.6" ry="1.8" fill="#000" />
+  </svg>
+)}
+
+<style>
+  .nazareno { width: 64px; height: 128px; flex: 0 0 auto; }
+  /* El trazo mantiene visibles los hábitos blancos y crema sobre fondo claro. */
+  .nazareno path, .nazareno rect { stroke: #4d4958; stroke-width: 1; stroke-linejoin: round; }
+</style>

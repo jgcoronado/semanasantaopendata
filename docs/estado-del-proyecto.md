@@ -68,6 +68,11 @@ Todos los datos se han transcrito y verificado contra la fila TOTAL de cada imag
 - `/hermandades/` — índice con **buscador** en vivo de todas las hermandades.
 - `/metodologia/` — procedencia, dato publicado frente a calculado, cobertura por año y
   diccionario de campos (el build falla si la exportación gana un campo sin documentar).
+- `/guia/` — guía para identificar cofradías: un desplegable por jornada (incluidas Viernes de
+  Dolores y Sábado de Pasión) con hábito, pasos y fotos. Contenido en `src/data/guia.json`
+  (independiente de las estadísticas); descripciones resumidas de Wikipedia, fotos enlazadas a
+  Wikimedia Commons con autor y licencia. Orden: paso por La Campana del último año con horarios;
+  vísperas, por hora de salida (programa del Consejo 2026).
 - `/comparativa/` — comparativa por día y por hermandad, con conmutador de métrica
   (nazarenos / cortejo) y **selector del año base** de la variación.
   Incluye crecimiento con las mismas hermandades y simulador de ritmo con el tiempo del día fijo (`CrecimientoComparable.astro`).

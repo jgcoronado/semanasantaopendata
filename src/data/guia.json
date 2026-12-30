@@ -1,0 +1,2331 @@
+{
+ "consultado": "2026-12-30",
+ "fuenteVisperas": "https://www.hermandades-de-sevilla.org/",
+ "hermandades": {
+  "la-borriquita": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Amor_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "antifaz": "blanco",
+     "cinturon": "esparto",
+     "escudo": "Cruz de Santiago en el pecho"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Sagrada Entrada en Jerusalén",
+     "rasgos": [
+      "Jesús montado en una borriquita",
+      "Los apóstoles Pedro, Santiago y Juan llevan palmas",
+      "Niños hebreos rodean la escena",
+      "Zaqueo, figura del siglo XVII"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "la-cena": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Cena_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "antifaz": "blanco",
+     "cinturon": "cíngulo de esparto y botonadura roja",
+     "escudo": "Bordado en la túnica"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Sagrada Cena",
+     "rasgos": [
+      "La mesa de la Última Cena con los doce apóstoles",
+      "Cuatro faroles estofados y cuatro jarras de plata"
+     ]
+    },
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de la Humildad y Paciencia",
+     "rasgos": [
+      "Cuatro evangelistas sentados en las esquinas",
+      "Monte y apliques de plata"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora del Subterráneo",
+     "rasgos": [
+      "Palio de terciopelo rojo oscuro bordado en oro",
+      "Bambalinas moradas y doce varales"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Nuestro Padre Jesús de la Sagrada Cena.jpg",
+     "pie": "Jesús de la Sagrada Cena",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Paso Procesional de la Sagrada Cena.jpg",
+     "pie": "Paso de la Sagrada Cena",
+     "autor": "Co122",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "jesus-despojado": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Jes%C3%BAs_Despojado_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "crema",
+     "antifaz": "negro",
+     "capa": "negra",
+     "cinturon": "cíngulo morado",
+     "escudo": "Escudo mercedario en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús Despojado de sus Vestiduras",
+     "rasgos": [
+      "Centurión, soldado y tres sayones; uno lleva un cáliz",
+      "Canastilla de caoba con cartelas doradas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de los Dolores y Misericordia, con San Juan",
+     "rasgos": [
+      "Bambalinas y manto azul oscuro bordados en oro"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Nuestro Padre Jesús Despojado de sus Vestiduras (Sevilla).jpg",
+     "pie": "Jesús Despojado",
+     "autor": "Despojaotrianero",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Paso de misterio de la Hdad. de Jesús Despojado.jpg",
+     "pie": "Paso de misterio",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "Nazareno Jesús Despojado Sevilla.jpg",
+     "pie": "Nazareno",
+     "autor": "Despojaotrianero",
+     "licencia": "CC BY-SA 3.0"
+    }
+   ]
+  },
+  "la-hiniesta": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Hiniesta_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "antifaz": "azul",
+     "cinturon": "esparto",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "tunica": "azul",
+     "antifaz": "azul",
+     "capa": "color merino",
+     "cinturon": "cíngulo azul y blanco",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de la Buena Muerte",
+     "rasgos": [
+      "Crucificado sobre paso de caoba con apliques de plata",
+      "Cuatro hachones"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Hiniesta",
+     "rasgos": [
+      "Palio y manto azules bordados en plata, no en oro"
+     ]
+    }
+   ],
+   "fotos": [],
+   "nota": "La fuente se contradice en el color del antifaz del cortejo de Cristo (azul o blanco)."
+  },
+  "la-paz": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Paz_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "blanco",
+     "capa": "blanca",
+     "cinturon": "cíngulo rojo",
+     "escudo": "En la capa",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "tunica": "blanca",
+     "antifaz": "blanco",
+     "capa": "blanca",
+     "cinturon": "cíngulo azul",
+     "escudo": "En la capa",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de la Victoria",
+     "rasgos": [
+      "Dos sayones cargan la cruz",
+      "Cirios rojos en el último tramo"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "María Santísima de la Paz",
+     "rasgos": [
+      "Lleva una ramita de olivo en la mano izquierda",
+      "Orfebrería plateada con escudos y patronas militares",
+      "Cirios azules en el último tramo"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "san-roque": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Roque_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "morado",
+     "capa": "blanca",
+     "cinturon": "cíngulo morado",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "tunica": "blanca",
+     "antifaz": "verde",
+     "capa": "blanca",
+     "cinturon": "cíngulo verde",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de las Penas",
+     "rasgos": [
+      "Nazareno con la cruz a cuestas, ayudado por Simón de Cirene",
+      "Cirios rojos"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de Gracia y Esperanza",
+     "rasgos": [
+      "Cirios verdes en el palio"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Virgen de Gracia y Esperanza.jpg",
+     "pie": "Virgen de Gracia y Esperanza",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Salida de Cristo de San Roque en su paso, Sevilla.jpg",
+     "pie": "Paso de Cristo",
+     "autor": "Carlos9933",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "SevillaNazarenoHSanRoque02.JPG",
+     "pie": "Nazareno",
+     "autor": "foncu",
+     "licencia": "CC BY-SA 2.0"
+    }
+   ]
+  },
+  "la-estrella": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Estrella_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "morado",
+     "capa": "blanca",
+     "cinturon": "cíngulo morado",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "tunica": "blanca",
+     "antifaz": "azul oscuro",
+     "capa": "blanca",
+     "cinturon": "cíngulo azul oscuro",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de las Penas",
+     "rasgos": [
+      "Cristo sentado y rezando",
+      "Dos sayones y un soldado romano",
+      "Paso dorado con candelabros de guardabrisas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora de la Estrella, «la Valiente»",
+     "rasgos": [
+      "Palio y manto azules bordados en oro",
+      "Cera azulada"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "la-amargura": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Amargura_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "blanco",
+     "cinturon": "esparto blanco",
+     "escudo": "Cruz de Malta blanca sobre círculo rojo, en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús del Silencio en el Desprecio de Herodes",
+     "rasgos": [
+      "Herodes en su trono de juez, con soldados romanos, sayones y hebreos",
+      "Paso dorado de rocalla con candelabros de guardabrisas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Amargura con San Juan",
+     "rasgos": [
+      "San Juan va junto a la Virgen bajo el mismo palio",
+      "Palio y manto de terciopelo granate bordados en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-amor": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Amor_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de ruan, de cola",
+     "antifaz": "negro",
+     "cinturon": "esparto ancho",
+     "escudo": "En el lado izquierdo del pecho"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo del Amor",
+     "rasgos": [
+      "Crucificado de Juan de Mesa",
+      "Avanza sin música"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora del Socorro",
+     "rasgos": [
+      "Palio de cajón según el diseño de Juan de Mesa"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "san-pablo": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Pablo_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "crema",
+     "antifaz": "negro",
+     "capa": "crema",
+     "cinturon": "cíngulo granate y morado",
+     "escudo": "Cruz trinitaria en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús Cautivo y Rescatado",
+     "rasgos": [
+      "Jesús cautivo con Herodes, Caifás, dos romanos y un sanedrita"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Rosario Doloroso",
+     "rasgos": []
+    }
+   ],
+   "fotos": []
+  },
+  "redencion": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Redenci%C3%B3n_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "antifaz": "morado",
+     "cinturon": "cíngulo amarillo y morado",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "antifaz": "verde",
+     "cinturon": "cíngulo amarillo y verde",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Redención en el Beso de Judas",
+     "rasgos": [
+      "Judas besa a Jesús ante cinco apóstoles",
+      "Un olivo sobre el paso",
+      "Arcángeles en las esquinas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Rocío",
+     "rasgos": [
+      "Palio de malla bordado en oro con caídas de terciopelo verde"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "santa-genoveva": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Santa_Genoveva_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "negro",
+     "capa": "negra",
+     "cinturon": "correas mercedarias",
+     "escudo": "Escudo mercedario en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús Cautivo",
+     "rasgos": [
+      "Cristo solo, de pie y maniatado, con túnica morada"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de las Mercedes",
+     "rasgos": [
+      "Manto granate bordado"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "santa-marta": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Santa_Marta_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra",
+     "antifaz": "negro"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Cristo de la Caridad, Virgen de las Penas y Santa Marta",
+     "rasgos": [
+      "Traslado de Cristo muerto al sepulcro",
+      "Ángeles que sostienen faroles plateados",
+      "Santa Marta lleva los clavos"
+     ]
+    }
+   ],
+   "fotos": [],
+   "nota": "Solo saca un paso."
+  },
+  "san-gonzalo": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Gonzalo_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "blanco",
+     "cinturon": "esparto amarillo"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús del Soberano Poder ante Caifás",
+     "rasgos": [
+      "Juicio ante Caifás, con un soldado con soga y un esclavo que sostiene el libro de la ley"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Salud",
+     "rasgos": [
+      "Palio de malla bordado en oro",
+      "Manto blanco bordado en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "vera-cruz": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Vera_Cruz_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de ruan",
+     "antifaz": "negro",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo de la Vera Cruz",
+     "rasgos": [
+      "Crucificado del siglo XVI sobre paso de caoba",
+      "Dos ángeles ceriferarios"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de las Tristezas",
+     "rasgos": [
+      "Corona y puñal de plata"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "las-penas": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Penas_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de las Penas",
+     "rasgos": [
+      "Cuatro evangelistas sentados en las esquinas",
+      "Numerosos ángeles en el paso"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de los Dolores",
+     "rasgos": [
+      "Bambalinas de terciopelo rojo con borlones de oro",
+      "Manto azul oscuro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "las-aguas": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Aguas_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "antifaz": "morado",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de las Aguas",
+     "rasgos": [
+      "Crucificado con un ángel que sostiene un cáliz",
+      "La Magdalena y San Juan al pie de la cruz"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de Guadalupe",
+     "rasgos": [
+      "Palio y manto azules; bambalinas bordadas en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-museo": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Museo_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de cola",
+     "antifaz": "negro",
+     "cinturon": "cíngulo blanco",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "capa": "blanca",
+     "cinturon": "cíngulo blanco",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de la Expiración",
+     "rasgos": [
+      "Crucificado vivo, con el cuerpo retorcido en postura manierista"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de las Aguas",
+     "rasgos": [
+      "La Asunción bordada en el techo del palio",
+      "Virgen del Pilar de plata en el frente"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-cerro": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Cerro_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "burdeos"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de la Humildad",
+     "rasgos": []
+    },
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo del Desamparo y Abandono",
+     "rasgos": []
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora de los Dolores",
+     "rasgos": [
+      "Manto de terciopelo negro bordado en oro"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Virgen de los Dolores del Cerro.jpg",
+     "pie": "Virgen de los Dolores",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "san-esteban": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Esteban_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "crema",
+     "antifaz": "azul",
+     "capa": "azul"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Salud y Buen Viaje",
+     "rasgos": [
+      "Cristo sentado sobre un taburete",
+      "Soldado romano, dos sayones y un hebreo"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de los Desamparados",
+     "rasgos": [
+      "Palio de terciopelo burdeos liso con bordados en las bambalinas"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "la-candelaria": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Candelaria_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "blanco",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de la Salud",
+     "rasgos": [
+      "Nazareno con la cruz a cuestas en paso dorado",
+      "Un ángel en el paso"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Candelaria",
+     "rasgos": [
+      "Palio azul y plata; manto bordado en plata"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "san-benito": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Benito_(Sevilla)",
+   "tunicas": [],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Presentación al Pueblo",
+     "rasgos": [
+      "Pilatos presenta a Jesús, con Claudia Prócula, un esclavo, un sacerdote y dos romanos",
+      "Túnica púrpura"
+     ]
+    },
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de la Sangre",
+     "rasgos": [
+      "Crucificado con potencias de plata sobredorada"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Encarnación",
+     "rasgos": [
+      "Saya azul y manto burdeos"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "dulce-nombre": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Dulce_Nombre_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "blanco",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús ante Anás",
+     "rasgos": [
+      "Jesús ante el sumo sacerdote, con Malco",
+      "Faldones de terciopelo granate"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Dulce Nombre con San Juan",
+     "rasgos": [
+      "Manto azul bordado en oro",
+      "En la gloria, la Coronación de la Virgen de Velázquez"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Palio de la Virgen del Dulce Nombre.jpg",
+     "pie": "Paso de palio",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "los-javieres": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Javieres_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo de las Almas",
+     "rasgos": [
+      "Crucificado sobre paso dorado, sin música"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de Gracia y Amparo",
+     "rasgos": [
+      "Palio burdeos y manto bordado en oro"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Santísimo Cristo de las Almas.jpg",
+     "pie": "Cristo de las Almas",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "los-estudiantes": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Estudiantes_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo de la Buena Muerte",
+     "rasgos": [
+      "Crucificado de Juan de Mesa sobre paso de caoba",
+      "Hachones de cera color tiniebla y sin música"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Angustia",
+     "rasgos": [
+      "Palio de plata de ley con terciopelo granate"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Cristo buena muerte 2016001.jpg",
+     "pie": "Cristo de la Buena Muerte",
+     "autor": "Anual",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "santa-cruz": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Santa_Cruz_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de ruan, de cola",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo de las Misericordias",
+     "rasgos": [
+      "Paso dorado neogótico, poco frecuente en Sevilla",
+      "Apostolado en el canasto"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de los Dolores",
+     "rasgos": [
+      "Palio de orfebrería plateada y terciopelo burdeos",
+      "Faroles"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-carmen-doloroso": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Carmen_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "marrón",
+     "capa": "blanca"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Paz",
+     "rasgos": [
+      "Las negaciones de San Pedro en el atrio de Anás",
+      "Un gallo y cerámica en la escena"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Carmen en sus Misterios Dolorosos",
+     "rasgos": [
+      "Palio de terciopelo azul con bordados barrocos"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-buen-fin": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Buen_Fin_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "marrón franciscana",
+     "antifaz": "marrón",
+     "cinturon": "cíngulo de tres nudos"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo del Buen Fin",
+     "rasgos": [
+      "Crucificado sobre paso dorado",
+      "Desde 2024 le acompañan la Magdalena, José de Arimatea, Nicodemo y un centurión"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Palma",
+     "rasgos": [
+      "Palio de terciopelo azul bordado en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "la-sed": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Sed_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "capa": "blanca",
+     "cinturon": "cíngulo blanco",
+     "escudo": "Escudo de San Juan de Dios en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo de la Sed",
+     "rasgos": [
+      "Crucificado con cuatro clavos y los pies cruzados"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Santa María de Consolación",
+     "rasgos": [
+      "La Virgen lleva un barquito de oro en las manos"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Cristo de la Sed.jpg",
+     "pie": "Cristo de la Sed",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "san-bernardo": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Bernardo_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "morada",
+     "antifaz": "negro",
+     "capa": "negra",
+     "cinturon": "cíngulo morado y negro"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de la Salud",
+     "rasgos": [
+      "Crucificado sobre paso neogótico"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Refugio",
+     "rasgos": [
+      "Palio con piezas doradas y plateadas"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "la-lanzada": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Lanzada_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "crema",
+     "antifaz": "rojo",
+     "capa": "crema"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Sagrada Lanzada",
+     "rasgos": [
+      "Longinos a caballo clava la lanza en el costado de Cristo",
+      "Paso de estilo gótico"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Buen Fin",
+     "rasgos": [
+      "Palio neogótico granate bordado en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-baratillo": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Baratillo_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "azul de cola",
+     "antifaz": "azul",
+     "cinturon": "cíngulo rojo",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "tunica": "azul de cola",
+     "antifaz": "azul",
+     "cinturon": "cíngulo blanco",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Cristo de la Misericordia y Virgen de la Piedad",
+     "rasgos": [
+      "La Virgen sostiene a Cristo muerto (Piedad)",
+      "Manto de terciopelo azul"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Caridad en su Soledad",
+     "rasgos": [
+      "Palio de plata de ley y manto morado bordado en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "los-panaderos": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Panaderos_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "capa": "morada",
+     "cinturon": "cíngulo morado",
+     "escudo": "Escudo de Santiago en el antifaz",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "capa": "granate",
+     "cinturon": "cíngulo granate y oro",
+     "escudo": "Escudo de Santiago en el antifaz",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús del Soberano Poder en su Prendimiento",
+     "rasgos": [
+      "Nueve figuras: Judas, San Juan, San Pedro, Santiago, sayones y romanos"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de Regla",
+     "rasgos": [
+      "Palio de terciopelo granate bordado en oro",
+      "Dolorosas del día en los respiraderos plateados"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "cristo-de-burgos": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Cristo_de_Burgos_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de cola",
+     "antifaz": "negro",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de Burgos",
+     "rasgos": [
+      "Crucificado sobre paso oscuro",
+      "Cuatro faroles de plata y cuatro hachones color tiniebla"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Madre de Dios de la Palma",
+     "rasgos": [
+      "Palio de terciopelo rojo bordado en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "siete-palabras": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Siete_Palabras_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "cinturon": "cordón amarillo",
+     "escudo": "Bordado en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de la Divina Misericordia",
+     "rasgos": [
+      "Nazareno sobre paso de plata"
+     ]
+    },
+    {
+     "tipo": "misterio",
+     "titulares": "Santísimo Cristo de las Siete Palabras",
+     "rasgos": [
+      "Crucificado en paso dorado con faldones de damasco rojo",
+      "Cuatro ángeles en las esquinas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Cabeza",
+     "rasgos": [
+      "Manto rojo y saya blanca bordada en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "los-negritos": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Negritos_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "antifaz": "blanco",
+     "cinturon": "cíngulo y escapulario celestes"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de la Fundación",
+     "rasgos": [
+      "Crucificado sobre paso de caoba con cuatro faroles de madera"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de los Ángeles",
+     "rasgos": [
+      "Palio y manto celestes bordados en oro y plata, con marfiles",
+      "Palio de inspiración oriental"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Cristo de la Fundación (los Negritos) 01.jpg",
+     "pie": "Cristo de la Fundación",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Nuestra Señora de los Ángeles (Negritos).jpg",
+     "pie": "Virgen de los Ángeles",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Palio de la Virgen de los Ángeles Coronada Semana Santa 2026.jpg",
+     "pie": "Paso de palio",
+     "autor": "Abel Donaire Sánchez",
+     "licencia": "CC BY 4.0"
+    }
+   ]
+  },
+  "la-exaltacion": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Exaltaci%C3%B3n_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "antifaz": "morado",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Santísimo Cristo de la Exaltación",
+     "rasgos": [
+      "Los sayones izan la cruz; se ven los dos ladrones",
+      "Dos romanos a caballo"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de las Lágrimas",
+     "rasgos": [
+      "Palio y manto azules bordados en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "las-cigarreras": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Cigarreras_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "morada",
+     "antifaz": "morado",
+     "capa": "blanca",
+     "cinturon": "cíngulo morado y oro",
+     "escudo": "Columna dentro de corona de espinas, en la capa"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús Atado a la Columna",
+     "rasgos": [
+      "Flagelación: Cristo atado, dos sayones que azotan y cuatro romanos"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Victoria",
+     "rasgos": [
+      "Manto de terciopelo burdeos"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "montesion": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Monte-Sion",
+   "tunicas": [
+    {
+     "tunica": "crema",
+     "antifaz": "negro",
+     "capa": "crema",
+     "cinturon": "cíngulo negro"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Oración en el Huerto",
+     "rasgos": [
+      "Un ángel conforta a Jesús bajo un olivo",
+      "San Juan, San Pedro y Santiago"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Rosario",
+     "rasgos": [
+      "Manto blanco bordado en oro",
+      "Doce rosarios de plata cuelgan de los varales"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Nuestro Padre Jesús de la Sagrada Oración en el Huerto.jpg",
+     "pie": "Jesús de la Oración en el Huerto",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "María Santísima del Rosario (Montesión).jpg",
+     "pie": "Virgen del Rosario",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Misterio de la Oración en el Huerto Semana Santa 2025.jpg",
+     "pie": "Paso de misterio",
+     "autor": "Abel Donaire Sánchez",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Palio del Rosario de Monte-Sión Semana Santa 2025.jpg",
+     "pie": "Paso de palio",
+     "autor": "Abel Donaire Sánchez",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "la-quinta-angustia": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Quinta_Angustia_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "morada",
+     "antifaz": "morado",
+     "capa": "morada",
+     "cinturon": "ceñidor morado",
+     "escudo": "Anagrama JHS en la capa"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús del Sagrado Descendimiento",
+     "rasgos": [
+      "Dos hombres en escaleras descuelgan a Cristo con un sudario",
+      "El cuerpo de Cristo cuelga en el aire",
+      "San Juan, la Virgen y las santas mujeres"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Nuestro Padre Jesús del Sagrado Descendimiento.jpg",
+     "pie": "Jesús del Descendimiento",
+     "autor": "Mflito",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "el-valle": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Valle_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "morada de cola",
+     "antifaz": "morado",
+     "cinturon": "cíngulo blanco",
+     "escudo": "Bordado en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Cristo de la Coronación de Espinas",
+     "rasgos": [
+      "Cristo coronado de espinas, con un romano, dos sayones y un sanedrita",
+      "Faroles plateados"
+     ]
+    },
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús con la Cruz al Hombro",
+     "rasgos": [
+      "Nazareno acompañado por las santas mujeres"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora del Valle",
+     "rasgos": [
+      "Palio granate con hojillas de plata"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "pasion": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Pasi%C3%B3n_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de ruan, de cola",
+     "antifaz": "negro",
+     "cinturon": "esparto",
+     "escudo": "Virgen de la Merced en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de la Pasión",
+     "rasgos": [
+      "Nazareno de Martínez Montañés",
+      "Paso con gran cantidad de plata y arcángeles en las esquinas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Merced",
+     "rasgos": [
+      "Palio neogótico, con palio y manto azules"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-silencio": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Silencio_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de cola",
+     "antifaz": "negro",
+     "escudo": "Cruz de Jerusalén en el pecho"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús Nazareno",
+     "rasgos": [
+      "Abraza la cruz al revés, con el palo largo por delante",
+      "Cuatro faroles de plata"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Concepción",
+     "rasgos": [
+      "Palio de terciopelo celeste bordado en oro",
+      "Flores de azahar"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-gran-poder": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Jes%C3%BAs_del_Gran_Poder",
+   "tunicas": [
+    {
+     "tunica": "negra de ruan, de cola",
+     "antifaz": "negro",
+     "cinturon": "esparto ancho"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús del Gran Poder",
+     "rasgos": [
+      "Nazareno de Juan de Mesa, con zancada amplia",
+      "Águilas bicéfalas en las esquinas del paso"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Mayor Dolor y Traspaso",
+     "rasgos": [
+      "Palio de terciopelo granate"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "la-macarena": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Macarena_(Sevilla)",
+   "tunicas": [
+    {
+     "antifaz": "morado",
+     "capa": "crema",
+     "cinturon": "cíngulo morado y oro",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "antifaz": "verde",
+     "capa": "crema",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Sentencia",
+     "rasgos": [
+      "Pilatos sentado dicta sentencia; Claudia Prócula y un esclavo con palangana",
+      "Le acompaña la Centuria Romana, con cascos de plumas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "María Santísima de la Esperanza Macarena",
+     "rasgos": [
+      "Palio de plata con bambalinas granate bordadas en oro",
+      "Manto verde",
+      "Corona de oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "el-calvario": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Calvario_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de ruan",
+     "antifaz": "negro",
+     "cinturon": "esparto ancho"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo del Calvario",
+     "rasgos": [
+      "Crucificado muerto sobre paso de caoba",
+      "Cuatro hachones color tiniebla"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Presentación",
+     "rasgos": [
+      "Manto azul bordado en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "esperanza-de-triana": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Esperanza_de_Triana",
+   "tunicas": [
+    {
+     "tunica": "morada",
+     "antifaz": "morado",
+     "capa": "blanca",
+     "cinturon": "cordón verde, morado y oro",
+     "escudo": "Ancla y salvavidas en el hombro izquierdo de la capa",
+     "cuerpo": "Paso de Cristo"
+    },
+    {
+     "tunica": "verde",
+     "antifaz": "verde",
+     "capa": "blanca",
+     "cinturon": "cordón verde, morado y oro",
+     "escudo": "Ancla y salvavidas en el hombro izquierdo de la capa",
+     "cuerpo": "Paso de Virgen"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Santísimo Cristo de las Tres Caídas",
+     "rasgos": [
+      "Cristo caído, con el Cirineo y un soldado romano a caballo",
+      "Una mujer con dos niños"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora de la Esperanza",
+     "rasgos": [
+      "Palio de malla bordada en oro; centro del techo en verde"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "los-gitanos": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Gitanos_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "morado",
+     "capa": "blanca",
+     "cinturon": "cíngulo morado",
+     "escudo": "Bordado en capa y antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de la Salud",
+     "rasgos": [
+      "Nazareno sobre paso dorado con cuatro faroles"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de las Angustias",
+     "rasgos": []
+    }
+   ],
+   "fotos": []
+  },
+  "la-carreteria": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Carreter%C3%ADa_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "azul oscuro de terciopelo",
+     "cinturon": "cíngulo dorado",
+     "escudo": "Cruz de Santiago roja"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Cristo de la Salud en sus Tres Necesidades",
+     "rasgos": [
+      "Paso de madera oscura con hojarasca"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Mayor Dolor en su Soledad",
+     "rasgos": [
+      "Palio azul oscuro y orfebrería plateada"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Misterio de la Carretería.JPG",
+     "pie": "Paso de misterio",
+     "autor": "Samu Bético",
+     "licencia": "CC BY-SA 3.0"
+    },
+    {
+     "archivo": "SevillaNazarenoHLaCarreteria04.jpg",
+     "pie": "Nazareno",
+     "autor": "Albert Besselse",
+     "licencia": "CC BY 2.0"
+    }
+   ]
+  },
+  "soledad-de-san-buenaventura": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Soledad_de_San_Buenaventura_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "negro",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "otro",
+     "titulares": "Virgen de la Soledad",
+     "rasgos": [
+      "Paso sin palio, de caoba",
+      "Faldones y manto azul noche"
+     ]
+    }
+   ],
+   "fotos": [],
+   "nota": "Solo saca un paso."
+  },
+  "el-cachorro": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Cachorro_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "capa": "crema",
+     "cinturon": "cíngulo blanco",
+     "escudo": "Cruz de San Juan en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo de la Expiración",
+     "rasgos": [
+      "Crucificado en el momento de expirar, mirando al cielo",
+      "Candelabros de guardabrisas en las esquinas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Patrocinio",
+     "rasgos": []
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Hermandad del Cachorro 01.jpg",
+     "pie": "Nazarenos",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "la-o": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_O_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "morada",
+     "antifaz": "morado",
+     "cinturon": "cíngulo morado y amarillo"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús Nazareno",
+     "rasgos": [
+      "Cruz de carey y plata",
+      "Paso dorado con cuatro faroles"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la O",
+     "rasgos": [
+      "Palio y manto burdeos bordados en oro"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Virgen de la O (Sevilla) 01.jpg",
+     "pie": "Virgen de la O",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    },
+    {
+     "archivo": "Paso de Jesús Nazareno 01.jpg",
+     "pie": "Paso de Jesús Nazareno",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "san-isidoro": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_las_Tres_Ca%C3%ADdas_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de ruan",
+     "antifaz": "negro",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de las Tres Caídas",
+     "rasgos": [
+      "Cristo caído ayudado por el Cirineo"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de Loreto",
+     "rasgos": [
+      "Paso dorado; manto grisáceo bordado en oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "montserrat": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Montserrat_(Sevilla)",
+   "tunicas": [],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo de la Conversión del Buen Ladrón",
+     "rasgos": [
+      "Cristo y los dos ladrones crucificados, con la Magdalena arrodillada"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de Montserrat",
+     "rasgos": [
+      "Manto con castillos, leones, flores de lis y el Toisón de Oro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "la-mortaja": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Sagrada_Mortaja_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "morada",
+     "antifaz": "negro",
+     "capa": "negra",
+     "cinturon": "cíngulo amarillo"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús Descendido de la Cruz y Virgen de la Piedad",
+     "rasgos": [
+      "La Virgen con Cristo en su regazo, las Marías, San Juan y los Santos Varones",
+      "Paso dorado con faldones negros"
+     ]
+    }
+   ],
+   "fotos": [],
+   "nota": "Solo saca un paso."
+  },
+  "el-sol": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Sol_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "verde",
+     "antifaz": "verde",
+     "cinturon": "esparto"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santo Cristo Varón de Dolores",
+     "rasgos": [
+      "Símbolos de la redención: calavera, clavos, corona de espinas y serpiente"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora del Sol",
+     "rasgos": [
+      "Bajo el palio, la Virgen va flanqueada por San Juan y la Magdalena"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Virgen del Sol 01.jpg",
+     "pie": "Paso de la Virgen del Sol",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "los-servitas": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Servitas_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra",
+     "antifaz": "negro",
+     "cinturon": "correa de cuero"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Nuestra Señora de los Dolores",
+     "rasgos": [
+      "La Virgen con su Hijo ante una cruz de plata y carey"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "María Santísima de la Soledad",
+     "rasgos": [
+      "Palio granate bordado en oro"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Virgen de la Soledad (Servitas).jpg",
+     "pie": "Virgen de la Soledad",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "la-trinidad": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Trinidad_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "negro",
+     "capa": "negra",
+     "escudo": "Cruz trinitaria en el escapulario"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Sagrado Decreto de la Santísima Trinidad",
+     "rasgos": [
+      "Dios Padre, el Hijo y la paloma; no es una escena de la Pasión",
+      "San Miguel con lanza sobre un dragón"
+     ]
+    },
+    {
+     "tipo": "misterio",
+     "titulares": "Cristo de las Cinco Llagas",
+     "rasgos": [
+      "Calvario con escalera"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Esperanza",
+     "rasgos": [
+      "Palio de terciopelo verde"
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Trinidad (Sevilla) 01.jpg",
+     "pie": "Paso del Sagrado Decreto",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  "santo-entierro": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Santo_Entierro_(Sevilla)",
+   "tunicas": [],
+   "pasos": [
+    {
+     "tipo": "otro",
+     "titulares": "Triunfo de la Santa Cruz («la Canina»)",
+     "rasgos": [
+      "Un esqueleto sentado sobre la bola del mundo, inconfundible"
+     ]
+    },
+    {
+     "tipo": "cristo",
+     "titulares": "Cristo Yacente",
+     "rasgos": [
+      "Urna neogótica con Cristo muerto de Juan de Mesa"
+     ]
+    },
+    {
+     "tipo": "otro",
+     "titulares": "Duelo de la Virgen de Villaviciosa",
+     "rasgos": [
+      "Paso neogótico dorado"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  "soledad-de-san-lorenzo": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Soledad_de_San_Lorenzo_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "negro",
+     "cinturon": "cíngulo negro"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "otro",
+     "titulares": "María Santísima en su Soledad",
+     "rasgos": [
+      "La Virgen sola, sin palio",
+      "Manto de terciopelo negro bordado en oro",
+      "Mucha candelería de plata"
+     ]
+    }
+   ],
+   "fotos": [],
+   "nota": "Solo saca un paso."
+  },
+  "la-resurreccion": {
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Resurrecci%C3%B3n_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "blanco",
+     "capa": "blanca",
+     "cinturon": "cíngulo azul"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "otro",
+     "titulares": "Cristo Resucitado",
+     "rasgos": [
+      "Cristo de pie, resucitado, con un ángel sentado a su lado"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora de la Aurora",
+     "rasgos": []
+    }
+   ],
+   "fotos": [
+    {
+     "archivo": "Jesucristo Resucitado.jpg",
+     "pie": "Cristo Resucitado",
+     "autor": "CarlosVdeHabsburgo",
+     "licencia": "CC BY-SA 4.0"
+    }
+   ]
+  }
+ },
+ "visperas": [
+  {
+   "slug": "bendicion-y-esperanza",
+   "nombre": "La Bendición y Esperanza",
+   "barrio": "Polígono Sur",
+   "dia": "viernes-dolores",
+   "salida": "17:00",
+   "fuente": "https://es.wikipedia.org/wiki/Agrupaci%C3%B3n_Bendici%C3%B3n_y_Esperanza",
+   "tunicas": [],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Bendición en el Santo Encuentro",
+     "rasgos": [
+      "Jesús se encuentra con su Madre camino del Calvario",
+      "La Magdalena, San Juan, dos romanos y un judío que lee la sentencia"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "pino-montano",
+   "nombre": "Pino Montano",
+   "barrio": "Pino Montano",
+   "dia": "viernes-dolores",
+   "salida": "17:45",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Pino_Montano_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "morado",
+     "capa": "blanca",
+     "cinturon": "cíngulo morado y rojo",
+     "escudo": "Bordado en el hombro izquierdo de la capa"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de Nazaret",
+     "rasgos": [
+      "Prendimiento en el huerto: sayón, sanedrita y dos romanos",
+      "San Marcos escondido entre las ramas del olivo",
+      "Judas de espaldas con la bolsa"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "María Santísima del Amor",
+     "rasgos": [
+      "Palio rojo con bambalinas de malla de oro",
+      "Manto rojo liso"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "la-mision",
+   "nombre": "La Misión",
+   "barrio": "Heliópolis",
+   "dia": "viernes-dolores",
+   "salida": "18:15",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Misi%C3%B3n_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "blanca"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Santo Cristo de la Misión",
+     "rasgos": [
+      "Cristo con la cruz al hombro"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "dulce-nombre-bellavista",
+   "nombre": "Dulce Nombre de Bellavista",
+   "barrio": "Bellavista",
+   "dia": "viernes-dolores",
+   "salida": "18:30",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Dulce_Nombre_(Bellavista)",
+   "tunicas": [
+    {
+     "tunica": "blanca de cola",
+     "antifaz": "morado",
+     "cinturon": "cíngulo morado",
+     "escudo": "En el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Salud y Remedios",
+     "rasgos": [
+      "Prendimiento con olivo natural",
+      "San Pedro va a cortar la oreja a Malco"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Dulce Nombre",
+     "rasgos": [
+      "Palio de terciopelo azul liso"
+     ]
+    }
+   ],
+   "fotos": [],
+   "nota": "La hermandad tiene proyectado un palio nuevo; los rasgos del palio pueden cambiar."
+  },
+  {
+   "slug": "cristo-de-la-corona",
+   "nombre": "Cristo de la Corona",
+   "barrio": "El Sagrario",
+   "dia": "viernes-dolores",
+   "salida": "19:00",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Cristo_de_la_Corona_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "morada de ruan",
+     "antifaz": "morado",
+     "cinturon": "esparto ancho",
+     "escudo": "Sobre un círculo de cuero rojo, en el pecho"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo de la Corona",
+     "rasgos": [
+      "Jesús abraza la cruz al revés, por el palo vertical",
+      "La cruz es de aspecto arbóreo",
+      "Paso de caoba con relieves de bronce"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "pasion-y-muerte",
+   "nombre": "Pasión y Muerte",
+   "barrio": "Triana",
+   "dia": "viernes-dolores",
+   "salida": "20:00",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Pasi%C3%B3n_y_Muerte_(Sevilla)",
+   "tunicas": [
+    {
+     "tunica": "negra de ruan, de cola",
+     "antifaz": "negro",
+     "cinturon": "esparto",
+     "escudo": "Negro bordado en morado, sobre el corazón"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Santísimo Cristo de Pasión y Muerte",
+     "rasgos": [
+      "Crucificado ya muerto, sin la llaga de la lanzada",
+      "Paso de caoba con canastilla alta"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "padre-pio",
+   "nombre": "Padre Pío",
+   "barrio": "Palmete",
+   "dia": "sabado-pasion",
+   "salida": "15:10",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_Padre_P%C3%ADo",
+   "tunicas": [
+    {
+     "tunica": "crema",
+     "antifaz": "burdeos",
+     "capa": "crema",
+     "cinturon": "cíngulo burdeos"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de la Salud y Clemencia",
+     "rasgos": []
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Divina Gracia",
+     "rasgos": []
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "la-milagrosa",
+   "nombre": "La Milagrosa",
+   "barrio": "Ciudad Jardín",
+   "dia": "sabado-pasion",
+   "salida": "16:30",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_la_Milagrosa",
+   "tunicas": [
+    {
+     "tunica": "blanca",
+     "antifaz": "blanco",
+     "cinturon": "cíngulo de cáñamo",
+     "escudo": "Escapulario verde"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús de la Esperanza en el Puente Cedrón",
+     "rasgos": [
+      "Jesús preso cruza el puente sobre el torrente Cedrón"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen del Rosario",
+     "rasgos": [
+      "Ornamentos otomanos que recuerdan la batalla de Lepanto"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "torreblanca",
+   "nombre": "Torreblanca",
+   "barrio": "Torreblanca",
+   "dia": "sabado-pasion",
+   "salida": "16:45",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_los_Dolores_de_Torreblanca",
+   "tunicas": [
+    {
+     "tunica": "morada",
+     "antifaz": "morado",
+     "capa": "blanca",
+     "cinturon": "cíngulo blanco",
+     "escudo": "Siete Dolores en el antifaz"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús Cautivo ante Pilato",
+     "rasgos": [
+      "Pilato interroga a Jesús, con un sacerdote, un centurión y un esclavo"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de los Dolores",
+     "rasgos": [
+      "Palio y manto azul noche lisos"
+     ]
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "san-jose-obrero",
+   "nombre": "San José Obrero",
+   "barrio": "San José Obrero",
+   "dia": "sabado-pasion",
+   "salida": "16:55",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_de_San_Jos%C3%A9_Obrero",
+   "tunicas": [
+    {
+     "tunica": "azul marino",
+     "antifaz": "azul marino",
+     "capa": "blanca"
+    }
+   ],
+   "pasos": [
+    {
+     "tipo": "cristo",
+     "titulares": "Jesús de la Caridad",
+     "rasgos": [
+      "Nazareno ayudado por Simón de Cirene"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Nuestra Señora de los Dolores",
+     "rasgos": []
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "slug": "divino-perdon",
+   "nombre": "Divino Perdón",
+   "barrio": "Parque Alcosa",
+   "dia": "sabado-pasion",
+   "salida": "17:30",
+   "fuente": "https://es.wikipedia.org/wiki/Hermandad_del_Divino_Perd%C3%B3n",
+   "tunicas": [],
+   "pasos": [
+    {
+     "tipo": "misterio",
+     "titulares": "Jesús del Divino Perdón",
+     "rasgos": [
+      "Seis figuras: un romano con el INRI, la Verónica y José de Arimatea entre ellas"
+     ]
+    },
+    {
+     "tipo": "palio",
+     "titulares": "Virgen de la Purísima Concepción",
+     "rasgos": []
+    }
+   ],
+   "fotos": []
+  }
+ ]
+}

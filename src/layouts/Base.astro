@@ -9,6 +9,7 @@ const {
   anioActivo = null,
   comparativaActiva = false,
   hermandadesActiva = false,
+  guiaActiva = false,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -59,6 +60,7 @@ const listaAnios = aniosAsc.length <= 1 ? String(aniosAsc[0] ?? '') : aniosAsc.s
             return <a href={`/${a.slug}/`} class={esActivo ? 'activo' : ''} aria-current={esActivo ? 'page' : undefined}>{a.anio}</a>;
           })}
           <a href="/hermandades/" class={hermandadesActiva ? 'activo' : ''} aria-current={hermandadesActiva ? 'page' : undefined}>Hermandades</a>
+          <a href="/guia/" class={guiaActiva ? 'activo' : ''} aria-current={guiaActiva ? 'page' : undefined}>Guía</a>
           <a href="/comparativa/" class={comparativaActiva ? 'activo' : ''} aria-current={comparativaActiva ? 'page' : undefined}>Comparativa</a>
         </nav>
       </div>
@@ -96,7 +98,7 @@ const listaAnios = aniosAsc.length <= 1 ? String(aniosAsc[0] ?? '') : aniosAsc.s
         const destino = hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1)));
         if (!destino) return null;
         let abierto = false;
-        for (let d = destino.closest('details.bloque:not([open])'); d; d = d.parentElement.closest('details.bloque:not([open])')) { d.open = true; abierto = true; }
+        for (let d = destino.closest('details.bloque:not([open]), details.guia-dia:not([open])'); d; d = d.parentElement.closest('details.bloque:not([open]), details.guia-dia:not([open])')) { d.open = true; abierto = true; }
         return abierto ? destino : null;
       };
       document.addEventListener('click', (e) => {
