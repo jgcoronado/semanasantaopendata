@@ -1,10 +1,15 @@
 {
-  // Sitio 100% estático servido como Worker de solo-assets (sin código de servidor).
+  // Sitio 100% estático. El único código de servidor (worker/index.js) reserva la guía
+  // para guia.semanasantaopendata.org; no es SSR.
   // `wrangler deploy` (producción) y `wrangler versions upload` (preview) usan esta config
   // para encontrar la carpeta de salida del build de Astro.
   "name": "semanasantaopendata",
   "compatibility_date": "2026-06-02",
+  "main": "./worker/index.js",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // /_astro/ (CSS y JS) se sirve directo, sin pasar por el Worker.
+    "run_worker_first": ["/*", "!/_astro/*"]
   }
 }
