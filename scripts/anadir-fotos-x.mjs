@@ -1,6 +1,7 @@
 // Añade a la guía las fotos de publicaciones de X cuyo autor ha dado permiso.
 //   node scripts/anadir-fotos-x.mjs <slug> <url> [<url>...]
-// Si X no deja descargar, guarda la imagen a mano y pásala como «url=ruta/al/fichero.jpg».
+// Si X no deja descargar, guarda la imagen a mano y pásala como «url=ruta/al/fichero.jpg»
+// (varias de la misma publicación, separadas por comas y en su orden).
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
@@ -34,7 +35,9 @@ const imagenes = async (entrada) => {
   if (!m) throw new Error('no es la dirección de una publicación de X');
   const [, usuario, id] = m;
   const enlace = `https://x.com/${usuario}/status/${id}`;
-  if (corte > 0) return [{ id, n: 1, usuario, enlace, datos: readFileSync(entrada.slice(corte + 1)) }];
+  if (corte > 0) {
+    return entrada.slice(corte + 1).split(',').map((ruta, i) => ({ id, n: i + 1, usuario, enlace, datos: readFileSync(ruta) }));
+  }
   const tuit = await publicacion(id);
   const fotos = tuit.mediaDetails?.filter((x) => x.type === 'photo') ?? [];
   if (fotos.length === 0) throw new Error('la publicación no tiene fotos');
