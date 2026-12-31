@@ -24,7 +24,7 @@ referencial en build y lanza errores claros).
 
 ## Arquitectura
 
-Astro 5 SSG puro (sin SSR, sin base de datos, sin frameworks de UI). Los JSON de `src/data/`
+Astro 5 SSG puro (sin SSR, sin base de datos de contenido, sin frameworks de UI). Los JSON de `src/data/`
 son la única fuente de verdad y se procesan íntegramente en build. La interactividad
 (ordenar/filtrar tablas, gráficas Chart.js, buscador) es JS mínimo inline en cada componente
 `.astro` como mejora progresiva sobre HTML ya renderizado.
@@ -91,7 +91,9 @@ solas.
   `main` al validarlos.
 - Autor de commits: **`jgcoronado <jgcoronado@users.noreply.github.com>`** (el email real está
   privado en GitHub y rechaza el push).
-- `wrangler.jsonc` es config de solo-assets; **no** añadir el adaptador SSR de Cloudflare.
+- `wrangler.jsonc` es config de assets más un Worker pequeño (`worker/`): reserva la guía y limita el
+  aforo a 20 visitantes simultáneos (`worker/aforo.js`, D1 `semanasantaopendata-aforo`). **No** añadir
+  el adaptador SSR de Cloudflare.
 - La rama `cloudflare/workers-autoconfig` la gestiona Cloudflare: **no fusionarla** (propone
   config SSR).
 

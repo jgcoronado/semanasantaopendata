@@ -1,6 +1,6 @@
 {
   // Sitio 100% estático. El único código de servidor (worker/index.js) reserva la guía
-  // para guia.semanasantaopendata.org; no es SSR.
+  // para guia.semanasantaopendata.org y limita el aforo; no es SSR.
   // `wrangler deploy` (producción) y `wrangler versions upload` (preview) usan esta config
   // para encontrar la carpeta de salida del build de Astro.
   "name": "semanasantaopendata",
@@ -9,7 +9,25 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    // /_astro/ (CSS y JS) se sirve directo, sin pasar por el Worker.
-    "run_worker_first": ["/*", "!/_astro/*"]
-  }
+    // Lo que no es una página (ni es de la guía en el dominio principal) se sirve directo,
+    // sin gastar peticiones del Worker.
+    "run_worker_first": [
+      "/*",
+      "!/_astro/*",
+      "!/geojson/*",
+      "!/guia/fotos/*",
+      "!/20*/datos/*",
+      "!/favicon.svg",
+      "!/robots.txt",
+      "!/sitemap*"
+    ]
+  },
+  // Contador del aforo (worker/aforo.js).
+  "d1_databases": [
+    {
+      "binding": "AFORO",
+      "database_name": "semanasantaopendata-aforo",
+      "database_id": "bf2378b8-74f1-47e6-abef-2c6dca5d23e5"
+    }
+  ]
 }
