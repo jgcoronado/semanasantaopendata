@@ -195,7 +195,7 @@ const description =
                 <div class="guia-fotos" tabindex="0" role="group" aria-label={`Fotos de ${h.nombre}`}>
                   {h.fotos.map((f) => (
                     <figure>
-                      <a href={`https://commons.wikimedia.org/wiki/File:${commons(f.archivo)}`} rel="noopener" target="_blank">
+                      <a href={f.enlace ?? `https://commons.wikimedia.org/wiki/File:${commons(f.archivo)}`} rel="noopener" target="_blank">
                         <img src={miniatura(f.archivo)} alt={`${f.pie}, ${h.nombre}`} loading="lazy" decoding="async" />
                       </a>
                       <figcaption>{f.pie}<small>{f.autor} · {f.licencia}</small></figcaption>
@@ -225,7 +225,7 @@ const description =
     <p class="guia-creditos">
       Dibujos de nazarenos propios, con colores aproximados. Fotografías de
       <a href="https://commons.wikimedia.org/" rel="noopener" target="_blank">Wikimedia Commons</a>, con su autor y licencia;
-      donde no hay, es que todavía no tenemos una foto libre. Descripciones redactadas a partir de las
+      las marcadas «con permiso del autor» enlazan a su publicación. Descripciones redactadas a partir de las
       fuentes de cada ficha (consultadas el 30 de diciembre de 2026); música de {anio} según
       <a href="https://musicofrades.com/acompanamientos-musicales-de-la-semana-santa-de-sevilla-2026/" rel="noopener" target="_blank">musicofrades.com</a>
       (fuente única, sin contrastar) y horarios del

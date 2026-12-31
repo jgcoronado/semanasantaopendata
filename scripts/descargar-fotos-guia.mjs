@@ -18,7 +18,7 @@ mkdirSync('public/guia/fotos', { recursive: true });
 const fallos = [];
 for (const { archivo } of fotos) {
   const destino = `public/guia/fotos/${md5(archivo).slice(0, 12)}.jpg`;
-  if (existsSync(destino)) continue;
+  if (existsSync(destino) || archivo.startsWith('x-')) continue; // las de X no están en Commons
   const nombre = archivo.replaceAll(' ', '_');
   const h = md5(nombre);
   const ruta = `${h[0]}/${h.slice(0, 2)}/${encodeURIComponent(nombre)}`;
