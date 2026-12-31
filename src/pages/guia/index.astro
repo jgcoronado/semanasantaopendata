@@ -192,15 +192,23 @@ const description =
               {h.nota && <p class="guia-nota">{h.nota}</p>}
 
               {h.fotos.length > 0 && (
-                <div class="guia-fotos" tabindex="0" role="group" aria-label={`Fotos de ${h.nombre}`}>
-                  {h.fotos.map((f) => (
-                    <figure>
-                      <a href={f.enlace ?? `https://commons.wikimedia.org/wiki/File:${commons(f.archivo)}`} rel="noopener" target="_blank">
-                        <img src={miniatura(f.archivo)} alt={`${f.pie}, ${h.nombre}`} loading="lazy" decoding="async" />
-                      </a>
-                      <figcaption>{f.pie}<small>{f.autor} · {f.licencia}</small></figcaption>
-                    </figure>
-                  ))}
+                <div class="guia-fotos">
+                  <ul aria-label={`Fotos de ${h.nombre}`}>
+                    {h.fotos.map((f) => (
+                      <li>
+                        <a
+                          href={f.enlace ?? `https://commons.wikimedia.org/wiki/File:${commons(f.archivo)}`}
+                          rel="noopener"
+                          target="_blank"
+                          data-pie={f.pie}
+                          data-credito={`${f.autor} · ${f.licencia}`}
+                        >
+                          <img src={miniatura(f.archivo)} alt={`${f.pie}, ${h.nombre}`} loading="lazy" decoding="async" />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  <p>Fotos: {[...new Set(h.fotos.map((f) => `${f.autor} (${f.licencia})`))].join(', ')}</p>
                 </div>
               )}
 
@@ -234,6 +242,17 @@ const description =
       Las hermandades estrenan y cambian enseres: si ves un error, avísanos.
     </p>
   </div>
+
+  <dialog class="visor" aria-label="Foto ampliada">
+    <div class="visor__barra">
+      <span class="visor__cuenta" aria-live="polite"></span>
+      <button type="button" data-cerrar aria-label="Cerrar">✕</button>
+    </div>
+    <img alt="" />
+    <p class="visor__pie"><span></span><small></small><a rel="noopener" target="_blank">Ver publicación original</a></p>
+    <button type="button" class="visor__paso" data-paso="-1" aria-label="Foto anterior">‹</button>
+    <button type="button" class="visor__paso" data-paso="1" aria-label="Foto siguiente">›</button>
+  </dialog>
 </Base>
 
 <script>
@@ -268,6 +287,64 @@ const description =
       });
     }
   }
+
+  // Galería: se ven seis fotos (la sexta indica cuántas más hay) y se amplían en un visor.
+  // Sin JS salen todas y cada una enlaza a su publicación.
+  const VISIBLES = 6;
+  const visor = document.querySelector('.visor');
+  const foto = visor.querySelector('img');
+  const [pie, credito, origen] = visor.querySelector('.visor__pie').children;
+  const pasos = [...visor.querySelectorAll('[data-paso]')];
+  let fotos = [];
+  let actual = 0;
+
+  const ver = (n) => {
+    actual = (n + fotos.length) % fotos.length;
+    const a = fotos[actual];
+    const img = a.querySelector('img');
+    foto.src = img.src;
+    foto.alt = img.alt;
+    pie.textContent = a.dataset.pie;
+    credito.textContent = a.dataset.credito;
+    origen.href = a.href;
+    visor.querySelector('.visor__cuenta').textContent = `${actual + 1} / ${fotos.length}`;
+  };
+
+  for (const galeria of document.querySelectorAll('.guia-fotos ul')) {
+    const enlaces = [...galeria.querySelectorAll('a')];
+    if (enlaces.length > VISIBLES) {
+      galeria.classList.add('recortada');
+      const resto = enlaces.length - VISIBLES + 1;
+      enlaces[VISIBLES - 1].dataset.resto = `+${resto}`;
+      enlaces[VISIBLES - 1].setAttribute('aria-label', `Ver ${resto} fotos más`);
+    }
+    galeria.addEventListener('click', (e) => {
+      const a = e.target.closest('a');
+      // Ctrl/⌘/mayúsculas + clic sigue abriendo la publicación en otra pestaña.
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      fotos = enlaces;
+      for (const b of pasos) b.hidden = fotos.length < 2;
+      ver(fotos.indexOf(a));
+      visor.showModal();
+    });
+  }
+
+  visor.querySelector('[data-cerrar]').addEventListener('click', () => visor.close());
+  for (const b of pasos) b.addEventListener('click', () => ver(actual + Number(b.dataset.paso)));
+  visor.addEventListener('click', (e) => e.target === visor && visor.close());
+  visor.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') ver(actual - 1);
+    if (e.key === 'ArrowRight') ver(actual + 1);
+  });
+  let inicioX = null;
+  visor.addEventListener('touchstart', (e) => (inicioX = e.touches.length === 1 ? e.touches[0].clientX : null), { passive: true });
+  visor.addEventListener('touchend', (e) => {
+    if (inicioX === null) return;
+    const dx = e.changedTouches[0].clientX - inicioX;
+    if (Math.abs(dx) > 50 && fotos.length > 1) ver(actual + (dx < 0 ? 1 : -1));
+    inicioX = null;
+  });
 </script>
 
 <style>
@@ -317,10 +394,26 @@ const description =
   .guia-tipo { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; background: var(--fondo-alt); border-radius: 4px; padding: 0.05rem 0.35rem; margin-right: 0.2rem; }
   .guia-nota, .guia-sin { font-size: 0.85rem; color: var(--gris-osc); margin: 0; }
   .guia-nota { padding: 0.6rem 0.8rem 0; }
-  .guia-fotos { display: flex; gap: 0.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 0.8rem; padding: 0.9rem 0.8rem 0.2rem; }
-  .guia-fotos figure { flex: 0 0 62%; max-width: 15rem; scroll-snap-align: start; margin: 0; font-size: 0.8rem; }
-  .guia-fotos img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; background: var(--fondo-alt); }
-  .guia-fotos small { display: block; color: var(--gris); font-size: 0.72rem; }
+  .guia-fotos { padding: 0.9rem 0.8rem 0; }
+  .guia-fotos ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.3rem; }
+  .guia-fotos a { display: block; position: relative; border-radius: 6px; overflow: hidden; }
+  .guia-fotos img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 30%; background: var(--fondo-alt); }
+  .guia-fotos ul.recortada li:nth-child(n + 7) { display: none; }
+  .guia-fotos a[data-resto]::after { content: attr(data-resto); position: absolute; inset: 0; display: grid; place-items: center; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 1.3rem; font-weight: 700; }
+  .guia-fotos p { margin: 0.3rem 0 0; font-size: 0.72rem; color: var(--gris); }
+  :global(html:has(.visor[open])) { overflow: hidden; }
+  .visor { width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: 0; padding: 0.6rem; border: 0; background: #111; color: #fff; grid-template-rows: auto minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+  .visor[open] { display: grid; }
+  .visor > img { width: 100%; height: 100%; object-fit: contain; }
+  .visor__barra { display: flex; justify-content: space-between; align-items: center; }
+  .visor button { font: inherit; width: 2.8rem; height: 2.8rem; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.15); color: #fff; cursor: pointer; }
+  .visor__paso { position: absolute; top: 50%; translate: 0 -50%; font-size: 1.8rem !important; }
+  .visor__paso[hidden] { display: none; }
+  .visor__paso[data-paso='-1'] { left: 0.5rem; }
+  .visor__paso[data-paso='1'] { right: 0.5rem; }
+  .visor__pie { margin: 0; text-align: center; font-size: 0.9rem; }
+  .visor__pie small { display: block; color: #bbb; }
+  .visor__pie a { color: #fff; font-size: 0.8rem; }
   .guia-buscar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: 0.85rem; padding: 0.7rem 0.8rem 0; margin: 0; }
   .guia-buscar a { border: 1px solid var(--linea); border-radius: 999px; padding: 0.25rem 0.7rem; text-decoration: none; }
   .guia-fuente { font-size: 0.8rem; padding: 0.6rem 0.8rem; margin: 0; }
